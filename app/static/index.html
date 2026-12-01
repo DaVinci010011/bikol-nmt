@@ -58,8 +58,10 @@
         </div>
         <div class="card-body">
           <div id="tgtText" class="form-control output" aria-live="polite"><span class="text-muted">Translation will appear here.</span></div>
+          <div id="warnBox" class="alert alert-warning small py-2 mt-2 mb-0 d-none" role="status"></div>
           <div class="d-flex justify-content-between align-items-center mt-2 flex-wrap gap-2">
             <div>
+              <span id="srcBadge" class="badge text-bg-info meta-badge d-none" title="Validated human translation from our corpus">Verified translation</span>
               <span id="confBadge" class="badge text-bg-secondary meta-badge d-none"></span>
               <span id="latBadge" class="badge text-bg-light border meta-badge d-none"></span>
             </div>
@@ -78,6 +80,10 @@
     <button id="translateBtn" class="btn btn-primary btn-lg px-5" type="button">
       <span id="spin" class="spinner-border spinner-border-sm me-2 d-none" aria-hidden="true"></span>Translate
     </button>
+    <div class="form-check form-switch d-inline-block mt-2">
+      <input class="form-check-input" type="checkbox" role="switch" id="liveSwitch" checked>
+      <label class="form-check-label small" for="liveSwitch">Translate as I type</label>
+    </div>
     <div class="form-text">Shortcut: Ctrl + Enter</div>
   </div>
 </main>
@@ -125,6 +131,7 @@
 <script>
   const $ = id => document.getElementById(id);
   let last = null;                 // last successful translation (for copy + report)
+  let liveTimer = null, requestNo = 0;   // real-time translation: wait for a pause in typing, ignore stale replies
 
   function showError(msg) { $('alert').textContent = msg; $('alert').classList.remove('d-none'); }
   function clearError() { $('alert').classList.add('d-none'); }
@@ -155,41 +162,53 @@
   function resetOutput() {
     last = null;
     $('tgtText').innerHTML = '<span class="text-muted">Translation will appear here.</span>';
-    for (const id of ['confBadge', 'latBadge']) $(id).classList.add('d-none');
+    for (const id of ['confBadge', 'latBadge', 'srcBadge', 'warnBox']) $(id).classList.add('d-none');
     $('copyTgt').disabled = true; $('reportBtn').disabled = true;
   }
 
-  async function translate() {
+  async function translate(auto = false) {
     clearError();
     const text = $('srcText').value.trim();
     const src = $('srcLang').value, tgt = $('tgtLang').value;
-    if (!text) { showError('Please type a sentence first.'); return; }
+    if (!text) { if (!auto) showError('Please type a sentence first.'); return; }
+    if (auto && last && last.source_text === text && last.source_lang === src && last.target_lang === tgt) return;
+    const myNo = ++requestNo;
     if (src === tgt) { showError('Please choose two different languages.'); return; }
     $('translateBtn').disabled = true; $('spin').classList.remove('d-none');
     try {
       const r = await fetch('/api/v1/translate', { method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ source_text: text, source_lang: src, target_lang: tgt }) });
       const data = await r.json();
+      if (myNo !== requestNo) return;            // a newer request was sent meanwhile
       if (!r.ok || data.status !== 'success') throw new Error(data.message || ('HTTP ' + r.status));
       last = { source_text: text, source_lang: src, target_lang: tgt, translated_text: data.translated_text,
                confidence_score: data.confidence_score };
       $('tgtText').textContent = data.translated_text || '(empty translation)';
-      const c = data.confidence_score;
-      $('confBadge').className = 'badge meta-badge ' + (c >= 0.6 ? 'text-bg-success' : c >= 0.35 ? 'text-bg-warning' : 'text-bg-danger');
-      $('confBadge').textContent = 'Confidence ' + Math.round(c * 100) + '%';
+      const c = data.confidence_score, label = data.confidence_label || '';
+      const colour = { verified: 'text-bg-success', high: 'text-bg-success', medium: 'text-bg-warning', low: 'text-bg-danger' };
+      $('confBadge').className = 'badge meta-badge ' + (colour[label] || 'text-bg-secondary');
+      $('confBadge').textContent = label === 'verified' ? 'From corpus' : 'Confidence ' + Math.round(c * 100) + '% (' + label + ')';
       $('latBadge').textContent = data.inference_latency_ms + ' ms';
       for (const id of ['confBadge', 'latBadge']) $(id).classList.remove('d-none');
+      $('srcBadge').classList.toggle('d-none', data.source !== 'translation_memory');
+      $('warnBox').textContent = data.warning || '';
+      $('warnBox').classList.toggle('d-none', !data.warning);
       $('copyTgt').disabled = false; $('reportBtn').disabled = false;
     } catch (e) {
+      if (myNo !== requestNo) return;
       resetOutput(); showError('Translation failed: ' + e.message);
     } finally {
       $('translateBtn').disabled = false; $('spin').classList.add('d-none');
     }
   }
 
-  $('translateBtn').addEventListener('click', translate);
+  $('translateBtn').addEventListener('click', () => translate());
   $('srcText').addEventListener('keydown', e => { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) translate(); });
-  $('srcText').addEventListener('input', () => { $('charCount').textContent = $('srcText').value.length; });
+  $('srcText').addEventListener('input', () => {
+    $('charCount').textContent = $('srcText').value.length;
+    clearTimeout(liveTimer);
+    if ($('liveSwitch').checked) liveTimer = setTimeout(() => translate(true), 900);   // real-time rendering
+  });
   $('copySrc').addEventListener('click', () => copyText($('srcText').value));
   $('copyTgt').addEventListener('click', () => last && copyText(last.translated_text));
   $('swapBtn').addEventListener('click', () => {
@@ -197,7 +216,10 @@
     if (last) { $('srcText').value = last.translated_text; $('charCount').textContent = $('srcText').value.length; }
     resetOutput();
   });
-  for (const id of ['srcLang', 'tgtLang']) $(id).addEventListener('change', resetOutput);
+  for (const id of ['srcLang', 'tgtLang']) $(id).addEventListener('change', () => {
+    resetOutput();
+    if ($('liveSwitch').checked && $('srcText').value.trim()) translate(true);
+  });
 
   $('reportModal').addEventListener('show.bs.modal', () => {
     $('repSrc').textContent = last ? last.source_text : '';

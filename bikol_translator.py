@@ -20,10 +20,25 @@ import time
 import bikol_config as C
 
 
+def physical_cores():
+    """CPU cores without hyper-threading (usually faster for CTranslate2); override with BIKOL_THREADS."""
+    if os.environ.get("BIKOL_THREADS"):
+        return int(os.environ["BIKOL_THREADS"])
+    try:
+        import psutil
+        n = psutil.cpu_count(logical=False)
+        if n:
+            return n
+    except Exception:
+        pass
+    return max(1, (os.cpu_count() or 2) // 2)
+
+
 class Translator:
     def __init__(self, backend="hf", base_model=C.BASE_MODEL, adapter=None, ct2_dir=None,
-                 device=None, num_beams=C.NUM_BEAMS, max_new_tokens=C.MAX_NEW_TOKENS):
+                 device=None, num_beams=C.NUM_BEAMS, max_new_tokens=C.MAX_NEW_TOKENS, use_vmap=False, threads=None):
         self.backend, self.num_beams, self.max_new_tokens = backend, num_beams, max_new_tokens
+        self.use_vmap = bool(use_vmap and ct2_dir and os.path.exists(os.path.join(ct2_dir, "vmap.txt")))
         from transformers import AutoTokenizer
         if backend == "hf":
             import torch
@@ -42,9 +57,11 @@ class Translator:
             self.model = model.to(self.device).eval()
         elif backend == "ct2":
             import ctranslate2
-            self.tokenizer = AutoTokenizer.from_pretrained(ct2_dir)
+            # fix_mistral_regex=False only silences a false "Mistral tokenizer" warning that transformers 4.57
+            # shows because the CTranslate2 folder has its own config.json; NLLB tokenization is unchanged.
+            self.tokenizer = AutoTokenizer.from_pretrained(ct2_dir, fix_mistral_regex=False)
             self.model = ctranslate2.Translator(ct2_dir, device=device or "cpu", compute_type="int8",
-                                                inter_threads=1, intra_threads=max(1, (os.cpu_count() or 2)))
+                                                inter_threads=1, intra_threads=threads or physical_cores())
         else:
             raise ValueError("backend must be 'hf' or 'ct2'")
 
@@ -91,7 +108,8 @@ class Translator:
                       for t in texts]
         tgt_code = C.nllb_code(tgt)
         results = self.model.translate_batch(src_tokens, target_prefix=[[tgt_code]] * len(texts), beam_size=self.num_beams,
-                                             max_decoding_length=self.max_new_tokens, return_scores=True)
+                                             max_decoding_length=self.max_new_tokens, return_scores=True,
+                                             use_vmap=self.use_vmap)
         res = []
         for r in results:
             toks = [t for t in r.hypotheses[0] if t != tgt_code]

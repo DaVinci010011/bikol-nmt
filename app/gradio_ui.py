@@ -4,7 +4,7 @@ app/gradio_ui.py - Gradio version of the translator (extra live demo).
 The graded web interface is the Bootstrap page (app/static/index.html). This Gradio page
 uses the SAME model and the SAME feedback database, and is available
   * locally at  http://127.0.0.1:8000/gradio   (mounted inside the FastAPI app, app/main.py)
-  * publicly on Hugging Face Spaces            (see scripts/deploy_space.py)
+  * publicly through a temporary share link   (scripts/gradio_share.py)
 """
 import gradio as gr
 
@@ -27,7 +27,14 @@ def build_demo(translate_fn, feedback_fn):
             r = translate_fn(text, src, tgt)
         except ValueError as e:
             raise gr.Error(str(e))
-        info = f"**Confidence:** {round(r['confidence_score'] * 100)}% &nbsp;·&nbsp; **Latency:** {r['inference_latency_ms']} ms"
+        if r.get("source") == "translation_memory":
+            info = f"✅ **Verified translation** (validated sentence from our corpus) &nbsp;·&nbsp; {r['inference_latency_ms']} ms"
+        else:
+            label = f" ({r['confidence_label']})" if r.get("confidence_label") else ""
+            info = (f"**Confidence:** {round(r['confidence_score'] * 100)}%{label} &nbsp;·&nbsp; "
+                    f"**Latency:** {r['inference_latency_ms']} ms")
+        if r.get("warning"):
+            info += f"\n\n⚠️ {r['warning']}"
         last = {"source_text": text.strip(), "source_lang": src, "target_lang": tgt,
                 "translated_text": r["translated_text"], "confidence_score": r["confidence_score"]}
         return r["translated_text"], info, last

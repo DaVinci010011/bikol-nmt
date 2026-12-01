@@ -1,5 +1,5 @@
-# Tested versions (Python 3.10-3.13). PyTorch: use the version already installed on Colab,
-# or on a laptop: pip install torch --index-url https://download.pytorch.org/whl/cpu
+# Tested versions (Python 3.10-3.14). PyTorch is not listed: training uses the version already installed on
+# Google Colab; for the web app on a laptop: pip install torch --index-url https://download.pytorch.org/whl/cpu
 transformers==4.57.6
 peft==0.17.1
 accelerate==1.10.1

@@ -2,8 +2,7 @@
 
 Translation between **English**, **Viracnon** (Southern Catanduanes Bikol) and **Pandan Bikol** (Northern Catanduanes Bikol),
 built by fine-tuning Meta's **NLLB-200-distilled-600M** with **LoRA** (parameter-efficient fine-tuning) on a new
-3,000-pair parallel corpus collected from native speakers, served through a **FastAPI** REST API and a **Bootstrap 5** web interface, with an extra **Gradio** demo
-(also published as a public Hugging Face Space).
+3,000-pair parallel corpus collected from native speakers, served through a **FastAPI** REST API and a **Bootstrap 5** web interface, with an extra **Gradio** demo.
 
 **Team:** Mark Angelo T. Perlas · Ernesto J. Araojo Jr. · Mario T. Icaranom · Franz Adriel T. Castilla
 
@@ -56,7 +55,11 @@ full table in `results/latency_table.md`. Laptop CPU latency of the int8 web app
 | `app/main.py` | FastAPI service: `POST /api/v1/translate`, feedback endpoints (Task 3.1) |
 | `app/static/index.html` | Bootstrap 5 side-by-side translator with copy buttons and *Report Inaccurate Translation* (Task 3.2) |
 | `app/gradio_ui.py` | The same translator built with Gradio, served at `/gradio` (same model and feedback database) |
-| `scripts/deploy_space.py` | Publishes the int8 model and the Gradio demo to Hugging Face (public live demo) |
+| `main.py` | Entry point for the API (`uvicorn main:app`); the API code is in `app/main.py` |
+| `scripts/download_model.py` | Downloads the trained int8 model and adapter from the Hugging Face Hub (no training needed) |
+| `scripts/gradio_share.py` | Temporary public link to the Gradio demo |
+| `scripts/make_vmap.py`, `scripts/tune_decoding.py` | Faster CPU inference: vocabulary reduction and beam-size choice |
+| `scripts/tokenization_stats.py` | How the NLLB tokenizer splits English, Viracnon and Pandan |
 | `scripts/benchmark_api.py` | End-to-end latency of the running API |
 | `notebooks/Phase2_Train_Evaluate_Colab.ipynb` | Runs training, evaluation, error analysis and export on a free Colab T4 GPU |
 | `results/` | Metrics, predictions, loss curve, latency and error-analysis tables |
@@ -82,7 +85,10 @@ python -m venv .venv && source .venv/bin/activate        # Windows: .venv\Script
 pip install torch --index-url https://download.pytorch.org/whl/cpu   # laptop (Colab already has PyTorch)
 pip install -r requirements.txt
 ```
-Python 3.10 or newer. Training needs a GPU (Google Colab T4 is enough); the web app runs on a normal laptop CPU.
+Python 3.10 or newer. Training needs a GPU: it was run on Google Colab (T4) with Colab's own PyTorch. (In a local test
+with the newest CPU-only PyTorch 2.15, training stopped with a "does not require grad" error after an evaluation step;
+it did not occur on Colab, so train on Colab/GPU.) The web app runs on a normal laptop CPU without training:
+`python scripts/download_model.py` fetches the trained model.
 
 ## 2. Data (Phase 1)
 
@@ -90,6 +96,10 @@ Python 3.10 or newer. Training needs a GPU (Google Colab T4 is enough); the web 
 split 70/15/15 (1,052 / 228 / 220) with zero leakage, the same split for both dialects. Sourcing, validation, cleaning
 and vocabulary analysis are documented in the Phase 1 report; the cleaning code is `phase1/04_code/prepare_corpus.py`
 (`python phase1/04_code/prepare_corpus.py` rebuilds the corpus from `phase1/05_raw_data/`).
+
+**Tokenization.** NLLB-200's SentencePiece tokenizer (shared 256k vocabulary) is used for all three languages, with
+the language token added by the tokenizer (`src_lang`/`tgt_lang`). `python scripts/tokenization_stats.py` reports words and
+tokens per sentence, fertility (tokens per word), unknown tokens and the longest sentence → `results/tokenization_stats.md`.
 
 ## 3. Training (`train.py`)
 
@@ -136,8 +146,8 @@ meets the < 300 ms latency target on a laptop.
 ## 6. Web API and interface
 
 ```bash
-uvicorn app.main:app --host 127.0.0.1 --port 8000
-# open http://127.0.0.1:8000  (interactive API docs: http://127.0.0.1:8000/docs)
+python -m uvicorn main:app --host 127.0.0.1 --port 8000
+# open http://127.0.0.1:8000  (Gradio version: /gradio, interactive API docs: /docs)
 ```
 The API loads `outputs/ct2-bikol-int8` if it exists; otherwise it loads the base model + `outputs/lora-bikol` with PyTorch
 (`BIKOL_BACKEND=hf`, `BIKOL_ADAPTER=<folder or hub id>` to choose explicitly).
@@ -150,7 +160,17 @@ The API loads `outputs/ct2-bikol-int8` if it exists; otherwise it loads the base
 { "status": "success", "translated_text": "...", "confidence_score": 0.81, "inference_latency_ms": 142 }
 ```
 `confidence_score` is the geometric mean of the probabilities of the generated tokens (0–1);
-`inference_latency_ms` is the model time for the request. Errors return `{"status": "error", "message": ...}` with
+`inference_latency_ms` is the model time for the request. Extra fields: `source` (`model` or `translation_memory`),
+`confidence_label` (high ≥ 0.70, medium 0.50–0.70, low < 0.50 — thresholds from `results/confidence_calibration.md`),
+`warning` and `unknown_words`.
+
+**Safeguards (`app/guard.py`).** The model always translates, but the user is told how far to trust the result:
+1. *Translation memory* — if the input is one of the 1,500 validated corpus sentences (ignoring case and punctuation),
+   the validated human translation is returned and marked "Verified". Send `"use_memory": false` to force the model.
+   All reported BLEU/chrF++/TER scores come from the model alone (`evaluate.py` does not use the memory).
+2. *Unknown words* — warns when at least half of the words never appeared in the training data.
+3. *Wrong source language* — warns when the text looks like another language than the one selected.
+4. *Low confidence* — warns below 0.50, where about half of the test translations were poor. Errors return `{"status": "error", "message": ...}` with
 HTTP 400 (bad language/empty/too long), 422 (malformed body) or 503 (model not loaded).
 
 **POST /api/v1/feedback** – used by the *Report Inaccurate Translation* button; stores source, output, the user's
@@ -158,9 +178,18 @@ correction and comment in SQLite (`app/feedback.db`, table `feedback`) for futur
 Other endpoints: `GET /api/v1/languages`, `GET /health`.
 
 Web interface (`app/static/index.html`, Bootstrap 5 served locally): language dropdowns, swap button, side-by-side
-input/output, copy-to-clipboard buttons, confidence and latency badges, Ctrl+Enter shortcut, and the report form.
+input/output, real-time translation while typing (can be switched off), copy-to-clipboard buttons, confidence and latency
+badges, warnings, Ctrl+Enter shortcut, and the *Report Inaccurate Translation* form.
 
 Measure live latency: `python scripts/benchmark_api.py` → `results/api_latency_table.md`.
+
+**Speed vs quality on a laptop.** `python scripts/make_vmap.py` writes a vocabulary-reduction file (only word pieces
+used in the train/validation sentences, plus any piece of the input, may be generated). `python scripts/tune_decoding.py` then
+translates test sentences with beam sizes 1, 2 and 4, with and without that reduction, on the CPU, and picks the fastest
+setting within 1 chrF++ point of beam 4 (`results/decoding_tuning.md`). CTranslate2 uses the physical CPU cores
+(override with `BIKOL_THREADS`). The API uses that
+beam size automatically (override with the `BIKOL_BEAMS` environment variable); `/health` shows the value in use.
+The official BLEU/chrF++/TER results above use beam 4.
 
 **Gradio version.** The same server also serves a Gradio interface at `http://127.0.0.1:8000/gradio`
 (`app/gradio_ui.py`), using the same model, API logic and SQLite feedback table. The Bootstrap page remains the main interface
@@ -170,8 +199,7 @@ required by the project instructions; Gradio is an additional demo.
 adapter from the Hugging Face Hub into `outputs/`; then start the app with `uvicorn app.main:app --port 8000`.
 
 **Temporary public link.** `python scripts/gradio_share.py` serves the Gradio demo at a public `https://….gradio.live`
-address (valid while the program runs, up to one week). `scripts/deploy_space.py` can publish a permanent Hugging Face
-Space, but Hugging Face now requires a paid plan for Gradio Spaces, so we use the share link instead.
+address (valid while the program runs, up to one week). (A permanent Hugging Face Space would need a paid plan.)
 
 ## 7. Reproducibility
 

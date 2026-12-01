@@ -3,7 +3,8 @@ app/main.py - Phase 3: REST API + web interface (FastAPI).
 
 Endpoints
   POST /api/v1/translate   {"source_text", "source_lang", "target_lang"}
-                           -> {"status", "translated_text", "confidence_score", "inference_latency_ms"}
+                           -> {"status", "translated_text", "confidence_score", "inference_latency_ms",
+                               "source" (model | translation_memory), "confidence_label", "warning", "unknown_words"}
   POST /api/v1/feedback    "Report Inaccurate Translation" -> saved in SQLite (app/feedback.db)
   GET  /api/v1/feedback    list saved reports (for future retraining)
   GET  /api/v1/languages   supported language codes
@@ -40,6 +41,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 import bikol_config as C  # noqa: E402
 from bikol_translator import Translator  # noqa: E402
+from app.guard import Guard, confidence_label  # noqa: E402
 
 APP_DIR = os.path.dirname(os.path.abspath(__file__))
 DB_PATH = os.environ.get("BIKOL_FEEDBACK_DB", os.path.join(APP_DIR, "feedback.db"))
@@ -49,7 +51,27 @@ BASE_MODEL = os.environ.get("BIKOL_BASE_MODEL", C.BASE_MODEL)
 BACKEND = os.environ.get("BIKOL_BACKEND", "ct2" if os.path.isdir(CT2_DIR) else "hf")
 MAX_CHARS = 500
 
-state = {"translator": None, "error": None, "loaded_at": None}
+
+def api_decoding():
+    """(beam size, vmap) for the web app: BIKOL_BEAMS / BIKOL_VMAP, else the setting chosen by
+    scripts/tune_decoding.py (results/decoding_tuning.md), else beam 4 without vmap."""
+    beams, vmap = C.NUM_BEAMS, False
+    tuned = os.path.join(ROOT, "results", "decoding_tuning.md")
+    if os.path.exists(tuned):
+        import re
+        m = re.search(r"Chosen for the web app: beam size (\d+)(?:, vmap (on|off))?", open(tuned, encoding="utf-8").read())
+        if m:
+            beams, vmap = int(m.group(1)), m.group(2) == "on"
+    if os.environ.get("BIKOL_BEAMS"):
+        beams = int(os.environ["BIKOL_BEAMS"])
+    if os.environ.get("BIKOL_VMAP"):
+        vmap = os.environ["BIKOL_VMAP"].lower() in ("1", "true", "on", "yes")
+    return beams, vmap
+
+
+NUM_BEAMS, USE_VMAP = api_decoding()
+
+state = {"translator": None, "error": None, "loaded_at": None, "guard": None}
 lock = threading.Lock()          # one translation at a time (keeps latency stable and the tokenizer safe)
 
 
@@ -68,11 +90,12 @@ def init_db():
 
 
 def load_model():
+    state["guard"] = Guard(os.path.join(ROOT, "data"))
     try:
         if BACKEND == "ct2":
-            state["translator"] = Translator("ct2", ct2_dir=CT2_DIR)
+            state["translator"] = Translator("ct2", ct2_dir=CT2_DIR, num_beams=NUM_BEAMS, use_vmap=USE_VMAP)
         else:
-            state["translator"] = Translator("hf", base_model=BASE_MODEL, adapter=ADAPTER)
+            state["translator"] = Translator("hf", base_model=BASE_MODEL, adapter=ADAPTER, num_beams=NUM_BEAMS)
         state["translator"].translate(["Good morning."], "eng_Latn", "bcl_South", batch_size=1)   # warm-up
         state["loaded_at"] = datetime.now(timezone.utc).isoformat()
     except Exception as e:          # keep the server up and report the problem on /health
@@ -94,6 +117,7 @@ class TranslateRequest(BaseModel):
     source_text: str = Field(..., examples=["Hain ka maduman?"])
     source_lang: str = Field(..., examples=["bcl_North"])
     target_lang: str = Field(..., examples=["eng_Latn"])
+    use_memory: bool = Field(True, description="return the validated corpus translation when the input is a corpus sentence")
 
 
 class FeedbackRequest(BaseModel):
@@ -129,7 +153,7 @@ class NotReady(Exception):
     pass
 
 
-def run_translation(text, src, tgt):
+def run_translation(text, src, tgt, use_memory=True):
     """Shared by the REST API and the Gradio page. Raises ValueError (bad input) or NotReady (model)."""
     text = (text or "").strip()
     if not text:
@@ -139,14 +163,24 @@ def run_translation(text, src, tgt):
     msg = check_langs(src, tgt)
     if msg:
         raise ValueError(msg)
+    guard = state["guard"]
+    t0 = time.perf_counter()
+    memory = guard.lookup(text, src, tgt) if (use_memory and guard) else None
+    if memory is not None:                      # validated human translation from the corpus
+        return {"status": "success", "translated_text": memory, "confidence_score": 1.0,
+                "inference_latency_ms": int(round((time.perf_counter() - t0) * 1000)),
+                "source": "translation_memory", "confidence_label": "verified", "warning": None, "unknown_words": []}
     if state["translator"] is None:
         raise NotReady(f"Model not loaded. {state['error'] or 'Still loading, try again.'}")
     with lock:
         t0 = time.perf_counter()
         out = state["translator"].translate([text], src, tgt, batch_size=1)[0]
         latency = (time.perf_counter() - t0) * 1000
-    return {"status": "success", "translated_text": out["text"],
-            "confidence_score": round(out["confidence"], 2), "inference_latency_ms": int(round(latency))}
+    conf = round(out["confidence"], 2)
+    warning, unknown = guard.check(text, src, conf) if guard else (None, [])
+    return {"status": "success", "translated_text": out["text"], "confidence_score": conf,
+            "inference_latency_ms": int(round(latency)),
+            "source": "model", "confidence_label": confidence_label(conf), "warning": warning, "unknown_words": unknown}
 
 
 def save_feedback(d):
@@ -170,7 +204,7 @@ def save_feedback(d):
 @app.post("/api/v1/translate")
 def translate(req: TranslateRequest):
     try:
-        return run_translation(req.source_text, req.source_lang, req.target_lang)
+        return run_translation(req.source_text, req.source_lang, req.target_lang, req.use_memory)
     except ValueError as e:
         return error(400, str(e))
     except NotReady as e:
@@ -201,7 +235,8 @@ def languages():
 
 @app.get("/health")
 def health():
-    return {"status": "ok" if state["translator"] else "error", "backend": BACKEND,
+    return {"status": "ok" if state["translator"] else "error", "backend": BACKEND, "num_beams": NUM_BEAMS,
+            "vmap": bool(state["translator"] and getattr(state["translator"], "use_vmap", False)),
             "model": CT2_DIR if BACKEND == "ct2" else f"{BASE_MODEL} + {ADAPTER}",
             "loaded_at": state["loaded_at"], "error": state["error"]}
 

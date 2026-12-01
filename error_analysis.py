@@ -96,7 +96,8 @@ def build(a):
         d = C.direction_name(s_, t_)
         g = p[p.direction == d]
         low = g.sort_values("sentence_chrf").head(a.per_group).assign(sample="lowest chrF++")
-        mid = g[(g.sentence_chrf >= 35) & (g.sentence_chrf <= 65)].sample(9, random_state=3).head(a.per_group)
+        pool = g[(g.sentence_chrf >= 35) & (g.sentence_chrf <= 65)]
+        mid = pool.sample(min(9, len(pool)), random_state=3).head(a.per_group)   # same picks as long as the pool has 9+
         parts += [low, mid.assign(sample="partially correct (chrF++ 35-65, random)")]
     sel = pd.concat(parts).reset_index(drop=True)
     cats, hints = [], []

@@ -39,7 +39,8 @@ def main():
     for src, tgt in C.DIRECTIONS:
         for text in list(test[C.LANGUAGES[src][2]])[:a.per_direction]:
             t0 = time.perf_counter()
-            r = requests.post(a.url + "/api/v1/translate", json={"source_text": text, "source_lang": src, "target_lang": tgt},
+            r = requests.post(a.url + "/api/v1/translate", json={"source_text": text, "source_lang": src, "target_lang": tgt,
+                                    "use_memory": False},   # time the model, not the corpus lookup
                               timeout=60).json()
             rt = (time.perf_counter() - t0) * 1000
             rows.append({"direction": C.direction_name(src, tgt), "input_words": len(text.split()),
@@ -53,7 +54,8 @@ def main():
                                                 inf_p95=("inference_latency_ms", lambda x: x.quantile(.95)),
                                                 rt_mean=("round_trip_ms", "mean")).round(0)
     under = (df.inference_latency_ms < 300).mean() * 100
-    lines = [f"Machine: {platform.processor() or platform.machine()} ({os.cpu_count()} CPU threads), backend: {health['backend']}", "",
+    lines = [f"Machine: {platform.processor() or platform.machine()} ({os.cpu_count()} CPU threads), backend: {health['backend']}, "
+             f"beam size: {health.get('num_beams')}, vocabulary reduction: {'on' if health.get('vmap') else 'off'}", "",
              "| Input length | Requests | Mean inference ms | p95 inference ms | Mean round trip ms |", "|---|---|---|---|---|"]
     for k, r in g.iterrows():
         lines.append(f"| {k} | {int(r.n)} | {int(r.inf_mean)} | {int(r.inf_p95)} | {int(r.rt_mean)} |")
