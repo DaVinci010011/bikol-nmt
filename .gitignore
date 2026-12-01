@@ -1,0 +1,7 @@
+outputs/
+checkpoints/
+__pycache__/
+*.pyc
+app/feedback.db
+.ipynb_checkpoints/
+.venv/

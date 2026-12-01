@@ -1,0 +1,16 @@
+# Tested versions (Python 3.10-3.13). PyTorch: use the version already installed on Colab,
+# or on a laptop: pip install torch --index-url https://download.pytorch.org/whl/cpu
+transformers==4.57.6
+peft==0.17.1
+accelerate==1.10.1
+datasets==4.8.5
+sentencepiece>=0.2.0
+protobuf>=4.25
+sacrebleu==2.4.3
+ctranslate2==4.9.1
+pandas>=2.0
+matplotlib>=3.7
+fastapi==0.165.0
+uvicorn==0.55.0
+requests>=2.31
+huggingface_hub>=0.34
