@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catanduanes Bikol Translator</title>
+  <link rel="icon" href="data:,">
+  <!-- Bootstrap 5 (served locally so the demo works offline) -->
+  <link rel="stylesheet" href="/static/bootstrap.min.css">
+  <style>
+    body { background: #f5f6f8; }
+    .pane textarea { min-height: 210px; resize: vertical; font-size: 1.1rem; }
+    .pane .output { min-height: 210px; font-size: 1.1rem; white-space: pre-wrap; background: #fff; }
+    .swap-col { display: flex; align-items: center; justify-content: center; }
+    .meta-badge { font-size: .85rem; }
+    footer { font-size: .85rem; }
+  </style>
+</head>
+<body>
+<nav class="navbar bg-dark border-bottom border-body mb-4" data-bs-theme="dark">
+  <div class="container">
+    <span class="navbar-brand">Catanduanes Bikol Translator</span>
+    <span class="navbar-text small">English &middot; Viracnon &middot; Pandan Bikol &mdash; NLLB-200 + LoRA</span>
+  </div>
+</nav>
+
+<main class="container">
+  <div id="alert" class="alert alert-danger d-none" role="alert"></div>
+
+  <div class="row g-3">
+    <!-- Source pane -->
+    <div class="col-lg pane">
+      <div class="card shadow-sm h-100">
+        <div class="card-header d-flex gap-2 align-items-center">
+          <label for="srcLang" class="form-label mb-0 fw-semibold">From</label>
+          <select id="srcLang" class="form-select form-select-sm"></select>
+        </div>
+        <div class="card-body">
+          <textarea id="srcText" class="form-control" maxlength="500" placeholder="Type a sentence to translate..."></textarea>
+          <div class="d-flex justify-content-between mt-2">
+            <small class="text-muted"><span id="charCount">0</span>/500</small>
+            <button id="copySrc" class="btn btn-outline-secondary btn-sm" type="button">Copy</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-auto swap-col">
+      <button id="swapBtn" class="btn btn-light border" type="button" title="Swap languages" aria-label="Swap languages">&#8646;</button>
+    </div>
+
+    <!-- Target pane -->
+    <div class="col-lg pane">
+      <div class="card shadow-sm h-100">
+        <div class="card-header d-flex gap-2 align-items-center">
+          <label for="tgtLang" class="form-label mb-0 fw-semibold">To</label>
+          <select id="tgtLang" class="form-select form-select-sm"></select>
+        </div>
+        <div class="card-body">
+          <div id="tgtText" class="form-control output" aria-live="polite"><span class="text-muted">Translation will appear here.</span></div>
+          <div class="d-flex justify-content-between align-items-center mt-2 flex-wrap gap-2">
+            <div>
+              <span id="confBadge" class="badge text-bg-secondary meta-badge d-none"></span>
+              <span id="latBadge" class="badge text-bg-light border meta-badge d-none"></span>
+            </div>
+            <div class="d-flex gap-2">
+              <button id="copyTgt" class="btn btn-outline-secondary btn-sm" type="button" disabled>Copy</button>
+              <button id="reportBtn" class="btn btn-outline-danger btn-sm" type="button" disabled
+                      data-bs-toggle="modal" data-bs-target="#reportModal">Report Inaccurate Translation</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="text-center my-4">
+    <button id="translateBtn" class="btn btn-primary btn-lg px-5" type="button">
+      <span id="spin" class="spinner-border spinner-border-sm me-2 d-none" aria-hidden="true"></span>Translate
+    </button>
+    <div class="form-text">Shortcut: Ctrl + Enter</div>
+  </div>
+</main>
+
+<!-- Report modal -->
+<div class="modal fade" id="reportModal" tabindex="-1" aria-labelledby="reportTitle" aria-hidden="true">
+  <div class="modal-dialog">
+    <form class="modal-content" id="reportForm">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="reportTitle">Report Inaccurate Translation</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p class="small text-muted mb-2">Your report is saved and used to improve the model in future training.</p>
+        <dl class="small mb-3">
+          <dt>Source</dt><dd id="repSrc"></dd>
+          <dt>Translation</dt><dd id="repTgt"></dd>
+        </dl>
+        <label for="repSuggest" class="form-label">Correct translation (optional)</label>
+        <textarea id="repSuggest" class="form-control mb-2" rows="2" maxlength="500"></textarea>
+        <label for="repComment" class="form-label">What is wrong? (optional)</label>
+        <input id="repComment" class="form-control" maxlength="300" placeholder="e.g. wrong word, wrong tense, Tagalog word">
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+        <button type="submit" class="btn btn-danger" id="repSubmit">Submit report</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div id="toast" class="toast text-bg-success" role="status" aria-live="polite" aria-atomic="true">
+    <div class="d-flex"><div class="toast-body" id="toastMsg"></div>
+      <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button></div>
+  </div>
+</div>
+
+<footer class="container text-center text-muted py-4">
+  Low-Resource NMT for Northern &amp; Southern Catanduanes Bikol &middot; Perlas, Araojo, Icaranom, Castilla
+</footer>
+
+<script src="/static/bootstrap.bundle.min.js"></script>
+<script>
+  const $ = id => document.getElementById(id);
+  let last = null;                 // last successful translation (for copy + report)
+
+  function showError(msg) { $('alert').textContent = msg; $('alert').classList.remove('d-none'); }
+  function clearError() { $('alert').classList.add('d-none'); }
+  function toast(msg, ok = true) {
+    $('toast').className = 'toast ' + (ok ? 'text-bg-success' : 'text-bg-danger');
+    $('toastMsg').textContent = msg;
+    bootstrap.Toast.getOrCreateInstance($('toast'), { delay: 2500 }).show();
+  }
+  async function copyText(text) {
+    try { await navigator.clipboard.writeText(text); toast('Copied to clipboard'); }
+    catch (e) {                      // fallback for http:// pages without clipboard permission
+      const t = document.createElement('textarea'); t.value = text; document.body.appendChild(t);
+      t.select(); document.execCommand('copy'); t.remove(); toast('Copied to clipboard');
+    }
+  }
+
+  async function loadLanguages() {
+    const fallback = [{ code: 'eng_Latn', name: 'English' }, { code: 'bcl_South', name: 'Viracnon (Southern Catanduanes Bikol)' },
+                      { code: 'bcl_North', name: 'Pandan Bikol (Northern Catanduanes Bikol)' }];
+    let langs = fallback;
+    try { const r = await fetch('/api/v1/languages'); if (r.ok) langs = (await r.json()).languages; } catch (e) {}
+    for (const sel of [$('srcLang'), $('tgtLang')]) {
+      sel.innerHTML = langs.map(l => `<option value="${l.code}">${l.name}</option>`).join('');
+    }
+    $('srcLang').value = 'eng_Latn'; $('tgtLang').value = 'bcl_South';
+  }
+
+  function resetOutput() {
+    last = null;
+    $('tgtText').innerHTML = '<span class="text-muted">Translation will appear here.</span>';
+    for (const id of ['confBadge', 'latBadge']) $(id).classList.add('d-none');
+    $('copyTgt').disabled = true; $('reportBtn').disabled = true;
+  }
+
+  async function translate() {
+    clearError();
+    const text = $('srcText').value.trim();
+    const src = $('srcLang').value, tgt = $('tgtLang').value;
+    if (!text) { showError('Please type a sentence first.'); return; }
+    if (src === tgt) { showError('Please choose two different languages.'); return; }
+    $('translateBtn').disabled = true; $('spin').classList.remove('d-none');
+    try {
+      const r = await fetch('/api/v1/translate', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ source_text: text, source_lang: src, target_lang: tgt }) });
+      const data = await r.json();
+      if (!r.ok || data.status !== 'success') throw new Error(data.message || ('HTTP ' + r.status));
+      last = { source_text: text, source_lang: src, target_lang: tgt, translated_text: data.translated_text,
+               confidence_score: data.confidence_score };
+      $('tgtText').textContent = data.translated_text || '(empty translation)';
+      const c = data.confidence_score;
+      $('confBadge').className = 'badge meta-badge ' + (c >= 0.6 ? 'text-bg-success' : c >= 0.35 ? 'text-bg-warning' : 'text-bg-danger');
+      $('confBadge').textContent = 'Confidence ' + Math.round(c * 100) + '%';
+      $('latBadge').textContent = data.inference_latency_ms + ' ms';
+      for (const id of ['confBadge', 'latBadge']) $(id).classList.remove('d-none');
+      $('copyTgt').disabled = false; $('reportBtn').disabled = false;
+    } catch (e) {
+      resetOutput(); showError('Translation failed: ' + e.message);
+    } finally {
+      $('translateBtn').disabled = false; $('spin').classList.add('d-none');
+    }
+  }
+
+  $('translateBtn').addEventListener('click', translate);
+  $('srcText').addEventListener('keydown', e => { if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) translate(); });
+  $('srcText').addEventListener('input', () => { $('charCount').textContent = $('srcText').value.length; });
+  $('copySrc').addEventListener('click', () => copyText($('srcText').value));
+  $('copyTgt').addEventListener('click', () => last && copyText(last.translated_text));
+  $('swapBtn').addEventListener('click', () => {
+    const s = $('srcLang').value; $('srcLang').value = $('tgtLang').value; $('tgtLang').value = s;
+    if (last) { $('srcText').value = last.translated_text; $('charCount').textContent = $('srcText').value.length; }
+    resetOutput();
+  });
+  for (const id of ['srcLang', 'tgtLang']) $(id).addEventListener('change', resetOutput);
+
+  $('reportModal').addEventListener('show.bs.modal', () => {
+    $('repSrc').textContent = last ? last.source_text : '';
+    $('repTgt').textContent = last ? last.translated_text : '';
+    $('repSuggest').value = ''; $('repComment').value = '';
+  });
+  $('reportForm').addEventListener('submit', async e => {
+    e.preventDefault();
+    if (!last) return;
+    $('repSubmit').disabled = true;
+    try {
+      const r = await fetch('/api/v1/feedback', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ ...last, suggested_translation: $('repSuggest').value, comment: $('repComment').value }) });
+      const data = await r.json();
+      if (!r.ok || data.status !== 'success') throw new Error(data.message || ('HTTP ' + r.status));
+      bootstrap.Modal.getInstance($('reportModal')).hide();
+      toast('Report saved. Thank you!');
+    } catch (err) { toast('Could not save report: ' + err.message, false); }
+    finally { $('repSubmit').disabled = false; }
+  });
+
+  loadLanguages();
+</script>
+</body>
+</html>

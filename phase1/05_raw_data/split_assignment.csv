@@ -1,0 +1,1501 @@
+sentence_id,group_id,category,split
+S0001,,Greetings and introductions,train
+S0002,,Greetings and introductions,train
+S0003,,Daily conversations,train
+S0004,,Greetings and introductions,train
+S0005,,Greetings and introductions,train
+S0006,,Greetings and introductions,test
+S0007,,Greetings and introductions,train
+S0008,,Greetings and introductions,train
+S0009,,Greetings and introductions,train
+S0010,,Greetings and introductions,test
+S0011,,Greetings and introductions,val
+S0012,,Greetings and introductions,train
+S0013,,Greetings and introductions,train
+S0014,,Greetings and introductions,train
+S0015,,Greetings and introductions,train
+S0016,,Greetings and introductions,train
+S0017,,Greetings and introductions,test
+S0018,,Greetings and introductions,train
+S0019,,Greetings and introductions,val
+S0020,,Greetings and introductions,train
+S0021,,Greetings and introductions,train
+S0022,,Greetings and introductions,val
+S0023,,Greetings and introductions,train
+S0024,,Greetings and introductions,train
+S0025,,Greetings and introductions,train
+S0026,,Greetings and introductions,test
+S0027,,Greetings and introductions,train
+S0028,,Greetings and introductions,train
+S0029,,Greetings and introductions,train
+S0030,,Greetings and introductions,train
+S0031,,Greetings and introductions,train
+S0032,,Greetings and introductions,train
+S0033,,Greetings and introductions,train
+S0034,,Greetings and introductions,train
+S0035,,Greetings and introductions,val
+S0036,,Greetings and introductions,val
+S0037,,Greetings and introductions,test
+S0038,,Greetings and introductions,train
+S0039,,Greetings and introductions,train
+S0040,,Greetings and introductions,train
+S0041,,Greetings and introductions,train
+S0042,,Greetings and introductions,val
+S0043,,Greetings and introductions,train
+S0044,,Greetings and introductions,train
+S0045,,Greetings and introductions,train
+S0046,,Greetings and introductions,val
+S0047,,Greetings and introductions,val
+S0048,,Greetings and introductions,train
+S0049,,Greetings and introductions,train
+S0050,,Greetings and introductions,train
+S0051,,Greetings and introductions,train
+S0052,,Greetings and introductions,train
+S0053,,Greetings and introductions,train
+S0054,,Greetings and introductions,train
+S0055,,Greetings and introductions,train
+S0056,,Greetings and introductions,val
+S0057,,Greetings and introductions,train
+S0058,,Greetings and introductions,train
+S0059,,Greetings and introductions,test
+S0060,,Greetings and introductions,train
+S0061,,Greetings and introductions,test
+S0062,,Greetings and introductions,train
+S0063,,Greetings and introductions,test
+S0064,,Greetings and introductions,val
+S0065,,Greetings and introductions,train
+S0066,,Greetings and introductions,test
+S0067,,Greetings and introductions,train
+S0068,,Greetings and introductions,train
+S0069,,Greetings and introductions,val
+S0070,,Greetings and introductions,val
+S0071,,Greetings and introductions,test
+S0072,,Greetings and introductions,train
+S0073,,Greetings and introductions,train
+S0074,,Greetings and introductions,train
+S0075,,Greetings and introductions,train
+S0076,,Greetings and introductions,train
+S0077,,Greetings and introductions,train
+S0078,,Greetings and introductions,test
+S0079,,Greetings and introductions,test
+S0080,,Greetings and introductions,train
+S0081,,Greetings and introductions,train
+S0082,,Daily conversations,train
+S0083,,Daily conversations,train
+S0084,,Daily conversations,train
+S0085,,Daily conversations,val
+S0086,,Daily conversations,train
+S0087,,Daily conversations,train
+S0088,,Daily conversations,val
+S0089,,Daily conversations,val
+S0090,,Daily conversations,test
+S0091,,Daily conversations,train
+S0092,,Daily conversations,train
+S0093,,Daily conversations,train
+S0094,,Daily conversations,train
+S0095,,Daily conversations,train
+S0096,,Daily conversations,test
+S0097,,Daily conversations,train
+S0098,,Daily conversations,train
+S0099,,Daily conversations,train
+S0100,,Daily conversations,train
+S0101,,Daily conversations,train
+S0102,,Daily conversations,val
+S0103,,Daily conversations,train
+S0104,,Daily conversations,train
+S0105,,Daily conversations,train
+S0106,,Daily conversations,train
+S0107,,Daily conversations,train
+S0108,,Daily conversations,test
+S0109,,Daily conversations,train
+S0110,,Daily conversations,train
+S0111,,Daily conversations,train
+S0112,,Daily conversations,val
+S0113,,Daily conversations,train
+S0114,,Daily conversations,train
+S0115,,Daily conversations,train
+S0116,,Daily conversations,test
+S0117,,Daily conversations,train
+S0118,,Daily conversations,train
+S0119,,Daily conversations,train
+S0120,,Daily conversations,val
+S0121,,Daily conversations,train
+S0122,,Daily conversations,train
+S0123,,Daily conversations,train
+S0124,,Daily conversations,val
+S0125,,Daily conversations,train
+S0126,,Daily conversations,train
+S0127,,Daily conversations,train
+S0128,,Daily conversations,train
+S0129,,Daily conversations,train
+S0130,,Daily conversations,train
+S0131,,Daily conversations,train
+S0132,,Daily conversations,train
+S0133,,Daily conversations,train
+S0134,,Daily conversations,train
+S0135,,Daily conversations,train
+S0136,,Daily conversations,train
+S0137,,Daily conversations,test
+S0138,,Daily conversations,train
+S0139,,Daily conversations,train
+S0140,,Daily conversations,train
+S0141,,Daily conversations,train
+S0142,,Daily conversations,train
+S0143,,Daily conversations,val
+S0144,,Daily conversations,train
+S0145,,Daily conversations,train
+S0146,,Daily conversations,val
+S0147,,Daily conversations,val
+S0148,,Daily conversations,test
+S0149,,Daily conversations,test
+S0150,,Daily conversations,val
+S0151,,Daily conversations,test
+S0152,,Daily conversations,train
+S0153,,Daily conversations,train
+S0154,,Daily conversations,train
+S0155,,Daily conversations,train
+S0156,,Daily conversations,test
+S0157,,Daily conversations,train
+S0158,,Daily conversations,val
+S0159,,Daily conversations,train
+S0160,,Daily conversations,train
+S0161,,Daily conversations,train
+S0162,,Daily conversations,train
+S0163,,Daily conversations,train
+S0164,,Daily conversations,val
+S0165,,Daily conversations,val
+S0166,,Daily conversations,test
+S0167,,Daily conversations,test
+S0168,,Daily conversations,val
+S0169,,Daily conversations,val
+S0170,,Daily conversations,train
+S0171,,Daily conversations,train
+S0172,,Daily conversations,test
+S0173,,Daily conversations,train
+S0174,,Daily conversations,test
+S0175,,Daily conversations,test
+S0176,,Daily conversations,train
+S0177,,Daily conversations,train
+S0178,,Daily conversations,train
+S0179,,Daily conversations,val
+S0180,,Daily conversations,train
+S0181,,Daily conversations,train
+S0182,,Daily conversations,train
+S0183,,Daily conversations,train
+S0184,,Daily conversations,train
+S0185,,Daily conversations,test
+S0186,,Daily conversations,train
+S0187,,Daily conversations,test
+S0188,,Daily conversations,train
+S0189,,Daily conversations,train
+S0190,,Daily conversations,train
+S0191,,Daily conversations,val
+S0192,,Daily conversations,train
+S0193,,Daily conversations,train
+S0194,,Daily conversations,train
+S0195,,Daily conversations,test
+S0196,,Daily conversations,train
+S0197,,Daily conversations,train
+S0198,,Daily conversations,train
+S0199,,Daily conversations,test
+S0200,,Daily conversations,train
+S0201,G01,"Past, present, and future",train
+S0202,G01,"Past, present, and future",train
+S0203,G01,"Past, present, and future",train
+S0204,G02,"Past, present, and future",train
+S0205,G02,"Past, present, and future",train
+S0206,G02,"Past, present, and future",train
+S0207,G03,"Past, present, and future",train
+S0208,G03,"Past, present, and future",train
+S0209,G03,"Past, present, and future",train
+S0210,G04,"Past, present, and future",train
+S0211,G04,"Past, present, and future",train
+S0212,G04,"Past, present, and future",train
+S0213,G05,"Past, present, and future",test
+S0214,G05,"Past, present, and future",test
+S0215,G05,"Past, present, and future",test
+S0216,G06,"Past, present, and future",train
+S0217,G06,"Past, present, and future",train
+S0218,G06,"Past, present, and future",train
+S0219,G07,"Past, present, and future",train
+S0220,G07,"Past, present, and future",train
+S0221,G07,"Past, present, and future",train
+S0222,G08,"Past, present, and future",train
+S0223,G08,"Past, present, and future",train
+S0224,G08,"Past, present, and future",train
+S0225,G09,"Past, present, and future",train
+S0226,G09,"Past, present, and future",train
+S0227,G09,"Past, present, and future",train
+S0228,G10,"Past, present, and future",train
+S0229,G10,"Past, present, and future",train
+S0230,G10,"Past, present, and future",train
+S0231,G11,"Past, present, and future",train
+S0232,G11,"Past, present, and future",train
+S0233,G11,"Past, present, and future",train
+S0234,G12,"Past, present, and future",val
+S0235,G12,"Past, present, and future",val
+S0236,G12,"Past, present, and future",val
+S0237,G13,"Past, present, and future",train
+S0238,G13,"Past, present, and future",train
+S0239,G13,"Past, present, and future",train
+S0240,G14,"Past, present, and future",train
+S0241,G14,"Past, present, and future",train
+S0242,G14,"Past, present, and future",train
+S0243,G15,"Past, present, and future",train
+S0244,G15,"Past, present, and future",train
+S0245,G15,"Past, present, and future",train
+S0246,G16,"Past, present, and future",train
+S0247,G16,"Past, present, and future",train
+S0248,G16,"Past, present, and future",train
+S0249,G17,"Past, present, and future",test
+S0250,G17,"Past, present, and future",test
+S0251,G17,"Past, present, and future",test
+S0252,G18,"Past, present, and future",train
+S0253,G18,"Past, present, and future",train
+S0254,G18,"Past, present, and future",train
+S0255,G19,"Past, present, and future",train
+S0256,G19,"Past, present, and future",train
+S0257,G19,"Past, present, and future",train
+S0258,G20,"Past, present, and future",val
+S0259,G20,"Past, present, and future",val
+S0260,G20,"Past, present, and future",val
+S0261,G21,"Past, present, and future",train
+S0262,G21,"Past, present, and future",train
+S0263,G21,"Past, present, and future",train
+S0264,G22,"Past, present, and future",test
+S0265,G22,"Past, present, and future",test
+S0266,G22,"Past, present, and future",test
+S0267,G23,"Past, present, and future",train
+S0268,G23,"Past, present, and future",train
+S0269,G23,"Past, present, and future",train
+S0270,G24,"Past, present, and future",train
+S0271,G24,"Past, present, and future",train
+S0272,G24,"Past, present, and future",train
+S0273,G25,"Past, present, and future",train
+S0274,G25,"Past, present, and future",train
+S0275,G25,"Past, present, and future",train
+S0276,G26,"Past, present, and future",val
+S0277,G26,"Past, present, and future",val
+S0278,G26,"Past, present, and future",val
+S0279,G27,"Past, present, and future",train
+S0280,G27,"Past, present, and future",train
+S0281,G27,"Past, present, and future",train
+S0282,G28,"Past, present, and future",train
+S0283,G28,"Past, present, and future",train
+S0284,G28,"Past, present, and future",train
+S0285,G29,"Past, present, and future",train
+S0286,G29,"Past, present, and future",train
+S0287,G29,"Past, present, and future",train
+S0288,G30,"Past, present, and future",train
+S0289,G30,"Past, present, and future",train
+S0290,G30,"Past, present, and future",train
+S0291,G31,"Past, present, and future",test
+S0292,G31,"Past, present, and future",test
+S0293,G31,"Past, present, and future",test
+S0294,G32,"Past, present, and future",train
+S0295,G32,"Past, present, and future",train
+S0296,G32,"Past, present, and future",train
+S0297,G33,"Past, present, and future",train
+S0298,G33,"Past, present, and future",train
+S0299,G33,"Past, present, and future",train
+S0300,G34,"Past, present, and future",test
+S0301,G34,"Past, present, and future",test
+S0302,G34,"Past, present, and future",test
+S0303,G35,"Past, present, and future",val
+S0304,G35,"Past, present, and future",val
+S0305,G35,"Past, present, and future",val
+S0306,G36,"Past, present, and future",train
+S0307,G36,"Past, present, and future",train
+S0308,G36,"Past, present, and future",train
+S0309,G37,"Past, present, and future",val
+S0310,G37,"Past, present, and future",val
+S0311,G37,"Past, present, and future",val
+S0312,G38,"Past, present, and future",train
+S0313,G38,"Past, present, and future",train
+S0314,G38,"Past, present, and future",train
+S0315,G39,"Past, present, and future",test
+S0316,G39,"Past, present, and future",test
+S0317,G39,"Past, present, and future",test
+S0318,G40,"Past, present, and future",test
+S0319,G40,"Past, present, and future",test
+S0320,G40,"Past, present, and future",test
+S0321,G41,"Past, present, and future",train
+S0322,G41,"Past, present, and future",train
+S0323,G41,"Past, present, and future",train
+S0324,G42,"Past, present, and future",train
+S0325,G42,"Past, present, and future",train
+S0326,G42,"Past, present, and future",train
+S0327,G43,"Past, present, and future",val
+S0328,G43,"Past, present, and future",val
+S0329,G43,"Past, present, and future",val
+S0330,G44,"Past, present, and future",train
+S0331,G44,"Past, present, and future",train
+S0332,G44,"Past, present, and future",train
+S0333,G45,"Past, present, and future",train
+S0334,G45,"Past, present, and future",train
+S0335,G45,"Past, present, and future",train
+S0336,G46,"Past, present, and future",train
+S0337,G46,"Past, present, and future",train
+S0338,G46,"Past, present, and future",train
+S0339,G47,"Past, present, and future",val
+S0340,G47,"Past, present, and future",val
+S0341,G47,"Past, present, and future",val
+S0342,G48,"Past, present, and future",val
+S0343,G48,"Past, present, and future",val
+S0344,G48,"Past, present, and future",val
+S0345,G49,"Past, present, and future",train
+S0346,G49,"Past, present, and future",train
+S0347,G49,"Past, present, and future",train
+S0348,G50,"Past, present, and future",train
+S0349,G50,"Past, present, and future",train
+S0350,G50,"Past, present, and future",train
+S0351,,Family and relationships,test
+S0352,,Family and relationships,val
+S0353,,Family and relationships,train
+S0354,,Family and relationships,train
+S0355,,Family and relationships,test
+S0356,,Family and relationships,train
+S0357,,Family and relationships,test
+S0358,,Family and relationships,train
+S0359,,Family and relationships,train
+S0360,,Family and relationships,test
+S0361,,Family and relationships,train
+S0362,,Family and relationships,val
+S0363,,Family and relationships,train
+S0364,,Family and relationships,test
+S0365,,Family and relationships,train
+S0366,,Family and relationships,train
+S0367,,Family and relationships,train
+S0368,,Family and relationships,train
+S0369,,Family and relationships,test
+S0370,,Family and relationships,val
+S0371,,Family and relationships,train
+S0372,,Family and relationships,train
+S0373,,Family and relationships,val
+S0374,,Family and relationships,train
+S0375,,Family and relationships,train
+S0376,,Family and relationships,train
+S0377,,Family and relationships,train
+S0378,,Family and relationships,train
+S0379,,Family and relationships,train
+S0380,,Family and relationships,train
+S0381,,Family and relationships,train
+S0382,,Family and relationships,train
+S0383,,Family and relationships,train
+S0384,,Family and relationships,val
+S0385,,Family and relationships,train
+S0386,,Family and relationships,val
+S0387,,Family and relationships,train
+S0388,,Family and relationships,train
+S0389,,Family and relationships,train
+S0390,,Family and relationships,train
+S0391,,Family and relationships,val
+S0392,,Family and relationships,train
+S0393,,Family and relationships,val
+S0394,,Family and relationships,train
+S0395,,Family and relationships,train
+S0396,,Family and relationships,train
+S0397,,Family and relationships,train
+S0398,,Family and relationships,val
+S0399,,Family and relationships,train
+S0400,,Family and relationships,test
+S0401,,Family and relationships,train
+S0402,,Family and relationships,train
+S0403,,Family and relationships,train
+S0404,,Family and relationships,train
+S0405,,Family and relationships,test
+S0406,,Family and relationships,val
+S0407,,Family and relationships,test
+S0408,,Family and relationships,val
+S0409,,Family and relationships,train
+S0410,,Family and relationships,train
+S0411,,Family and relationships,train
+S0412,,Family and relationships,train
+S0413,,Family and relationships,train
+S0414,,Family and relationships,train
+S0415,,Family and relationships,train
+S0416,,Family and relationships,train
+S0417,,Family and relationships,test
+S0418,,Family and relationships,train
+S0419,,Family and relationships,train
+S0420,,Family and relationships,train
+S0421,,Family and relationships,val
+S0422,,Family and relationships,test
+S0423,,Family and relationships,train
+S0424,,Family and relationships,train
+S0425,,Family and relationships,train
+S0426,,Family and relationships,train
+S0427,,Family and relationships,train
+S0428,,Family and relationships,train
+S0429,,Family and relationships,train
+S0430,,Family and relationships,train
+S0431,,Family and relationships,train
+S0432,,Family and relationships,train
+S0433,,Family and relationships,train
+S0434,,Family and relationships,train
+S0435,,Family and relationships,train
+S0436,,Family and relationships,train
+S0437,,Family and relationships,test
+S0438,,Family and relationships,train
+S0439,,Family and relationships,test
+S0440,,Family and relationships,val
+S0441,,Family and relationships,train
+S0442,,Family and relationships,test
+S0443,,Family and relationships,train
+S0444,,Family and relationships,val
+S0445,,Family and relationships,train
+S0446,,School and education,train
+S0447,,School and education,train
+S0448,,School and education,train
+S0449,,School and education,val
+S0450,,School and education,train
+S0451,,School and education,train
+S0452,,School and education,val
+S0453,,School and education,train
+S0454,,School and education,train
+S0455,,School and education,val
+S0456,,School and education,train
+S0457,,School and education,train
+S0458,,School and education,test
+S0459,,School and education,train
+S0460,,School and education,val
+S0461,,School and education,test
+S0462,,School and education,train
+S0463,,School and education,train
+S0464,,School and education,train
+S0465,,School and education,val
+S0466,,School and education,train
+S0467,,School and education,train
+S0468,,School and education,train
+S0469,,School and education,train
+S0470,,School and education,train
+S0471,,School and education,train
+S0472,,School and education,train
+S0473,,School and education,train
+S0474,,School and education,test
+S0475,,School and education,train
+S0476,,School and education,val
+S0477,,School and education,train
+S0478,,School and education,train
+S0479,,School and education,train
+S0480,,School and education,test
+S0481,,School and education,test
+S0482,,School and education,test
+S0483,,School and education,test
+S0484,,School and education,val
+S0485,,School and education,test
+S0486,,School and education,train
+S0487,,School and education,train
+S0488,,School and education,train
+S0489,,School and education,train
+S0490,,School and education,train
+S0491,,School and education,train
+S0492,,School and education,train
+S0493,,School and education,train
+S0494,,School and education,train
+S0495,,School and education,train
+S0496,,School and education,train
+S0497,,School and education,train
+S0498,,School and education,val
+S0499,,School and education,test
+S0500,,School and education,train
+S0501,,School and education,train
+S0502,,School and education,test
+S0503,,School and education,train
+S0504,,School and education,train
+S0505,,School and education,train
+S0506,,School and education,train
+S0507,,School and education,test
+S0508,,School and education,train
+S0509,,School and education,train
+S0510,,School and education,train
+S0511,,School and education,val
+S0512,,School and education,train
+S0513,,School and education,val
+S0514,,School and education,train
+S0515,,School and education,val
+S0516,,School and education,val
+S0517,,School and education,train
+S0518,,School and education,train
+S0519,,School and education,train
+S0520,,School and education,train
+S0521,,School and education,train
+S0522,,School and education,train
+S0523,,School and education,test
+S0524,,School and education,train
+S0525,,School and education,train
+S0526,,School and education,train
+S0527,,School and education,test
+S0528,,School and education,train
+S0529,,School and education,train
+S0530,,School and education,test
+S0531,,School and education,train
+S0532,,School and education,train
+S0533,,School and education,train
+S0534,,School and education,train
+S0535,,School and education,val
+S0536,,School and education,train
+S0537,,School and education,train
+S0538,,School and education,train
+S0539,,School and education,val
+S0540,,School and education,train
+S0541,,Food and household,val
+S0542,,Food and household,train
+S0543,,Food and household,train
+S0544,,Food and household,train
+S0545,,Food and household,train
+S0546,,Food and household,val
+S0547,,Food and household,train
+S0548,,Food and household,train
+S0549,,Food and household,test
+S0550,,Food and household,train
+S0551,,Food and household,train
+S0552,,Food and household,train
+S0553,,Food and household,train
+S0554,,Food and household,test
+S0555,,Food and household,train
+S0556,,Food and household,train
+S0557,,Food and household,train
+S0558,,Food and household,train
+S0559,,Food and household,train
+S0560,,Food and household,train
+S0561,,Food and household,train
+S0562,,Food and household,train
+S0563,,Food and household,test
+S0564,,Food and household,train
+S0565,,Food and household,train
+S0566,,Food and household,test
+S0567,,Food and household,train
+S0568,,Food and household,val
+S0569,,Food and household,train
+S0570,,Food and household,train
+S0571,,Food and household,train
+S0572,,Food and household,train
+S0573,,Food and household,test
+S0574,,Food and household,train
+S0575,,Food and household,train
+S0576,,Food and household,train
+S0577,,Food and household,train
+S0578,,Food and household,test
+S0579,,Food and household,test
+S0580,,Food and household,train
+S0581,,Food and household,val
+S0582,,Food and household,val
+S0583,,Food and household,train
+S0584,,Food and household,train
+S0585,,Food and household,val
+S0586,,Food and household,train
+S0587,,Food and household,val
+S0588,,Food and household,train
+S0589,,Food and household,train
+S0590,,Food and household,test
+S0591,,Food and household,train
+S0592,,Food and household,train
+S0593,,Food and household,test
+S0594,,Food and household,val
+S0595,,Food and household,train
+S0596,,Food and household,train
+S0597,,Food and household,train
+S0598,,Food and household,train
+S0599,,Food and household,train
+S0600,,Food and household,train
+S0601,,Food and household,train
+S0602,,Food and household,train
+S0603,,Food and household,train
+S0604,,Food and household,train
+S0605,,Food and household,val
+S0606,,Food and household,val
+S0607,,Food and household,train
+S0608,,Food and household,val
+S0609,,Food and household,test
+S0610,,Food and household,train
+S0611,,Food and household,val
+S0612,,Food and household,train
+S0613,,Food and household,train
+S0614,,Food and household,val
+S0615,,Food and household,train
+S0616,,Food and household,train
+S0617,,Food and household,train
+S0618,,Food and household,test
+S0619,,Food and household,train
+S0620,,Food and household,test
+S0621,,Food and household,val
+S0622,,Food and household,train
+S0623,,Food and household,train
+S0624,,Food and household,train
+S0625,,Food and household,train
+S0626,,Food and household,train
+S0627,,Food and household,train
+S0628,,Food and household,val
+S0629,,Food and household,train
+S0630,,Food and household,train
+S0631,,Food and household,train
+S0632,,Food and household,train
+S0633,,Food and household,train
+S0634,,Food and household,train
+S0635,,Food and household,test
+S0636,,Food and household,train
+S0637,,Food and household,val
+S0638,,Food and household,train
+S0639,,Food and household,train
+S0640,,Food and household,test
+S0641,,Food and household,test
+S0642,,Food and household,train
+S0643,,Food and household,train
+S0644,,Food and household,train
+S0645,,Food and household,train
+S0646,,Food and household,test
+S0647,,Food and household,val
+S0648,,Food and household,train
+S0649,,Food and household,train
+S0650,,Food and household,train
+S0651,,Transportation and directions,train
+S0652,,Transportation and directions,train
+S0653,,Transportation and directions,val
+S0654,,Transportation and directions,test
+S0655,,Transportation and directions,test
+S0656,,Transportation and directions,train
+S0657,,Transportation and directions,train
+S0658,,Transportation and directions,train
+S0659,,Transportation and directions,val
+S0660,,Transportation and directions,train
+S0661,,Transportation and directions,train
+S0662,,Transportation and directions,train
+S0663,,Transportation and directions,val
+S0664,,Transportation and directions,train
+S0665,,Transportation and directions,train
+S0666,,Transportation and directions,val
+S0667,,Transportation and directions,train
+S0668,,Transportation and directions,train
+S0669,,Transportation and directions,val
+S0670,,Transportation and directions,val
+S0671,,Transportation and directions,train
+S0672,,Transportation and directions,val
+S0673,,Transportation and directions,test
+S0674,,Transportation and directions,val
+S0675,,Transportation and directions,train
+S0676,,Transportation and directions,train
+S0677,,Transportation and directions,train
+S0678,,Transportation and directions,train
+S0679,,Transportation and directions,train
+S0680,,Transportation and directions,val
+S0681,,Transportation and directions,train
+S0682,,Transportation and directions,train
+S0683,,Transportation and directions,train
+S0684,,Transportation and directions,val
+S0685,,Transportation and directions,train
+S0686,,Transportation and directions,train
+S0687,,Transportation and directions,test
+S0688,,Transportation and directions,train
+S0689,,Transportation and directions,train
+S0690,,Transportation and directions,train
+S0691,,Transportation and directions,test
+S0692,,Transportation and directions,train
+S0693,,Transportation and directions,test
+S0694,,Transportation and directions,train
+S0695,,Transportation and directions,train
+S0696,,Transportation and directions,train
+S0697,,Transportation and directions,train
+S0698,,Transportation and directions,train
+S0699,,Transportation and directions,train
+S0700,,Transportation and directions,train
+S0701,,Transportation and directions,val
+S0702,,Transportation and directions,train
+S0703,,Transportation and directions,train
+S0704,,Transportation and directions,train
+S0705,,Transportation and directions,train
+S0706,,Transportation and directions,test
+S0707,,Transportation and directions,test
+S0708,,Transportation and directions,train
+S0709,,Transportation and directions,train
+S0710,,Transportation and directions,train
+S0711,,Transportation and directions,test
+S0712,,Transportation and directions,train
+S0713,,Transportation and directions,val
+S0714,,Transportation and directions,val
+S0715,,Transportation and directions,train
+S0716,,Transportation and directions,train
+S0717,,Transportation and directions,train
+S0718,,Transportation and directions,train
+S0719,,Transportation and directions,val
+S0720,,Transportation and directions,train
+S0721,,Transportation and directions,train
+S0722,,Transportation and directions,train
+S0723,,Transportation and directions,train
+S0724,,Transportation and directions,train
+S0725,,Transportation and directions,train
+S0726,,Transportation and directions,train
+S0727,,Transportation and directions,train
+S0728,,Transportation and directions,train
+S0729,,Transportation and directions,train
+S0730,,Transportation and directions,test
+S0731,,Transportation and directions,train
+S0732,,Transportation and directions,train
+S0733,,Transportation and directions,train
+S0734,,Transportation and directions,test
+S0735,,Transportation and directions,train
+S0736,,Transportation and directions,train
+S0737,,Transportation and directions,train
+S0738,,Transportation and directions,train
+S0739,,Transportation and directions,test
+S0740,,Transportation and directions,train
+S0741,,Transportation and directions,test
+S0742,,Transportation and directions,train
+S0743,,Transportation and directions,test
+S0744,,Transportation and directions,train
+S0745,,Transportation and directions,train
+S0746,,Weather and environment,train
+S0747,,Weather and environment,train
+S0748,,Weather and environment,test
+S0749,,Weather and environment,train
+S0750,,Weather and environment,val
+S0751,,Weather and environment,val
+S0752,,Weather and environment,val
+S0753,,Weather and environment,train
+S0754,,Weather and environment,train
+S0755,,Weather and environment,train
+S0756,,Weather and environment,test
+S0757,,Weather and environment,val
+S0758,,Weather and environment,test
+S0759,,Weather and environment,train
+S0760,,Weather and environment,train
+S0761,,Weather and environment,train
+S0762,,Weather and environment,test
+S0763,,Weather and environment,train
+S0764,,Weather and environment,test
+S0765,,Weather and environment,train
+S0766,,Weather and environment,train
+S0767,,Weather and environment,train
+S0768,,Weather and environment,train
+S0769,,Weather and environment,train
+S0770,,Weather and environment,train
+S0771,,Weather and environment,train
+S0772,,Weather and environment,train
+S0773,,Weather and environment,train
+S0774,,Weather and environment,train
+S0775,,Weather and environment,train
+S0776,,Weather and environment,train
+S0777,,Weather and environment,train
+S0778,,Weather and environment,val
+S0779,,Weather and environment,test
+S0780,,Weather and environment,val
+S0781,,Weather and environment,train
+S0782,,Weather and environment,val
+S0783,,Weather and environment,train
+S0784,,Weather and environment,train
+S0785,,Weather and environment,train
+S0786,,Weather and environment,train
+S0787,,Weather and environment,train
+S0788,,Weather and environment,train
+S0789,,Weather and environment,train
+S0790,,Weather and environment,train
+S0791,,Weather and environment,val
+S0792,,Weather and environment,train
+S0793,,Weather and environment,val
+S0794,,Weather and environment,train
+S0795,,Weather and environment,train
+S0796,,Weather and environment,test
+S0797,,Weather and environment,test
+S0798,,Weather and environment,train
+S0799,,Weather and environment,train
+S0800,,Weather and environment,train
+S0801,,Weather and environment,train
+S0802,,Weather and environment,test
+S0803,,Weather and environment,train
+S0804,,Weather and environment,train
+S0805,,Weather and environment,train
+S0806,,Weather and environment,train
+S0807,,Weather and environment,train
+S0808,,Weather and environment,val
+S0809,,Weather and environment,test
+S0810,,Weather and environment,train
+S0811,,Weather and environment,test
+S0812,,Weather and environment,val
+S0813,,Weather and environment,train
+S0814,,Weather and environment,train
+S0815,,Weather and environment,train
+S0816,,Weather and environment,train
+S0817,,Weather and environment,train
+S0818,,Weather and environment,test
+S0819,,Weather and environment,train
+S0820,,Weather and environment,val
+S0821,,Weather and environment,train
+S0822,,Weather and environment,train
+S0823,,Weather and environment,train
+S0824,,Weather and environment,train
+S0825,,Weather and environment,train
+S0826,,Weather and environment,train
+S0827,,Weather and environment,train
+S0828,,Weather and environment,test
+S0829,,Weather and environment,train
+S0830,,Weather and environment,val
+S0831,,Health and emergencies,train
+S0832,,Health and emergencies,train
+S0833,,Health and emergencies,train
+S0834,,Health and emergencies,test
+S0835,,Health and emergencies,train
+S0836,,Health and emergencies,train
+S0837,,Health and emergencies,test
+S0838,,Health and emergencies,train
+S0839,,Health and emergencies,val
+S0840,,Health and emergencies,train
+S0841,,Health and emergencies,test
+S0842,,Health and emergencies,train
+S0843,,Health and emergencies,train
+S0844,,Health and emergencies,train
+S0845,,Health and emergencies,train
+S0846,,Health and emergencies,train
+S0847,,Health and emergencies,test
+S0848,,Health and emergencies,test
+S0849,,Health and emergencies,train
+S0850,,Health and emergencies,val
+S0851,,Health and emergencies,train
+S0852,,Health and emergencies,train
+S0853,,Health and emergencies,train
+S0854,,Health and emergencies,train
+S0855,,Health and emergencies,train
+S0856,,Health and emergencies,train
+S0857,,Health and emergencies,train
+S0858,,Health and emergencies,val
+S0859,,Health and emergencies,test
+S0860,,Health and emergencies,val
+S0861,,Health and emergencies,train
+S0862,,Health and emergencies,val
+S0863,,Health and emergencies,train
+S0864,,Health and emergencies,val
+S0865,,Health and emergencies,train
+S0866,,Health and emergencies,test
+S0867,,Health and emergencies,train
+S0868,,Health and emergencies,train
+S0869,,Health and emergencies,val
+S0870,,Health and emergencies,train
+S0871,,Health and emergencies,train
+S0872,,Health and emergencies,test
+S0873,,Health and emergencies,train
+S0874,,Health and emergencies,val
+S0875,,Health and emergencies,train
+S0876,,Health and emergencies,train
+S0877,,Health and emergencies,train
+S0878,,Health and emergencies,train
+S0879,,Health and emergencies,train
+S0880,,Health and emergencies,val
+S0881,,Health and emergencies,train
+S0882,,Health and emergencies,train
+S0883,,Health and emergencies,train
+S0884,,Health and emergencies,val
+S0885,,Health and emergencies,train
+S0886,,Health and emergencies,train
+S0887,,Health and emergencies,train
+S0888,,Health and emergencies,train
+S0889,,Health and emergencies,train
+S0890,,Health and emergencies,val
+S0891,,Health and emergencies,val
+S0892,,Health and emergencies,train
+S0893,,Health and emergencies,train
+S0894,,Health and emergencies,train
+S0895,,Health and emergencies,train
+S0896,,Health and emergencies,train
+S0897,,Health and emergencies,test
+S0898,,Health and emergencies,train
+S0899,,Health and emergencies,train
+S0900,,Health and emergencies,test
+S0901,,Health and emergencies,train
+S0902,,Health and emergencies,train
+S0903,,Health and emergencies,train
+S0904,,Health and emergencies,train
+S0905,,Health and emergencies,train
+S0906,,Health and emergencies,train
+S0907,,Health and emergencies,train
+S0908,,Health and emergencies,train
+S0909,,Health and emergencies,train
+S0910,,Health and emergencies,test
+S0911,,Health and emergencies,val
+S0912,,Health and emergencies,test
+S0913,,Health and emergencies,val
+S0914,,Health and emergencies,train
+S0915,,Health and emergencies,train
+S0916,,Health and emergencies,train
+S0917,,Health and emergencies,train
+S0918,,Health and emergencies,train
+S0919,,Health and emergencies,train
+S0920,,Health and emergencies,test
+S0921,,Health and emergencies,test
+S0922,,Health and emergencies,train
+S0923,,Health and emergencies,train
+S0924,,Health and emergencies,val
+S0925,,Health and emergencies,train
+S0926,,Health and emergencies,train
+S0927,,Health and emergencies,train
+S0928,,Health and emergencies,train
+S0929,,Health and emergencies,train
+S0930,,Health and emergencies,test
+S0931,,Work and occupations,train
+S0932,,Work and occupations,val
+S0933,,Work and occupations,test
+S0934,,Work and occupations,train
+S0935,,Work and occupations,val
+S0936,,Work and occupations,val
+S0937,,Work and occupations,train
+S0938,,Work and occupations,train
+S0939,,Work and occupations,train
+S0940,,Work and occupations,train
+S0941,,Work and occupations,val
+S0942,,Work and occupations,val
+S0943,,Work and occupations,test
+S0944,,Work and occupations,test
+S0945,,Work and occupations,test
+S0946,,Work and occupations,train
+S0947,,Work and occupations,train
+S0948,,Work and occupations,test
+S0949,,Work and occupations,train
+S0950,,Work and occupations,val
+S0951,,Work and occupations,train
+S0952,,Work and occupations,val
+S0953,,Work and occupations,train
+S0954,,Work and occupations,val
+S0955,,Work and occupations,train
+S0956,,Work and occupations,train
+S0957,,Work and occupations,train
+S0958,,Work and occupations,test
+S0959,,Work and occupations,train
+S0960,,Work and occupations,test
+S0961,,Work and occupations,val
+S0962,,Work and occupations,test
+S0963,,Work and occupations,train
+S0964,,Work and occupations,train
+S0965,,Work and occupations,train
+S0966,,Work and occupations,test
+S0967,,Work and occupations,train
+S0968,,Work and occupations,train
+S0969,,Work and occupations,train
+S0970,,Work and occupations,train
+S0971,,Work and occupations,train
+S0972,,Work and occupations,train
+S0973,,Work and occupations,train
+S0974,,Work and occupations,val
+S0975,,Work and occupations,train
+S0976,,Work and occupations,train
+S0977,,Work and occupations,train
+S0978,,Work and occupations,train
+S0979,,Work and occupations,train
+S0980,,Work and occupations,train
+S0981,,Work and occupations,train
+S0982,,Work and occupations,train
+S0983,,Work and occupations,train
+S0984,,Work and occupations,train
+S0985,,Work and occupations,val
+S0986,,Work and occupations,train
+S0987,,Work and occupations,train
+S0988,,Work and occupations,train
+S0989,,Work and occupations,train
+S0990,,Work and occupations,train
+S0991,,Work and occupations,train
+S0992,,Work and occupations,train
+S0993,,Work and occupations,val
+S0994,,Work and occupations,train
+S0995,,Work and occupations,train
+S0996,,Work and occupations,train
+S0997,,Work and occupations,train
+S0998,,Work and occupations,train
+S0999,,Work and occupations,train
+S1000,,Work and occupations,val
+S1001,,Work and occupations,train
+S1002,,Work and occupations,train
+S1003,,Work and occupations,train
+S1004,,Work and occupations,test
+S1005,,Work and occupations,train
+S1006,,Work and occupations,test
+S1007,,Work and occupations,train
+S1008,,Work and occupations,train
+S1009,,Work and occupations,train
+S1010,,Work and occupations,train
+S1011,,Work and occupations,train
+S1012,,Work and occupations,train
+S1013,,Work and occupations,train
+S1014,,Work and occupations,train
+S1015,,Work and occupations,train
+S1016,,Work and occupations,train
+S1017,,Work and occupations,test
+S1018,,Work and occupations,val
+S1019,,Work and occupations,train
+S1020,,Work and occupations,test
+S1021,,Questions and requests,val
+S1022,,Questions and requests,train
+S1023,,Questions and requests,train
+S1024,,Questions and requests,train
+S1025,,Questions and requests,train
+S1026,,Questions and requests,test
+S1027,,Questions and requests,train
+S1028,,Questions and requests,val
+S1029,,Questions and requests,train
+S1030,,Questions and requests,train
+S1031,,Questions and requests,test
+S1032,,Questions and requests,train
+S1033,,Questions and requests,train
+S1034,,Questions and requests,train
+S1035,,Questions and requests,test
+S1036,,Questions and requests,val
+S1037,,Questions and requests,train
+S1038,,Questions and requests,train
+S1039,,Questions and requests,train
+S1040,,Questions and requests,test
+S1041,,Questions and requests,test
+S1042,,Questions and requests,train
+S1043,,Questions and requests,train
+S1044,,Questions and requests,train
+S1045,,Questions and requests,train
+S1046,,Questions and requests,val
+S1047,,Questions and requests,train
+S1048,,Questions and requests,train
+S1049,,Questions and requests,train
+S1050,,Questions and requests,test
+S1051,,Questions and requests,train
+S1052,,Questions and requests,train
+S1053,,Questions and requests,train
+S1054,,Questions and requests,test
+S1055,,Questions and requests,val
+S1056,,Questions and requests,train
+S1057,,Questions and requests,val
+S1058,,Questions and requests,val
+S1059,,Questions and requests,test
+S1060,,Questions and requests,test
+S1061,,Questions and requests,train
+S1062,,Questions and requests,train
+S1063,,Questions and requests,train
+S1064,,Questions and requests,train
+S1065,,Questions and requests,train
+S1066,,Questions and requests,train
+S1067,,Questions and requests,train
+S1068,,Questions and requests,train
+S1069,,Questions and requests,train
+S1070,,Questions and requests,train
+S1071,,Questions and requests,train
+S1072,,Questions and requests,val
+S1073,,Questions and requests,train
+S1074,,Questions and requests,train
+S1075,,Questions and requests,train
+S1076,,Questions and requests,train
+S1077,,Questions and requests,test
+S1078,,Questions and requests,test
+S1079,,Questions and requests,train
+S1080,,Questions and requests,train
+S1081,,Questions and requests,test
+S1082,,Questions and requests,train
+S1083,,Questions and requests,train
+S1084,,Questions and requests,val
+S1085,,Questions and requests,test
+S1086,,Questions and requests,train
+S1087,,Questions and requests,train
+S1088,,Questions and requests,train
+S1089,,Questions and requests,val
+S1090,,Questions and requests,val
+S1091,,Questions and requests,val
+S1092,,Questions and requests,train
+S1093,,Questions and requests,val
+S1094,,Questions and requests,train
+S1095,,Questions and requests,train
+S1096,,Questions and requests,train
+S1097,,Questions and requests,train
+S1098,,Questions and requests,train
+S1099,,Questions and requests,train
+S1100,,Questions and requests,train
+S1101,,Questions and requests,val
+S1102,,Questions and requests,train
+S1103,,Questions and requests,train
+S1104,,Questions and requests,train
+S1105,,Questions and requests,test
+S1106,,Questions and requests,train
+S1107,,Questions and requests,train
+S1108,,Questions and requests,val
+S1109,,Questions and requests,val
+S1110,,Questions and requests,val
+S1111,,Questions and requests,train
+S1112,,Questions and requests,train
+S1113,,Questions and requests,test
+S1114,,Questions and requests,train
+S1115,,Questions and requests,train
+S1116,,Questions and requests,train
+S1117,,Questions and requests,train
+S1118,,Questions and requests,test
+S1119,,Questions and requests,train
+S1120,,Questions and requests,train
+S1121,,Questions and requests,train
+S1122,,Questions and requests,train
+S1123,,Questions and requests,train
+S1124,,Questions and requests,train
+S1125,,Questions and requests,train
+S1126,,Questions and requests,train
+S1127,,Questions and requests,train
+S1128,,Questions and requests,train
+S1129,,Questions and requests,train
+S1130,,Questions and requests,train
+S1131,,Emotions and opinions,train
+S1132,,Emotions and opinions,train
+S1133,,Emotions and opinions,train
+S1134,,Emotions and opinions,train
+S1135,,Emotions and opinions,train
+S1136,,Emotions and opinions,val
+S1137,,Emotions and opinions,train
+S1138,,Emotions and opinions,train
+S1139,,Emotions and opinions,train
+S1140,,Emotions and opinions,train
+S1141,,Emotions and opinions,train
+S1142,,Emotions and opinions,train
+S1143,,Emotions and opinions,train
+S1144,,Emotions and opinions,train
+S1145,,Emotions and opinions,train
+S1146,,Emotions and opinions,train
+S1147,,Emotions and opinions,train
+S1148,,Emotions and opinions,train
+S1149,,Emotions and opinions,train
+S1150,,Emotions and opinions,train
+S1151,,Emotions and opinions,train
+S1152,,Emotions and opinions,train
+S1153,,Emotions and opinions,train
+S1154,,Emotions and opinions,test
+S1155,,Emotions and opinions,test
+S1156,,Emotions and opinions,test
+S1157,,Emotions and opinions,test
+S1158,,Emotions and opinions,train
+S1159,,Emotions and opinions,train
+S1160,,Emotions and opinions,train
+S1161,,Emotions and opinions,test
+S1162,,Emotions and opinions,test
+S1163,,Emotions and opinions,train
+S1164,,Emotions and opinions,train
+S1165,,Emotions and opinions,train
+S1166,,Emotions and opinions,train
+S1167,,Emotions and opinions,train
+S1168,,Emotions and opinions,val
+S1169,,Emotions and opinions,train
+S1170,,Emotions and opinions,train
+S1171,,Emotions and opinions,val
+S1172,,Emotions and opinions,test
+S1173,,Emotions and opinions,val
+S1174,,Emotions and opinions,train
+S1175,,Emotions and opinions,train
+S1176,,Emotions and opinions,test
+S1177,,Emotions and opinions,train
+S1178,,Emotions and opinions,train
+S1179,,Emotions and opinions,train
+S1180,,Emotions and opinions,train
+S1181,,Emotions and opinions,test
+S1182,,Emotions and opinions,val
+S1183,,Emotions and opinions,train
+S1184,,Emotions and opinions,test
+S1185,,Emotions and opinions,train
+S1186,,Emotions and opinions,train
+S1187,,Emotions and opinions,train
+S1188,,Emotions and opinions,train
+S1189,,Emotions and opinions,train
+S1190,,Emotions and opinions,train
+S1191,,Emotions and opinions,train
+S1192,,Emotions and opinions,train
+S1193,,Emotions and opinions,train
+S1194,,Emotions and opinions,train
+S1195,,Emotions and opinions,test
+S1196,,Emotions and opinions,val
+S1197,,Emotions and opinions,train
+S1198,,Emotions and opinions,val
+S1199,,Emotions and opinions,train
+S1200,,Emotions and opinions,train
+S1201,,Emotions and opinions,val
+S1202,,Emotions and opinions,train
+S1203,,Emotions and opinions,train
+S1204,,Emotions and opinions,val
+S1205,,Emotions and opinions,val
+S1206,,Emotions and opinions,train
+S1207,,Emotions and opinions,train
+S1208,,Emotions and opinions,train
+S1209,,Emotions and opinions,train
+S1210,,Emotions and opinions,test
+S1211,,Emotions and opinions,train
+S1212,,Emotions and opinions,train
+S1213,,Emotions and opinions,val
+S1214,,Emotions and opinions,train
+S1215,,Emotions and opinions,train
+S1216,,Emotions and opinions,test
+S1217,,Emotions and opinions,val
+S1218,,Emotions and opinions,train
+S1219,,Emotions and opinions,train
+S1220,,Emotions and opinions,val
+S1221,,Emotions and opinions,test
+S1222,,Emotions and opinions,train
+S1223,,Emotions and opinions,train
+S1224,,Emotions and opinions,train
+S1225,,Emotions and opinions,val
+S1226,,Local culture and community,train
+S1227,,Local culture and community,test
+S1228,,Local culture and community,test
+S1229,,Local culture and community,test
+S1230,,Local culture and community,train
+S1231,,Local culture and community,val
+S1232,,Local culture and community,train
+S1233,,Local culture and community,train
+S1234,,Local culture and community,train
+S1235,,Local culture and community,train
+S1236,,Local culture and community,test
+S1237,,Local culture and community,train
+S1238,,Local culture and community,train
+S1239,,Local culture and community,train
+S1240,,Local culture and community,test
+S1241,,Local culture and community,test
+S1242,,Local culture and community,train
+S1243,,Local culture and community,train
+S1244,,Local culture and community,train
+S1245,,Local culture and community,val
+S1246,,Local culture and community,train
+S1247,,Local culture and community,train
+S1248,,Local culture and community,train
+S1249,,Local culture and community,test
+S1250,,Local culture and community,train
+S1251,,Local culture and community,val
+S1252,,Local culture and community,train
+S1253,,Local culture and community,train
+S1254,,Local culture and community,val
+S1255,,Local culture and community,train
+S1256,,Local culture and community,val
+S1257,,Local culture and community,val
+S1258,,Local culture and community,train
+S1259,,Local culture and community,val
+S1260,,Local culture and community,train
+S1261,,Local culture and community,test
+S1262,,Local culture and community,train
+S1263,,Local culture and community,train
+S1264,,Local culture and community,test
+S1265,,Local culture and community,train
+S1266,,Local culture and community,train
+S1267,,Local culture and community,train
+S1268,,Local culture and community,train
+S1269,,Local culture and community,train
+S1270,,Local culture and community,train
+S1271,,Local culture and community,test
+S1272,,Local culture and community,train
+S1273,,Local culture and community,train
+S1274,,Local culture and community,val
+S1275,,Local culture and community,train
+S1276,,Local culture and community,val
+S1277,,Local culture and community,train
+S1278,,Local culture and community,train
+S1279,,Local culture and community,train
+S1280,,Local culture and community,train
+S1281,,Local culture and community,train
+S1282,,Local culture and community,train
+S1283,,Local culture and community,train
+S1284,,Local culture and community,train
+S1285,,Local culture and community,train
+S1286,,Local culture and community,train
+S1287,,Local culture and community,train
+S1288,,Local culture and community,val
+S1289,,Local culture and community,train
+S1290,,Local culture and community,train
+S1291,,Local culture and community,val
+S1292,,Local culture and community,val
+S1293,,Local culture and community,train
+S1294,,Local culture and community,train
+S1295,,Local culture and community,train
+S1296,,Local culture and community,train
+S1297,,Local culture and community,train
+S1298,,Local culture and community,val
+S1299,,Local culture and community,test
+S1300,,Local culture and community,train
+S1301,,Local culture and community,val
+S1302,,Local culture and community,train
+S1303,,Local culture and community,train
+S1304,,Local culture and community,train
+S1305,,Local culture and community,train
+S1306,,Local culture and community,train
+S1307,,Local culture and community,train
+S1308,,Local culture and community,train
+S1309,,Local culture and community,train
+S1310,,Local culture and community,train
+S1311,,Local culture and community,test
+S1312,,Local culture and community,train
+S1313,,Local culture and community,train
+S1314,,Local culture and community,train
+S1315,,Local culture and community,test
+S1316,,Local culture and community,train
+S1317,,Local culture and community,train
+S1318,,Local culture and community,train
+S1319,,Local culture and community,test
+S1320,,Local culture and community,train
+S1321,,Common verbs and structures,train
+S1322,,Common verbs and structures,train
+S1323,,Common verbs and structures,train
+S1324,,Common verbs and structures,test
+S1325,,Common verbs and structures,val
+S1326,,Common verbs and structures,val
+S1327,,Common verbs and structures,test
+S1328,,Common verbs and structures,train
+S1329,,Common verbs and structures,train
+S1330,,Common verbs and structures,train
+S1331,,Common verbs and structures,train
+S1332,,Common verbs and structures,val
+S1333,,Common verbs and structures,train
+S1334,,Common verbs and structures,train
+S1335,,Common verbs and structures,train
+S1336,,Common verbs and structures,train
+S1337,,Common verbs and structures,train
+S1338,,Common verbs and structures,val
+S1339,,Common verbs and structures,train
+S1340,,Common verbs and structures,train
+S1341,,Common verbs and structures,test
+S1342,,Common verbs and structures,test
+S1343,,Common verbs and structures,val
+S1344,,Common verbs and structures,train
+S1345,,Common verbs and structures,train
+S1346,,Common verbs and structures,train
+S1347,,Common verbs and structures,train
+S1348,,Common verbs and structures,val
+S1349,,Common verbs and structures,test
+S1350,,Common verbs and structures,train
+S1351,,Common verbs and structures,train
+S1352,,Common verbs and structures,train
+S1353,,Common verbs and structures,train
+S1354,,Common verbs and structures,train
+S1355,,Common verbs and structures,train
+S1356,,Common verbs and structures,val
+S1357,,Common verbs and structures,train
+S1358,,Common verbs and structures,train
+S1359,,Common verbs and structures,train
+S1360,,Common verbs and structures,train
+S1361,,Common verbs and structures,train
+S1362,,Common verbs and structures,train
+S1363,,Common verbs and structures,train
+S1364,,Common verbs and structures,train
+S1365,,Common verbs and structures,val
+S1366,,Common verbs and structures,train
+S1367,,Common verbs and structures,train
+S1368,,Common verbs and structures,train
+S1369,,Common verbs and structures,val
+S1370,,Common verbs and structures,train
+S1371,,Common verbs and structures,train
+S1372,,Common verbs and structures,train
+S1373,,Common verbs and structures,train
+S1374,,Common verbs and structures,val
+S1375,,Common verbs and structures,test
+S1376,,Common verbs and structures,train
+S1377,,Common verbs and structures,train
+S1378,,Common verbs and structures,test
+S1379,,Common verbs and structures,train
+S1380,,Common verbs and structures,train
+S1381,,Common verbs and structures,train
+S1382,,Common verbs and structures,train
+S1383,,Common verbs and structures,train
+S1384,,Common verbs and structures,train
+S1385,,Common verbs and structures,test
+S1386,,Common verbs and structures,train
+S1387,,Common verbs and structures,train
+S1388,,Common verbs and structures,train
+S1389,,Common verbs and structures,train
+S1390,,Common verbs and structures,test
+S1391,,Common verbs and structures,train
+S1392,,Common verbs and structures,train
+S1393,,Common verbs and structures,train
+S1394,,Common verbs and structures,train
+S1395,,Common verbs and structures,train
+S1396,,Common verbs and structures,train
+S1397,,Common verbs and structures,val
+S1398,,Common verbs and structures,train
+S1399,,Common verbs and structures,test
+S1400,,Common verbs and structures,train
+S1401,,Common verbs and structures,test
+S1402,,Common verbs and structures,val
+S1403,,Common verbs and structures,test
+S1404,,Common verbs and structures,val
+S1405,,Common verbs and structures,train
+S1406,,Common verbs and structures,train
+S1407,,Common verbs and structures,val
+S1408,,Common verbs and structures,train
+S1409,,Common verbs and structures,train
+S1410,,Common verbs and structures,test
+S1411,,Compound and complex sentences,train
+S1412,,Compound and complex sentences,test
+S1413,,Compound and complex sentences,train
+S1414,,Compound and complex sentences,train
+S1415,,Compound and complex sentences,train
+S1416,,Compound and complex sentences,train
+S1417,,Compound and complex sentences,train
+S1418,,Compound and complex sentences,train
+S1419,,Compound and complex sentences,test
+S1420,,Compound and complex sentences,val
+S1421,,Compound and complex sentences,test
+S1422,,Compound and complex sentences,val
+S1423,,Compound and complex sentences,train
+S1424,,Compound and complex sentences,train
+S1425,,Compound and complex sentences,test
+S1426,,Compound and complex sentences,train
+S1427,,Compound and complex sentences,train
+S1428,,Compound and complex sentences,val
+S1429,,Compound and complex sentences,train
+S1430,,Compound and complex sentences,train
+S1431,,Compound and complex sentences,train
+S1432,,Compound and complex sentences,train
+S1433,,Compound and complex sentences,train
+S1434,,Compound and complex sentences,train
+S1435,,Compound and complex sentences,test
+S1436,,Compound and complex sentences,train
+S1437,,Compound and complex sentences,train
+S1438,,Compound and complex sentences,val
+S1439,,Compound and complex sentences,test
+S1440,,Compound and complex sentences,test
+S1441,,Compound and complex sentences,train
+S1442,,Compound and complex sentences,train
+S1443,,Compound and complex sentences,train
+S1444,,Compound and complex sentences,test
+S1445,,Compound and complex sentences,train
+S1446,,Compound and complex sentences,train
+S1447,,Compound and complex sentences,train
+S1448,,Compound and complex sentences,train
+S1449,,Compound and complex sentences,val
+S1450,,Compound and complex sentences,train
+S1451,,Compound and complex sentences,test
+S1452,,Compound and complex sentences,train
+S1453,,Compound and complex sentences,train
+S1454,,Compound and complex sentences,train
+S1455,,Compound and complex sentences,train
+S1456,,Compound and complex sentences,val
+S1457,,Compound and complex sentences,train
+S1458,,Compound and complex sentences,train
+S1459,,Compound and complex sentences,train
+S1460,,Compound and complex sentences,train
+S1461,,Compound and complex sentences,test
+S1462,,Compound and complex sentences,val
+S1463,,Compound and complex sentences,train
+S1464,,Compound and complex sentences,train
+S1465,,Compound and complex sentences,test
+S1466,,Compound and complex sentences,train
+S1467,,Compound and complex sentences,train
+S1468,,Compound and complex sentences,train
+S1469,,Compound and complex sentences,val
+S1470,,Compound and complex sentences,train
+S1471,,Compound and complex sentences,train
+S1472,,Compound and complex sentences,train
+S1473,,Compound and complex sentences,val
+S1474,,Compound and complex sentences,train
+S1475,,Compound and complex sentences,train
+S1476,,Compound and complex sentences,train
+S1477,,Compound and complex sentences,train
+S1478,,Compound and complex sentences,train
+S1479,,Compound and complex sentences,val
+S1480,,Compound and complex sentences,train
+S1481,,Compound and complex sentences,train
+S1482,,Compound and complex sentences,test
+S1483,,Compound and complex sentences,train
+S1484,,Compound and complex sentences,val
+S1485,,Compound and complex sentences,train
+S1486,,Compound and complex sentences,train
+S1487,,Compound and complex sentences,train
+S1488,,Compound and complex sentences,train
+S1489,,Compound and complex sentences,train
+S1490,,Compound and complex sentences,train
+S1491,,Compound and complex sentences,train
+S1492,,Compound and complex sentences,train
+S1493,,Compound and complex sentences,train
+S1494,,Compound and complex sentences,test
+S1495,,Compound and complex sentences,train
+S1496,,Compound and complex sentences,val
+S1497,,Compound and complex sentences,val
+S1498,,Compound and complex sentences,train
+S1499,,Compound and complex sentences,train
+S1500,,Compound and complex sentences,val

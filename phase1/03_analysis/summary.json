@@ -1,0 +1,209 @@
+{
+  "counts": {
+    "responses_total": 3000,
+    "validated_sentences": 3000
+  },
+  "pairs": {
+    "Viracnon": 1500,
+    "Pandan": 1500
+  },
+  "total_pairs": 3000,
+  "trilingual_records": 1500,
+  "split_counts": {
+    "Viracnon": {
+      "train": 1052,
+      "val": 228,
+      "test": 220
+    },
+    "Pandan": {
+      "train": 1052,
+      "val": 228,
+      "test": 220
+    }
+  },
+  "main_flags": {
+    "Viracnon": {
+      "approved": 1393,
+      "corrected": 107,
+      "with_alternatives": 60
+    },
+    "Pandan": {
+      "approved": 1447,
+      "corrected": 53,
+      "with_alternatives": 2
+    }
+  },
+  "bank_split_counts": {
+    "train": 1052,
+    "test": 220,
+    "val": 228
+  },
+  "leakage": {
+    "units_in_more_than_one_split": 0,
+    "Viracnon_english_exact_overlap_train_vs_eval": 0,
+    "Viracnon_target_exact_overlap_train_vs_eval": 1,
+    "Pandan_english_exact_overlap_train_vs_eval": 0,
+    "Pandan_target_exact_overlap_train_vs_eval": 0
+  },
+  "stats": {
+    "English": {
+      "sentences": 1500,
+      "tokens": 10013,
+      "types": 1523,
+      "ttr": 0.1521,
+      "mean_len": 6.68,
+      "median_len": 7.0,
+      "min_len": 3,
+      "max_len": 16,
+      "mattr_500": 0.4762
+    },
+    "Viracnon": {
+      "sentences": 1500,
+      "tokens": 10358,
+      "types": 2345,
+      "ttr": 0.2264,
+      "mean_len": 6.91,
+      "median_len": 6.0,
+      "min_len": 2,
+      "max_len": 20,
+      "mattr_500": 0.4921
+    },
+    "Pandan": {
+      "sentences": 1500,
+      "tokens": 10246,
+      "types": 2123,
+      "ttr": 0.2072,
+      "mean_len": 6.83,
+      "median_len": 6.0,
+      "min_len": 1,
+      "max_len": 18,
+      "mattr_500": 0.4748
+    }
+  },
+  "same_sentence_stats": {
+    "Viracnon": {
+      "sentences": 1500,
+      "tokens": 10358,
+      "types": 2345,
+      "ttr": 0.2264,
+      "mean_len": 6.91,
+      "median_len": 6.0,
+      "min_len": 2,
+      "max_len": 20
+    },
+    "Pandan": {
+      "sentences": 1500,
+      "tokens": 10246,
+      "types": 2123,
+      "ttr": 0.2072,
+      "mean_len": 6.83,
+      "median_len": 6.0,
+      "min_len": 1,
+      "max_len": 18
+    }
+  },
+  "overlap": {
+    "Viracnon_vs_Tagalog": {
+      "type_overlap": 0.4546,
+      "token_coverage": 0.7393,
+      "shared_types": 1066
+    },
+    "Pandan_vs_Tagalog": {
+      "type_overlap": 0.4837,
+      "token_coverage": 0.7526,
+      "shared_types": 1027
+    },
+    "Viracnon_vs_Pandan": {
+      "shared_types": 924,
+      "jaccard": 0.2607,
+      "viracnon_types_also_in_pandan": 0.394,
+      "pandan_types_also_in_viracnon": 0.4352
+    },
+    "Viracnon_vs_Pandan_same_sentences": {
+      "sentences": 1500,
+      "jaccard": 0.2607
+    }
+  },
+  "distinct_words": {
+    "Viracnon_only_top30": [
+      "su",
+      "an",
+      "dai",
+      "so",
+      "ngunyan",
+      "aki",
+      "tugang",
+      "sinda",
+      "halong",
+      "banggi",
+      "nimi",
+      "mi",
+      "igwa",
+      "tah",
+      "maluto",
+      "aldaw",
+      "ulan",
+      "sisay",
+      "kasu",
+      "sain",
+      "sakuyang",
+      "samuyang",
+      "dae",
+      "ini",
+      "dakol",
+      "tawo",
+      "babayi",
+      "lalaki",
+      "samong",
+      "harong"
+    ],
+    "Pandan_only_top30": [
+      "baray",
+      "among",
+      "pugto",
+      "dito",
+      "isda",
+      "ardaw",
+      "ninto",
+      "kiyang",
+      "ninyo",
+      "sino",
+      "siin",
+      "madyag",
+      "sadong",
+      "laraki",
+      "imong",
+      "taho",
+      "sarog",
+      "humay",
+      "daran",
+      "inyong",
+      "dawhang",
+      "magbakar",
+      "ahin",
+      "nato",
+      "namong",
+      "burong",
+      "pagar",
+      "bakar",
+      "atong",
+      "kadakor"
+    ]
+  },
+  "settings": {
+    "seed": 42,
+    "ratios": {
+      "train": 0.7,
+      "val": 0.15,
+      "test": 0.15
+    },
+    "included_statuses": [
+      "APPROVED",
+      "CORRECTED",
+      "PENDING",
+      "UNSURE"
+    ],
+    "strip_diacritics": true,
+    "tagalog_reference": "wordfreq 'fil' top 30000"
+  }
+}

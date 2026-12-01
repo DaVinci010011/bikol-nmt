@@ -1,0 +1,1501 @@
+sentence_id,group_id,category,split,english,pandan,alternatives,status
+S0001,,Greetings and introductions,train,Where are you going?,Siin ka mapunta?,,APPROVED
+S0002,,Greetings and introductions,train,What is your name?,Anong pangaran mo?,,APPROVED
+S0003,,Daily conversations,train,I will go to the market tomorrow.,Mapunta ako sa saod sa aga.,,APPROVED
+S0004,,Greetings and introductions,train,"Good morning, Lola.","Madyag na aga, Lola.",,APPROVED
+S0005,,Greetings and introductions,train,"Good afternoon, Sir.","Madyag na hapon, Sir.",,APPROVED
+S0006,,Greetings and introductions,test,"Good evening, everyone.","Madyag na gabi, sa gabos.",,APPROVED
+S0007,,Greetings and introductions,train,How are you today?,Kamusta?,,APPROVED
+S0008,,Greetings and introductions,train,"I am fine, thank you.",Madyag man.,,APPROVED
+S0009,,Greetings and introductions,train,My name is Maria.,Ako si Maria.,,APPROVED
+S0010,,Greetings and introductions,test,Nice to meet you.,Madyag ta nabisto taka.,,APPROVED
+S0011,,Greetings and introductions,val,Where do you live?,Siin ka nakaistar?,,APPROVED
+S0012,,Greetings and introductions,train,I live in Virac.,Nakaistar ako sa Virac.,,APPROVED
+S0013,,Greetings and introductions,train,How old are you?,Pilang taon kana?,,APPROVED
+S0014,,Greetings and introductions,train,I am twenty years old.,Bente na ako.,,APPROVED
+S0015,,Greetings and introductions,train,See you tomorrow.,Magkitaan na sana sa aga.,,APPROVED
+S0016,,Greetings and introductions,train,Take care on your way.,Ingat ka sa inyong pagpanaw.,,APPROVED
+S0017,,Greetings and introductions,test,Thank you very much.,Salamat ning grabi.,,APPROVED
+S0018,,Greetings and introductions,train,You are welcome.,Mai man ning problema.,,APPROVED
+S0019,,Greetings and introductions,val,Please come in.,Magloog ka.,,APPROVED
+S0020,,Greetings and introductions,train,Have you eaten already?,Nagkaon ka na?,,APPROVED
+S0021,,Greetings and introductions,train,"Yes, I already ate.","Iso, nagkaon na ako.",,APPROVED
+S0022,,Greetings and introductions,val,I missed you so much.,Mamimiss taka ning grabi.,,APPROVED
+S0023,,Greetings and introductions,train,Who are you with?,Sino yun na kaibahan mo?,,APPROVED
+S0024,,Greetings and introductions,train,This is my friend Ana.,Hanto ang barkada ko si Ana.,,APPROVED
+S0025,,Greetings and introductions,train,Where are you from?,Tagasiin ka?,,APPROVED
+S0026,,Greetings and introductions,test,I am from Pandan.,Taga pandan ako.,,APPROVED
+S0027,,Greetings and introductions,train,"Goodbye, see you later.",Mahari na ako makitaan na sana kita aban aban.,,APPROVED
+S0028,,Greetings and introductions,train,Welcome to our house.,Dagos kamo dito sa baray.,,APPROVED
+S0029,,Greetings and introductions,train,Sit down first.,Maguntad kana muna.,,APPROVED
+S0030,,Greetings and introductions,train,Are you new here?,Bagohan ka ba dito?,,APPROVED
+S0031,,Greetings and introductions,train,I am Juan's brother.,Ako yung pugto ni Juan.,,APPROVED
+S0032,,Greetings and introductions,train,What should I call you?,Ano dapat kong ibura sa imo?,,APPROVED
+S0033,,Greetings and introductions,train,"Happy birthday, Carlo!","Madyag na ardaw, Carlo!",,APPROVED
+S0034,,Greetings and introductions,train,"Good morning, Ma'am, how was your sleep last night?","Madyag na aga, Ma'am, kamusta ang katurog mo kagabi?",,APPROVED
+S0035,,Greetings and introductions,val,Let me introduce you to my younger sister.,Ipamidbid ko sa imo yung nakababata kung pugto.,,APPROVED
+S0036,,Greetings and introductions,val,What is the name of your mother?,Ano pangaran ning ina mo?,,APPROVED
+S0037,,Greetings and introductions,test,I am a college student in Virac.,Estudyante ako sa Virac.,,APPROVED
+S0038,,Greetings and introductions,train,It has been a long time since we last saw each other.,Huray na kitang mai nagkitaan.,,APPROVED
+S0039,,Greetings and introductions,train,Please greet your parents for me when you get home.,Pakitaraman na babation ko yung mga magurang mo pag paribod ko sa baray.,,APPROVED
+S0040,,Greetings and introductions,train,I am the new teacher in this school.,Ako yung bagong maestro sa eskwelahan to.,,APPROVED
+S0041,,Greetings and introductions,train,Where were you going earlier this morning?,Siin ka mapunta kabago?,,APPROVED
+S0042,,Greetings and introductions,val,I just came from the market with my mother.,Hari lang ako sa saod kaibahan ko yung ina.,,APPROVED
+S0043,,Greetings and introductions,train,How is your family doing these days?,Kamusta yung pamilya mo nintong ardaw?,,APPROVED
+S0044,,Greetings and introductions,train,"My family is doing well, thank you for asking.",Madyag man kamutangan ning pamilya ko. Salamat sa paghingunay.,,APPROVED
+S0045,,Greetings and introductions,train,Are you the son of Mang Pedro?,Ikaw ba yung bata ni Mang Pedro?,,APPROVED
+S0046,,Greetings and introductions,val,"Yes, I am his eldest son, Carlo.",Ako si carlo kaguranging bata.,,APPROVED
+S0047,,Greetings and introductions,val,This is my cousin who just arrived from Manila.,Hantong pinsan ko kakaabot lang hari sa manila.,,APPROVED
+S0048,,Greetings and introductions,train,What do you do for a living?,Ano yung trabaho mo?,,APPROVED
+S0049,,Greetings and introductions,train,I work as a fisherman in our barangay.,Gatrabaho ako parabanwit sa among barangay.,,APPROVED
+S0050,,Greetings and introductions,train,Where in Pandan does your family live?,Siin sa pandan nakaistar ang pamilya mo?,,APPROVED
+S0051,,Greetings and introductions,train,We live near the church in the town proper.,Nakaistar kami harani sa simbahan sa sentro ning banwa.,,APPROVED
+S0052,,Greetings and introductions,train,Come in and have some coffee with us first.,Loog kamo buda magkape mona kita kaibahan mo kami.,,APPROVED
+S0053,,Greetings and introductions,train,"I am sorry, but I forgot your name.","Pasensya na, pero nalimutan ko yung pangaran mo.",,APPROVED
+S0054,,Greetings and introductions,train,"Excuse me, may I ask you something?","Makitabi, pwede tabi ako maghingunay sa imo?",,APPROVED
+S0055,,Greetings and introductions,train,"Good evening, is your father at home?","Madyag na gabi, adyan na ba sa baray si papa mo?",,APPROVED
+S0056,,Greetings and introductions,val,"He is not here, he went to the farm.","Wara siya dito, nagpunta siya sa uma.",,APPROVED
+S0057,,Greetings and introductions,train,I hope you have a safe trip back home.,Sana maayos ang pagbyahe ninyo pagparibod.,,APPROVED
+S0058,,Greetings and introductions,train,"Thank you for visiting us, please come again.",Salamat sa pagbisita sa amo magbarik kamo utro.,,APPROVED
+S0059,,Greetings and introductions,test,"Have you already met my husband, Juan?",Nabisto mo na ba yung akong asawa na si juan?,,APPROVED
+S0060,,Greetings and introductions,train,We met at the fiesta last year.,Nagkita kita sa pista ninyo nakaaging taon.,,APPROVED
+S0061,,Greetings and introductions,test,How many brothers and sisters do you have?,Pila kamong magpurugto?,,APPROVED
+S0062,,Greetings and introductions,train,I have two brothers and one sister.,Dawhang pugtong laraki buda sadong pugtong babaye.,,APPROVED
+S0063,,Greetings and introductions,test,Merry Christmas to you and your whole family!,Maugmang Pasko sa imo buda sa bilog mong pamilya!,,APPROVED
+S0064,,Greetings and introductions,val,"Happy New Year, I wish you good health.","Maugmang bagong taon, Igahagad ko sana magkaikan ka ning madyag na kamatian.",,APPROVED
+S0065,,Greetings and introductions,train,"Congratulations on your graduation, we are proud of you!","Congratulations sa pag-graduate mo, Proud kami sa imo!",,APPROVED
+S0066,,Greetings and introductions,test,"Good morning, everyone, I am Ana, your new teacher.","Madyag na aga sa inyo gabos, Ako si Ana ang bago ninyong maestra.",,APPROVED
+S0067,,Greetings and introductions,train,"This is my friend Carlo, who just moved here.",Hanto yung barkada kong si Carlo na bagong baryo dito.,,APPROVED
+S0068,,Greetings and introductions,train,"If you visit Virac, please come to our house.","Kung mabisita ka sa Virac, magpunta ka dito sa baray.",,APPROVED
+S0069,,Greetings and introductions,val,I almost did not recognize you after so many years.,Halos mai takana namimidbid pagkatapos ning dakor na taon.,,APPROVED
+S0070,,Greetings and introductions,val,My grandmother sends her greetings to you.,Ipaabot sa imo ning akong lola ang kiyang pagbati.,,APPROVED
+S0071,,Greetings and introductions,test,Please write down your number so I can call you.,Pakisurat yung numero mo tanganing maburaan taka.,,APPROVED
+S0072,,Greetings and introductions,train,"Sorry I did not greet you earlier, I was cooking.","Pasensya na ta mai taka nabati kabago, Galuto pano ako.",,APPROVED
+S0073,,Greetings and introductions,train,"In Pandan, look for Lola Rosa's house beside the chapel.","Sa Pandan, Hanapon yung baray ni Lola Rosa's sa kataning nin kapilya.",,APPROVED
+S0074,,Greetings and introductions,train,"My name is Juan, and I am from Bato.","Ang pangaran ko si Juan, Taga Bato ako.",,APPROVED
+S0075,,Greetings and introductions,train,"Thank you all for coming, please enjoy the food.","Salamat ning grabe sa inyo pagpunta, Sana mag-enjoy kamo sa pagkaon.",,APPROVED
+S0076,,Greetings and introductions,train,"Congratulations on your wedding, I am happy for you both.","Congratulations sa kasar ninyo, Nakakaugma ako para sa inyong dawha.",,APPROVED
+S0077,,Greetings and introductions,train,Please tell your mother I will visit her on Sunday.,Pakitaraman sa imong ina na dadalawon ko siya sa simba.,,APPROVED
+S0078,,Greetings and introductions,test,You are like a younger brother to me.,Ikaw yung pinakabunsong pugtong laraki sa ako.,,APPROVED
+S0079,,Greetings and introductions,test,"Good afternoon, I am looking for the barangay captain.","Madyag na hapon, Igahanap ko yung kapitan ning barangay.",,APPROVED
+S0080,,Greetings and introductions,train,"It was nice talking to you, but I must go.","Maugma akong nakipagistoryahan ako sa imo, pero kaipuhan kona maghari.",,APPROVED
+S0081,,Greetings and introductions,train,Our neighbors welcomed us when we moved into our house.,Mainit kaming tinagbo ning among mga kataraning paglipat namo sa among baray.,,APPROVED
+S0082,,Daily conversations,train,What time is it?,Anong oras na ba?,,APPROVED
+S0083,,Daily conversations,train,It is already late.,Gabi na.,,APPROVED
+S0084,,Daily conversations,train,I am going home now.,Maparibod na ako ninto.,,APPROVED
+S0085,,Daily conversations,val,Wait for me here.,Huraton mo ako dito.,,APPROVED
+S0086,,Daily conversations,train,I will be right back.,Mabarik lang ako nin madari.,,APPROVED
+S0087,,Daily conversations,train,Are you busy right now?,Abala ka daw ninto?,,APPROVED
+S0088,,Daily conversations,val,I am not busy.,Buko akong abala.,,APPROVED
+S0089,,Daily conversations,val,Can you help me?,Pwede mo daw akong tabangan?,,APPROVED
+S0090,,Daily conversations,test,"Of course, I can help.","Siyempre, pwede akong magtabang.",,APPROVED
+S0091,,Daily conversations,train,Where is my phone?,Asiin daw yung cellphone ko?,,APPROVED
+S0092,,Daily conversations,train,It is on the table.,Uya to sa ibabaw ning lamesa.,,APPROVED
+S0093,,Daily conversations,train,I am very tired today.,Pagar na pagar ako ninto.,,APPROVED
+S0094,,Daily conversations,train,Let us rest for a while.,Magpahingaro muna kita ning duwagi.,,APPROVED
+S0095,,Daily conversations,train,What are you doing?,Ano igagibo mo?,,APPROVED
+S0096,,Daily conversations,test,I am washing the clothes.,Naglalaba ako nin mga bado.,,APPROVED
+S0097,,Daily conversations,train,"Close the door, please.",Pakisiraduhan yung pinto.,,APPROVED
+S0098,,Daily conversations,train,Open the window.,Pakibukas yung bintana.,,APPROVED
+S0099,,Daily conversations,train,Turn off the light.,Pakiparong ang ilaw.,,APPROVED
+S0100,,Daily conversations,train,I cannot sleep.,Mai ako nangaturog.,,APPROVED
+S0101,,Daily conversations,train,"Wake up, it is morning.","Bumangon ka na, aga na.",,APPROVED
+S0102,,Daily conversations,val,Did you take a bath?,Nagkarigos ka na?,,APPROVED
+S0103,,Daily conversations,train,I will take a bath later.,Makarigos ako mamaya.,,APPROVED
+S0104,,Daily conversations,train,Where did you go yesterday?,Siin ka nag-agi kahapon?,,APPROVED
+S0105,,Daily conversations,train,I stayed at home.,Magtunong ka sa baray.,,APPROVED
+S0106,,Daily conversations,train,Who is at the door?,Sino yan na sa pinto?,,APPROVED
+S0107,,Daily conversations,train,It is only me.,Ako man sana to.,,APPROVED
+S0108,,Daily conversations,test,"Hurry up, we are late.","Darian mo, tarde na kita.",,APPROVED
+S0109,,Daily conversations,train,"Slow down, please.",Huway-huway sana.,,APPROVED
+S0110,,Daily conversations,train,I do not know.,Mai ko aram.,,APPROVED
+S0111,,Daily conversations,train,I forgot my umbrella.,Nakalimutan ko yung akong payong.,,APPROVED
+S0112,,Daily conversations,val,Lend me your pen.,Masubri akong ballpen sa imo.,,APPROVED
+S0113,,Daily conversations,train,Here is your pen.,Hanto na yung imong ballpen.,,APPROVED
+S0114,,Daily conversations,train,Is Maria already awake?,Mata na ba si Maria?,,APPROVED
+S0115,,Daily conversations,train,Juan is still sleeping.,Gakaturog pa si Juan.,,APPROVED
+S0116,,Daily conversations,test,Call Ana for dinner.,Buraan mo si Ana para sa pagkaon nin gabi.,,APPROVED
+S0117,,Daily conversations,train,That is not mine.,Buko ko yan.,,APPROVED
+S0118,,Daily conversations,train,This bag is heavy.,Kaginubat ning bag na to.,,APPROVED
+S0119,,Daily conversations,train,Let us go together.,Maibahan sana kita pag-agi.,,APPROVED
+S0120,,Daily conversations,val,I will go alone.,Mapunta ako ning solo.,,APPROVED
+S0121,,Daily conversations,train,Pedro is not here yet.,Wara pa dito si Pedro.,,APPROVED
+S0122,,Daily conversations,train,I am bored here.,Naboboring ako dito.,,APPROVED
+S0123,,Daily conversations,train,Watch the television with me.,Mairibahan kita pagpanood nin tv.,,APPROVED
+S0124,,Daily conversations,val,"Charge my phone, please.",Pakikargahan ang cellphone ko.,,APPROVED
+S0125,,Daily conversations,train,Where are my slippers?,Asiin yung akong tsinelas?,,APPROVED
+S0126,,Daily conversations,train,The water is cold.,Malipot ang tubig.,,APPROVED
+S0127,,Daily conversations,train,Sweep the floor now.,Limpya mo yung sarog ninto.,,APPROVED
+S0128,,Daily conversations,train,"Sorry, I am late.","Pasensya na, namurhi ako.",,APPROVED
+S0129,,Daily conversations,train,"It is fine, do not worry.","Mai man nin problema, mai ka mag-alala.",,APPROVED
+S0130,,Daily conversations,train,I need to wake up early tomorrow morning.,Kaipuhan ko magmata ning agap para sa aga.,,APPROVED
+S0131,,Daily conversations,train,What did you cook for lunch today?,Ano pigaluto mo para sa pangodtohan?,,APPROVED
+S0132,,Daily conversations,train,My mother asked me to buy bread at the store.,Igasugo ako nin ina ko magbakar nin tinapay sa tindahan.,,APPROVED
+S0133,,Daily conversations,train,The children are playing outside in the yard.,Gakarawat ang mga bata sa luwas nin bakuran.,,APPROVED
+S0134,,Daily conversations,train,Please wash the dishes after we eat dinner.,Pakihugasan ang mga plato pagkatapos nin pagkaon.,,APPROVED
+S0135,,Daily conversations,train,I will fetch water from the well later.,Maugob ako nin tubig sa poso aban aban.,,APPROVED
+S0136,,Daily conversations,train,Did you already feed the chickens and the pigs?,Pinakaon mo na ba yung mga manok buda orig?,,APPROVED
+S0137,,Daily conversations,test,"My phone has no more load, can I borrow yours?","Nahuman na nin load akong cellphone, Pwede ko daw subrion yung sa imong cellphone?",,APPROVED
+S0138,,Daily conversations,train,Let us watch the basketball game at the plaza tonight.,Manood kitang kawat nin basketball sa plaza aban aban na gabi.,,APPROVED
+S0139,,Daily conversations,train,Rosa is hanging the clothes outside because it is sunny.,Si Rosa nagsabray nin mga bado sa luwas ta mainit.,,APPROVED
+S0140,,Daily conversations,train,I left my wallet in the tricycle this morning.,Nahubon ko yung pitaka ko sa tricycle kabagong aga.,,APPROVED
+S0141,,Daily conversations,train,Can you lower the volume of the radio?,Pwede mo bang huway huwayan ang tunog nin radyo?,,APPROVED
+S0142,,Daily conversations,train,We will visit Lola at the hospital tomorrow.,Bibisitaon nato si Lola sa ospital sa aga.,,APPROVED
+S0143,,Daily conversations,val,The electricity went out again last night.,Nawara na naman nin kuryente kagabi.,,APPROVED
+S0144,,Daily conversations,train,Do you know where Carlo put the keys?,Aram mo ba kung siin binutang ni Carlo yung susi?,,APPROVED
+S0145,,Daily conversations,train,I am going to the plaza to buy load.,Mapunta ako sa plaza para magbakar nin load.,,APPROVED
+S0146,,Daily conversations,val,Please remind me to pay the electric bill.,Pakigilumdom mo sa ako yung bayadan nin bill sa kuryente.,,APPROVED
+S0147,,Daily conversations,val,It is your turn to cook rice tonight.,Ikaw naman magtugon sa gabi.,,APPROVED
+S0148,,Daily conversations,test,Our neighbor's dog kept barking the whole night.,Sigeng layat nin ayam ning kataning namong baray bilog na gabi.,,APPROVED
+S0149,,Daily conversations,test,I will wait for you in front of the church.,Huraton taka sa inotan ning simbahan.,,APPROVED
+S0150,,Daily conversations,val,My younger brother broke the glass on the table.,Pinusa nin bunso kung pugto yung salming sa lamesa.,,APPROVED
+S0151,,Daily conversations,test,Why did you not answer my text message?,Tayun ta mai mo sinimbag yung text message ko?,,APPROVED
+S0152,,Daily conversations,train,I was taking a nap when you called.,Nagkaturog ako ning madari ninyo pagtawag ka.,,APPROVED
+S0153,,Daily conversations,train,Bring an umbrella because it might rain later.,Magdara ka nin payong ta baad mag-uran aban aban.,,APPROVED
+S0154,,Daily conversations,train,Who will take care of the baby tomorrow?,Sino ang ma alaga nin bata sa aga?,,APPROVED
+S0155,,Daily conversations,train,I already told you that I cannot go.,Tinarman ko na saimo na mai ako makakapunta.,,APPROVED
+S0156,,Daily conversations,test,Let us eat together at the canteen later.,Sarabay kita magkaon sa kantina aban aban.,,APPROVED
+S0157,,Daily conversations,train,The store near our house closes at eight.,Nagsarado na ang tindahan madari sa baray namo nin alas otso.,,APPROVED
+S0158,,Daily conversations,val,Juan went fishing with his father this morning.,Nagbanwit si Juan kaiba ang kiyang ama kabagong aga.,,APPROVED
+S0159,,Daily conversations,train,Please buy me a bottle of cooking oil.,Bakaran mo ako nin sadong boteng lana.,,APPROVED
+S0160,,Daily conversations,train,I have not finished my work yet.,Mai ko pa natatapos ang akong trabaho.,,APPROVED
+S0161,,Daily conversations,train,Do you want to go swimming at the beach?,Gusto mo bang maglangoy sa dagat?,,APPROVED
+S0162,,Daily conversations,train,We are going to the beach on Saturday.,Mapunta kita sa baybay sa sabado.,,APPROVED
+S0163,,Daily conversations,train,The water from the faucet is not flowing again.,Mai naman gaburos yung tubig sa gripo.,,APPROVED
+S0164,,Daily conversations,val,Please fold the clothes and put them in the cabinet.,Pakitupi ang mga bado buda ibutang sa kabinet.,,APPROVED
+S0165,,Daily conversations,val,Ana is already waiting for you outside.,Gaparhurat na sa imo si Ana sa luwas.,,APPROVED
+S0166,,Daily conversations,test,Can you watch our store for a while?,Pwede mo bang bantayan yung tinadahan namo nin madari?,,APPROVED
+S0167,,Daily conversations,test,I will text you when I get home.,Ite-text taka pag-abot ko sa baray.,,APPROVED
+S0168,,Daily conversations,val,How much did you pay for that shirt?,Amila yung ibinayad mo sa bado na yan?,,APPROVED
+S0169,,Daily conversations,val,"It was cheap, I bought it at the market.","Barato lang yan, binakar ko sa saod.",,APPROVED
+S0170,,Daily conversations,train,Do not forget to lock the gate tonight.,Mai mo paglimutan na kandaduhan yung gate aban aban na gabi.,,APPROVED
+S0171,,Daily conversations,train,My father is repairing the roof of our house.,Inayos nin akong ama yung bubong ning among baray.,,APPROVED
+S0172,,Daily conversations,test,I heard that there will be a dance tonight.,Nadungog ko na magkaikan nin sayawan aban aban na gabi.,,APPROVED
+S0173,,Daily conversations,train,Who ate the bread that I left here?,Sino ang nagkaon nin tinapay na binayaan ko dito?,,APPROVED
+S0174,,Daily conversations,test,You should sleep early because you look tired.,Dapat magkaturog ka nin maaga ta halata kang pagar.,,APPROVED
+S0175,,Daily conversations,test,I am going to the barber to get a haircut.,Mapunta ako sa barbero para magpagunting nin buhok.,,APPROVED
+S0176,,Daily conversations,train,Pedro will borrow your bicycle this afternoon.,Subrion ni Pedro yung bike mo aban aban na hapon.,,APPROVED
+S0177,,Daily conversations,train,"If you finish your homework early, we can buy ice cream.","Kung matatapos mo nin maaga yung imong assignment, pwede kita bakaran nin ice cream.",,APPROVED
+S0178,,Daily conversations,train,I could not sleep because the rain was very loud.,Mai ako nangaturog ta kakinusog nin uran.,,APPROVED
+S0179,,Daily conversations,val,"Before you leave, make sure the stove is turned off.","Bago ka maghari, siguraduhon mo na nakasara ang kalan.",,APPROVED
+S0180,,Daily conversations,train,Come home before six because we will have visitors.,Magparibod ka bago mag alas sais ta magkaikan kita nin mga bisita.,,APPROVED
+S0181,,Daily conversations,train,"I tried to call you, but there was no signal.","Sinubukan takang tawagan, pero mai nin signal.",,APPROVED
+S0182,,Daily conversations,train,"We usually eat dinner together as a family, but tonight my father is still at work.","Permi kaming sabayan pagmakaon bilang pamilya, pero gabi nasa trabaho pa yung ama ko.",,APPROVED
+S0183,,Daily conversations,train,I will send you the pictures when the electricity comes back.,Ipapadara ko saimo ang mga litrato pag barik na nin kuryente.,,APPROVED
+S0184,,Daily conversations,train,Maria will join us at the beach if her mother allows.,Maiba sa ato si Maria sa baybay kung tugutan siya nin kiyang ina.,,APPROVED
+S0185,,Daily conversations,test,I have been looking for my slippers all morning.,Igahanap ko yung akong tsinelas bilog nin aga pa.,,APPROVED
+S0186,,Daily conversations,train,Tell your brother we will leave at five o'clock.,Taraman mo yung pugto mo na mahari kita aban aban na alas singko.,,APPROVED
+S0187,,Daily conversations,test,"It is raining hard, so let us just stay home.","Makusog ang uran, kaya dito kana muna sa baray.",,APPROVED
+S0188,,Daily conversations,train,Our neighbor wants to borrow our ladder to fix her window.,Gusto subrion nin kataning namong baray yung hagdan namo para ayuson yung bintana nila.,,APPROVED
+S0189,,Daily conversations,train,"I forgot my wallet, can you pay my fare first?","Nalimutan ko yung pitaka ko, pwede mo bang bayadan muna pamasahe ko?",,APPROVED
+S0190,,Daily conversations,train,Carlo will be late because the jeepney had a flat tire.,Male-late si Carlo dahil na tusok yung goma nin jeepney.,,APPROVED
+S0191,,Daily conversations,val,"Every Sunday, our family goes to church and then eats breakfast.","Kada simba, gasimba ang pamilya namo at pagkatapos ay makapamahaw na.",,APPROVED
+S0192,,Daily conversations,train,"If the store is closed, just buy the sugar tomorrow.","Kung sarado ang tindahan, magbakar ka na sana nin asukar sa aga.",,APPROVED
+S0193,,Daily conversations,train,The children were so noisy that I could not hear the radio.,Pagkanilibok nin mga bata kaya mai ko madudungog ang radyo.,,APPROVED
+S0194,,Daily conversations,train,"After cleaning the house, I will help my father on the farm.","Pagkatapos maglinig nin baray, matabang ako sa akong ama sa uma.",,APPROVED
+S0195,,Daily conversations,test,Do you remember the man who carried our bags at the port?,Naalala mo pa ba yung laraki na nagdara nin mga bag nato sa pantalan?,,APPROVED
+S0196,,Daily conversations,train,"Juan has not come home yet, and I am getting worried.","Mai pa makakabarik sa baray si Juan, gapuno na akong mag-alala.",,APPROVED
+S0197,,Daily conversations,train,Hang the clothes outside so they will dry before evening.,Isabray mo sa luwas ang mga bado tanganing madugang na bago pa magabot nin gabi.,,APPROVED
+S0198,,Daily conversations,train,My sister always borrows my things without asking me.,Perming gasubri ang pugto kung babaye sa ako nin mga gamit na maing paaram sa ako.,,APPROVED
+S0199,,Daily conversations,test,Let us save money because the fiesta is next week.,Magtipid kita nin imo ta sa sunod nin semana na ang pista.,,APPROVED
+S0200,,Daily conversations,train,Ana and I talked so late that we overslept.,Nag-istorya kami ni Ana kaya napasiram nin katurog namo buda namurhi kami pagmata.,,APPROVED
+S0201,G01,"Past, present, and future",train,I am preparing breakfast.,Ga handa na akong pamahawan.,,APPROVED
+S0202,G01,"Past, present, and future",train,He prepared breakfast.,Siya u nag handa ning pamahawan.,,APPROVED
+S0203,G01,"Past, present, and future",train,She will prepare breakfast.,Siya yu ma handang pamahawan.,,APPROVED
+S0204,G02,"Past, present, and future",train,He is cooking rice.,Ga luto siyang humay.,,APPROVED
+S0205,G02,"Past, present, and future",train,She cooked rice.,Nag luto na syang humay.,,APPROVED
+S0206,G02,"Past, present, and future",train,They will cook rice.,Ma luto silang humay.,,APPROVED
+S0207,G03,"Past, present, and future",train,She is cooking dinner.,Ga luto syang pang hapunan.,,APPROVED
+S0208,G03,"Past, present, and future",train,They cooked dinner.,Nag luto silang pang hapunan.,,APPROVED
+S0209,G03,"Past, present, and future",train,I will cook dinner.,Ma luto akong pang hapunan.,,APPROVED
+S0210,G04,"Past, present, and future",train,They are cooking lunch.,Ga luto silang pangodtuhan.,,APPROVED
+S0211,G04,"Past, present, and future",train,I cooked lunch.,Nag luto akong pangodtuhan.,,APPROVED
+S0212,G04,"Past, present, and future",train,He will cook lunch.,Siya yu malutong pangodtuhan.,,APPROVED
+S0213,G05,"Past, present, and future",test,I am frying fish.,Ga prito akong isda.,,APPROVED
+S0214,G05,"Past, present, and future",test,He fried fish.,Nag prito syang isda.,,APPROVED
+S0215,G05,"Past, present, and future",test,She will fry fish.,Ma prito syang isda.,,APPROVED
+S0216,G06,"Past, present, and future",train,He is boiling water.,Ga init syang tubig.,,APPROVED
+S0217,G06,"Past, present, and future",train,She boiled water.,Nag init syang tubig.,,APPROVED
+S0218,G06,"Past, present, and future",train,They will boil water.,Ma init silang tubig.,,APPROVED
+S0219,G07,"Past, present, and future",train,She is washing the dishes.,Ga hugas siyang hugasan.,,APPROVED
+S0220,G07,"Past, present, and future",train,They washed the dishes.,Ig hugasan na nila u hugasan.,,APPROVED
+S0221,G07,"Past, present, and future",train,I will wash the dishes.,Huhugasan ko u hugasan.,,APPROVED
+S0222,G08,"Past, present, and future",train,They are washing clothes.,Ga laba sila.,,APPROVED
+S0223,G08,"Past, present, and future",train,I washed clothes.,Nag laba na ako.,,APPROVED
+S0224,G08,"Past, present, and future",train,He will wash clothes.,Ma laba siya.,,APPROVED
+S0225,G09,"Past, present, and future",train,I am cleaning the house.,Ga limpya akong baray.,,APPROVED
+S0226,G09,"Past, present, and future",train,He cleaned the house.,Siya u nag limpyang baray.,,APPROVED
+S0227,G09,"Past, present, and future",train,She will clean the house.,Siya u ma limpyang baray.,,APPROVED
+S0228,G10,"Past, present, and future",train,He is sweeping the floor.,Ga samhod siyang sarog.,,APPROVED
+S0229,G10,"Past, present, and future",train,She swept the floor.,Nag samhod na siyang sarog.,,APPROVED
+S0230,G10,"Past, present, and future",train,They will sweep the floor.,Ma samhod silang sarog.,,APPROVED
+S0231,G11,"Past, present, and future",train,She is reading a book.,Ga basa siyang libro.,,APPROVED
+S0232,G11,"Past, present, and future",train,They read a book yesterday.,Nag basa silang libro kahapon.,,APPROVED
+S0233,G11,"Past, present, and future",train,I will read a book.,Ma basa akong libro.,,APPROVED
+S0234,G12,"Past, present, and future",val,They are writing a letter.,Ga surat sila surat.,,APPROVED
+S0235,G12,"Past, present, and future",val,I wrote a letter.,Ga surat akong surat.,,APPROVED
+S0236,G12,"Past, present, and future",val,He will write a letter.,Ma surat siyang surat.,,APPROVED
+S0237,G13,"Past, present, and future",train,I am buying fish.,Ga bakar akong isda.,,APPROVED
+S0238,G13,"Past, present, and future",train,He bought fish.,Nag bakar siyang isda.,,APPROVED
+S0239,G13,"Past, present, and future",train,She will buy fish.,Ma bakar siyang isda.,,APPROVED
+S0240,G14,"Past, present, and future",train,He is buying vegetables.,Ga bakar siyang utan.,,APPROVED
+S0241,G14,"Past, present, and future",train,She bought vegetables.,Nag bakar siyang utan.,,APPROVED
+S0242,G14,"Past, present, and future",train,They will buy vegetables.,Ma bakar silang utan.,,APPROVED
+S0243,G15,"Past, present, and future",train,She is selling fruits.,Ga pabakar siyang prutas.,,APPROVED
+S0244,G15,"Past, present, and future",train,They sold fruits.,Nag pabakar silang prutas.,,APPROVED
+S0245,G15,"Past, present, and future",train,I will sell fruits.,Mapabakar akong prutas.,,APPROVED
+S0246,G16,"Past, present, and future",train,They are drinking water.,Ga inom silang tubig.,,APPROVED
+S0247,G16,"Past, present, and future",train,I drank water.,Nag inom akong tubig.,,APPROVED
+S0248,G16,"Past, present, and future",train,He will drink water.,Ma inom siyang tubig.,,APPROVED
+S0249,G17,"Past, present, and future",test,I am drinking coffee.,Ga inom akong kape.,,APPROVED
+S0250,G17,"Past, present, and future",test,He drank coffee.,Nag inom syang kape.,,APPROVED
+S0251,G17,"Past, present, and future",test,She will drink coffee.,Mainom siya ning kape.,,APPROVED
+S0252,G18,"Past, present, and future",train,He is eating rice.,Gakaon siya ning humay.,,APPROVED
+S0253,G18,"Past, present, and future",train,She ate rice.,Nagkaon siya ning humay.,,APPROVED
+S0254,G18,"Past, present, and future",train,They will eat rice.,Makaon sila ning humay.,,APPROVED
+S0255,G19,"Past, present, and future",train,She is eating bread.,Gakaon siya ning tinapay.,,APPROVED
+S0256,G19,"Past, present, and future",train,They ate bread.,Nagkaon sila ning tinapay.,,APPROVED
+S0257,G19,"Past, present, and future",train,I will eat bread.,Makaon ako ning tinapay.,,APPROVED
+S0258,G20,"Past, present, and future",val,They are eating fruit.,Gakaon sila ning prutas.,,APPROVED
+S0259,G20,"Past, present, and future",val,I ate fruit.,Nagkaon ako ning prutas.,,APPROVED
+S0260,G20,"Past, present, and future",val,He will eat fruit.,Makaon siya ning prutas.,,APPROVED
+S0261,G21,"Past, present, and future",train,I am planting vegetables.,Gatinaman ako ning gulay.,,APPROVED
+S0262,G21,"Past, present, and future",train,He planted vegetables.,Nagtinaman siya ning gulay.,,APPROVED
+S0263,G21,"Past, present, and future",train,She will plant vegetables.,Matinaman siya ning gulay.,,APPROVED
+S0264,G22,"Past, present, and future",test,He is planting rice.,Gatinaman siya ning paray.,,APPROVED
+S0265,G22,"Past, present, and future",test,She planted rice.,Nagtinaman siya ning paray.,,APPROVED
+S0266,G22,"Past, present, and future",test,They will plant rice.,Matinaman sila ning paray.,,APPROVED
+S0267,G23,"Past, present, and future",train,She is feeding the chickens.,Pigabahog niya yung mga manok.,,APPROVED
+S0268,G23,"Past, present, and future",train,They fed the chickens.,Pigbahog nila yung mga manok.,,APPROVED
+S0269,G23,"Past, present, and future",train,I will feed the chickens.,Babahugon ko yung mga manok.,,APPROVED
+S0270,G24,"Past, present, and future",train,They are watering the plants.,Pigabaribhi nila yung mga tinaman.,,APPROVED
+S0271,G24,"Past, present, and future",train,I watered the plants.,Pigbaribhihan ko yung mga tinaman.,,APPROVED
+S0272,G24,"Past, present, and future",train,He will water the plants.,Babaribhihan niya yung mga tinaman.,,APPROVED
+S0273,G25,"Past, present, and future",train,I am fixing the bicycle.,Pigadiyag ko yung bisekleta.,,APPROVED
+S0274,G25,"Past, present, and future",train,He fixed the bicycle.,Pigdiyag niya yung bisekleta.,,APPROVED
+S0275,G25,"Past, present, and future",train,She will fix the bicycle.,Didiyagon niya yung bisekleta.,,APPROVED
+S0276,G26,"Past, present, and future",val,He is fixing the roof.,Pigadiyag niya yung bubong.,,APPROVED
+S0277,G26,"Past, present, and future",val,She fixed the roof.,Didiyagon niya yung bubong.,,APPROVED
+S0278,G26,"Past, present, and future",val,They will fix the roof.,Didiyagon nila yung bubong.,,APPROVED
+S0279,G27,"Past, present, and future",train,She is painting the wall.,Pigapinturahan niya yung pader.,,APPROVED
+S0280,G27,"Past, present, and future",train,They painted the wall.,Pigpintorahan nila yung pader.,,APPROVED
+S0281,G27,"Past, present, and future",train,I will paint the wall.,Pipintorahan ko yung pader.,,APPROVED
+S0282,G28,"Past, present, and future",train,They are drawing a picture.,Piga drawing nila yung picture.,,APPROVED
+S0283,G28,"Past, present, and future",train,I drew a picture.,Pig drawing ko yung picture.,,APPROVED
+S0284,G28,"Past, present, and future",train,He will draw a picture.,Idrawing niya yung picture.,,APPROVED
+S0285,G29,"Past, present, and future",train,I am singing a song.,Pigakanta ko yung kanta.,,APPROVED
+S0286,G29,"Past, present, and future",train,He sang a song.,Kinanta niya yung kanta.,,APPROVED
+S0287,G29,"Past, present, and future",train,She will sing a song.,Kakantahon niya yung kanta.,,APPROVED
+S0288,G30,"Past, present, and future",train,He is playing the guitar.,Gagitara siya.,,APPROVED
+S0289,G30,"Past, present, and future",train,She played the guitar.,Nag gitara siya.,,APPROVED
+S0290,G30,"Past, present, and future",train,They will play the guitar.,Magitara sila.,,APPROVED
+S0291,G31,"Past, present, and future",test,She is watching television.,Nanood siya sa tv.,,APPROVED
+S0292,G31,"Past, present, and future",test,They watched television.,Nanood sila ning tv.,,CORRECTED
+S0293,G31,"Past, present, and future",test,I will watch television.,Manood akong tv.,,CORRECTED
+S0294,G32,"Past, present, and future",train,They are watching the news.,Nanood sila ning balita.,,APPROVED
+S0295,G32,"Past, present, and future",train,I watched the news.,Nanood akong balita.,,APPROVED
+S0296,G32,"Past, present, and future",train,He will watch the news.,Papanoodon niya yung balita.,,APPROVED
+S0297,G33,"Past, present, and future",train,I am listening to the radio.,Gadungog ako sa radyo.,,APPROVED
+S0298,G33,"Past, present, and future",train,He listened to the radio.,Nagdungog ako sa radyo.,,APPROVED
+S0299,G33,"Past, present, and future",train,She will listen to the radio.,Madungog siya sa radyo.,,APPROVED
+S0300,G34,"Past, present, and future",test,He is fetching water.,Nagtabo siya ning tubig.,,APPROVED
+S0301,G34,"Past, present, and future",test,She fetched water.,Nag-ugob siya.,,APPROVED
+S0302,G34,"Past, present, and future",test,They will fetch water.,Maugob sila.,,APPROVED
+S0303,G35,"Past, present, and future",val,She is folding clothes.,Gatipig siya nin bado.,,APPROVED
+S0304,G35,"Past, present, and future",val,They folded clothes.,Nagtipig sila nin mga bado.,,APPROVED
+S0305,G35,"Past, present, and future",val,I will fold clothes.,Matipig ako ning mga bado.,,APPROVED
+S0306,G36,"Past, present, and future",train,They are ironing clothes.,Gaplantsa sila nin mga bado.,,APPROVED
+S0307,G36,"Past, present, and future",train,I ironed clothes.,Nagplantsa ako nin mga bado.,,APPROVED
+S0308,G36,"Past, present, and future",train,He will iron clothes.,Maplantsa siya nin mga bado.,,APPROVED
+S0309,G37,"Past, present, and future",val,I am hanging clothes.,Gasabray ako ning mga bado.,,APPROVED
+S0310,G37,"Past, present, and future",val,He hung clothes.,Nagsabray siya nin mga bado.,,APPROVED
+S0311,G37,"Past, present, and future",val,She will hang clothes.,Masabray siya nin mga bado.,,APPROVED
+S0312,G38,"Past, present, and future",train,He is slicing onions.,Gahiwa siya ning mga sibuyas.,,APPROVED
+S0313,G38,"Past, present, and future",train,She sliced onions.,Naghiwa siya ning mga sibuyas.,,APPROVED
+S0314,G38,"Past, present, and future",train,They will slice onions.,Mahiwa sila ning mga sibuyas.,,APPROVED
+S0315,G39,"Past, present, and future",test,She is making a list.,Gagibo siya ning listahan.,,APPROVED
+S0316,G39,"Past, present, and future",test,They made a list.,Nag-gibo sila ning listahan.,,APPROVED
+S0317,G39,"Past, present, and future",test,I will make a list.,Magibo ako ning listahan.,,APPROVED
+S0318,G40,"Past, present, and future",test,They are making tea.,Gagibo sila ning tsaa.,,APPROVED
+S0319,G40,"Past, present, and future",test,I made tea.,Nag-gibo ako ning tsaa.,,APPROVED
+S0320,G40,"Past, present, and future",test,He will make tea.,Magibo siya ning tsaa.,,APPROVED
+S0321,G41,"Past, present, and future",train,I am taking photos.,Gakuha ako ning litrato.,,APPROVED
+S0322,G41,"Past, present, and future",train,He took photos.,Nagkuha siya ning litrato.,,APPROVED
+S0323,G41,"Past, present, and future",train,She will take photos.,Makuha siya ning litrato.,,APPROVED
+S0324,G42,"Past, present, and future",train,He is opening the window.,Igaabriban niya yu bintana.,,APPROVED
+S0325,G42,"Past, present, and future",train,She opened the window.,Inabrihan niya yu bintana.,,APPROVED
+S0326,G42,"Past, present, and future",train,They will open the window.,Aabrihan nila yung bintana.,,APPROVED
+S0327,G43,"Past, present, and future",val,She is closing the door.,Igasaraduhan niya yu portahan.,,APPROVED
+S0328,G43,"Past, present, and future",val,They closed the door.,Sinaraduhan nila yu portahan.,,APPROVED
+S0329,G43,"Past, present, and future",val,I will close the door.,Sasaraduhan ko yu portahan.,,APPROVED
+S0330,G44,"Past, present, and future",train,They are chopping firewood.,Gautod sila ning kahoy.,,APPROVED
+S0331,G44,"Past, present, and future",train,I chopped firewood.,Nag tiak akong kahoy.,,APPROVED
+S0332,G44,"Past, present, and future",train,He will chop firewood.,Ma tiak siyang kahoy.,,APPROVED
+S0333,G45,"Past, present, and future",train,I am catching fish.,Nangdadakop akong isda.,,APPROVED
+S0334,G45,"Past, present, and future",train,He caught fish.,Nakadakop siyang isda.,,APPROVED
+S0335,G45,"Past, present, and future",train,She will catch fish.,Mandadakop siyang isda.,,APPROVED
+S0336,G46,"Past, present, and future",train,He is picking guavas.,Ga kuha siyang bayawas.,,APPROVED
+S0337,G46,"Past, present, and future",train,She picked guavas.,Nagkuha siyang bayawas.,,APPROVED
+S0338,G46,"Past, present, and future",train,They will pick guavas.,Manguha silang bayawas.,,APPROVED
+S0339,G47,"Past, present, and future",val,She is harvesting rice.,Ga ani siyang paray.,,APPROVED
+S0340,G47,"Past, present, and future",val,They harvested rice.,Nag ani silang paray.,,APPROVED
+S0341,G47,"Past, present, and future",val,I will harvest rice.,Ma-ani akong paray.,,APPROVED
+S0342,G48,"Past, present, and future",val,They are teaching English.,Igaturoan sila mag English.,,CORRECTED
+S0343,G48,"Past, present, and future",val,I taught English.,Nagturo ako nin English.,,CORRECTED
+S0344,G48,"Past, present, and future",val,He will teach English.,Maturo siya nin English.,,APPROVED
+S0345,G49,"Past, present, and future",train,I am studying English.,Gaadar ako mag English.,,CORRECTED
+S0346,G49,"Past, present, and future",train,He studied English.,Nag-adar siya nin English.,,CORRECTED
+S0347,G49,"Past, present, and future",train,She will study English.,Ma-adar siya nin English.,,CORRECTED
+S0348,G50,"Past, present, and future",train,He is sewing clothes.,Gaparatahi siya ning mga bado.,,APPROVED
+S0349,G50,"Past, present, and future",train,She sewed clothes.,Gatahi siya ning mga bado.,,APPROVED
+S0350,G50,"Past, present, and future",train,They will sew clothes.,Paratahi siya ning mga bado.,,APPROVED
+S0351,,Family and relationships,test,This is my mother.,Hanto ang akong ina.,,APPROVED
+S0352,,Family and relationships,val,My father is a farmer.,Para uma ang ama ko.,,APPROVED
+S0353,,Family and relationships,train,I have three siblings.,Ikan akong tatlong pugto.,,APPROVED
+S0354,,Family and relationships,train,She is my older sister.,Siya ang ate ko.,,APPROVED
+S0355,,Family and relationships,test,He is my younger brother.,Siya ang pinakabunsong kung pugtong laraki.,,CORRECTED
+S0356,,Family and relationships,train,My grandmother lives with us.,Nakaistar sa amo si lola.,,APPROVED
+S0357,,Family and relationships,test,Where is your father?,Asiin si papa mo?,,APPROVED
+S0358,,Family and relationships,train,Our baby is sleeping.,Gakaturog na among bata.,,APPROVED
+S0359,,Family and relationships,train,I love my family.,Padaba ko yung pamilya ko.,,APPROVED
+S0360,,Family and relationships,test,My parents are strict.,Strikto ang magurang ko.,,APPROVED
+S0361,,Family and relationships,train,He is my uncle.,Siya ang tiyo ko.,,APPROVED
+S0362,,Family and relationships,val,She is my aunt.,Siya ang tiya ko.,,APPROVED
+S0363,,Family and relationships,train,They are my cousins.,Sila ang mga pinsan ko.,,APPROVED
+S0364,,Family and relationships,test,Are you married?,Kasar ka na?,,APPROVED
+S0365,,Family and relationships,train,We are not married yet.,Buko pa kaming kasar.,,APPROVED
+S0366,,Family and relationships,train,Is that your son?,Imong bata yan?,,APPROVED
+S0367,,Family and relationships,train,My daughter is in school.,Nasa eskwelahan ang akong bata.,,APPROVED
+S0368,,Family and relationships,train,Rosa is my best friend.,Si Rosa ang pinakabarkada ko.,,CORRECTED
+S0369,,Family and relationships,test,Juan is my godfather.,Si Juan ang ninong ko.,,APPROVED
+S0370,,Family and relationships,val,I miss my mother.,Napungaw ako sa akong ina.,,APPROVED
+S0371,,Family and relationships,train,Ask for your grandfather's blessing.,Mag paaram ka ki lolo mo ning bendisyon.,,APPROVED
+S0372,,Family and relationships,train,My husband is at work.,Asa trabaho yung asawa ko.,,APPROVED
+S0373,,Family and relationships,val,My wife is very kind.,Kabinuot ning asawa ko.,,APPROVED
+S0374,,Family and relationships,train,The twins look alike.,Magka hawong yung kambar.,,APPROVED
+S0375,,Family and relationships,train,Listen to your parents.,Mag dungog ka sa mga magurang mo.,,APPROVED
+S0376,,Family and relationships,train,He is an only child.,Solo sana siyang bata.,,APPROVED
+S0377,,Family and relationships,train,Our family is big.,Masarig yung pamilya namo.,,APPROVED
+S0378,,Family and relationships,train,Who takes care of you?,Sino ga alaga sa imo?,,APPROVED
+S0379,,Family and relationships,train,My mother wakes up early to cook breakfast.,Ma mata ning agap si mama para mag luto.,,APPROVED
+S0380,,Family and relationships,train,My father works abroad to support our family.,Ga trabo si papa sa ibang bansa para sa among pamilya.,,APPROVED
+S0381,,Family and relationships,train,My older brother is studying in Manila.,Ga adar sa Manila yung kuya ko.,,APPROVED
+S0382,,Family and relationships,train,We visit our grandparents every Sunday after church.,Gabisita kami sa among lolo/lola kada simba pakatapos ning misa.,,APPROVED
+S0383,,Family and relationships,train,My younger sister is always helping our mother.,Pirming tiga tabangan ning pugto kung bunso yung among ina.,,APPROVED
+S0384,,Family and relationships,val,Our family eats dinner together every night.,Sarabayan kaming namangi ning akong pamila kada gabi.,,APPROVED
+S0385,,Family and relationships,train,My aunt sends us money every month.,Ga tao ning kwarta yung among tita kada buran.,,APPROVED
+S0386,,Family and relationships,val,Who will take care of your younger siblings?,Sino yung maalaga sa imong mga batang pugto?,,APPROVED
+S0387,,Family and relationships,train,My grandfather tells us stories about the old days.,Tigapar istoryahan kami ning akong lolo tungkol sa nakaaging panahon.,,APPROVED
+S0388,,Family and relationships,train,My cousin will get married next month.,Mapakasar na yung akong pinsan sa masunod na buran.,,APPROVED
+S0389,,Family and relationships,train,My parents have been married for thirty years.,Tatlumpung taon ng kasar yung akong mga magurang.,,APPROVED
+S0390,,Family and relationships,train,Maria is the godmother of my youngest son.,Si Maria yung ninang ning akong bunsong batang laraki.,,APPROVED
+S0391,,Family and relationships,val,Do you have any children of your own?,Si Maria yung ninang ning akong bunsong bata?,,APPROVED
+S0392,,Family and relationships,train,I have two sons and one daughter.,Ikan akong dawhang batang laraki tapos sadong babaye.,,APPROVED
+S0393,,Family and relationships,val,My children are already grown up and working.,Mga masarig na yung akong mga bata buda ga trabaho na.,,APPROVED
+S0394,,Family and relationships,train,My uncle owns a small store near the plaza.,Yung tiyo ko ikan ning kadaging tindahan harani sa plaza.,,APPROVED
+S0395,,Family and relationships,train,She is pregnant with her second child.,Budos siya sa pangawha nyan bata.,,APPROVED
+S0396,,Family and relationships,train,The baby was born last week at the hospital.,Nung naka agi na simana tig bata yung bata nya.,,APPROVED
+S0397,,Family and relationships,train,My mother-in-law lives with us in our house.,Ga istar saamo yung biyenan ko.,,APPROVED
+S0398,,Family and relationships,val,Please respect your elders when you talk to them.,I galang mo yung mga naka gurang saimo pag naki huron-huron ka sa kila.,,APPROVED
+S0399,,Family and relationships,train,My brother and I always fight over small things.,Pirmi kami ga away ning akong pugtong laraki maski sa kadaging bagay.,,APPROVED
+S0400,,Family and relationships,test,My best friend and I have known each other since childhood.,Magkakikala na kami ning akong barkada simula pa nong kabataan.,,APPROVED
+S0401,,Family and relationships,train,Pedro has been courting my older sister.,Pigaumukan ni Pedro yu kagurangi kong pugto.,,APPROVED
+S0402,,Family and relationships,train,They broke up because they always argued.,Pirmi silang gaaway kaya nag break sila.,,APPROVED
+S0403,,Family and relationships,train,We will celebrate my grandmother's eightieth birthday.,I selebrar namo yu ika otsentang kaardawan ni lola.,,APPROVED
+S0404,,Family and relationships,train,My father taught me how to fish.,Yu akong ama yu naghuno sa ako pangisda.,,APPROVED
+S0405,,Family and relationships,test,My mother taught me how to sew.,Yu ina ko yu naghuno sa ako kung painano magtahi.,,APPROVED
+S0406,,Family and relationships,val,Our neighbors are like family to us.,Pamilya ang turing namo sa among mga kapitbahay.,,APPROVED
+S0407,,Family and relationships,test,My sister is the eldest among us.,Babaye ang kagurangi namo.,,APPROVED
+S0408,,Family and relationships,val,I am the youngest in our family.,Ako ang pinakabunso sa pamilya.,,APPROVED
+S0409,,Family and relationships,train,Carlo is my classmate and also my neighbor.,Kaklase buda kapitbahay ko si Carlo.,,APPROVED
+S0410,,Family and relationships,train,My grandparents raised me when my parents worked abroad.,Si lolo buda lola ko ang nagpadakuro sa ako ninyo magtrabaho mga magurang ko sa ibang nasyon.,,APPROVED
+S0411,,Family and relationships,train,How many grandchildren does your grandmother have?,Pila ang makuapo ni lola mo?,,APPROVED
+S0412,,Family and relationships,train,My father gets angry when we come home late.,Naunga si papa ninyo huray kami magparibod.,,APPROVED
+S0413,,Family and relationships,train,Ana takes care of her sick mother every day.,Pigaalagaan uruardaw ni Ana yu kiyang ina na gakarudog.,,APPROVED
+S0414,,Family and relationships,train,My relatives from Manila will come home for Christmas.,Maparibod sa Pasko hari sa Manila yu akong mga kapamilya.,,APPROVED
+S0415,,Family and relationships,train,My son is learning how to walk.,Nakasusod pa sana magpanaw yu akong bata.,,APPROVED
+S0416,,Family and relationships,train,We named our daughter after her grandmother.,Hari sa pangaran nin lola niya yu pangaran nin bata ko.,,APPROVED
+S0417,,Family and relationships,test,Your brother looks just like your father.,Magkahawong yu pugto mo buda ama mo.,,APPROVED
+S0418,,Family and relationships,train,Is your mother still working at the market?,Gatrabaho pa sa saod yu ina mo?,,APPROVED
+S0419,,Family and relationships,train,My parents want me to become a nurse.,Gusto nin mga magurang ko na maging nurse ako.,,APPROVED
+S0420,,Family and relationships,train,My wife and I met when we were in college.,Nagkabistuhan kami nin Asawa ko ninyo asa college kami.,,APPROVED
+S0421,,Family and relationships,val,Our dog is also part of our family.,Parte na nin pamilya namo yu among ayam.,,APPROVED
+S0422,,Family and relationships,test,"My father worked abroad, so my mother raised us alone.",Nagtrabaho sa abroad yu ama ko kaya yu ina ko yu solo na nagpadakuro sa amo.,,APPROVED
+S0423,,Family and relationships,train,"Every Christmas, our relatives gather at my grandmother's house.",Yu ma kapamilya ko gatiripon sa baray nin lola ko kada pasko.,,APPROVED
+S0424,,Family and relationships,train,"My brother lives far away, but he calls our mother every night.",Sa harayo gaistar yu akong pugto na laraki pero gatawag siya sa ina namo gurgabi.,,APPROVED
+S0425,,Family and relationships,train,My parents always tell us to study hard.,Pirmi kami igatarman nin among magurang na mag adar nin turtor.,,APPROVED
+S0426,,Family and relationships,train,"When my grandfather got sick, all his children came home.",Nagparibod gabos na bata ni lolo ninyo magkarudog siya.,,APPROVED
+S0427,,Family and relationships,train,My sister and her husband will build a house beside ours.,Magibo nin baray sa kataning namo yu pugto ko na ikan nin asawa.,,APPROVED
+S0428,,Family and relationships,train,"If you need help with the baby, just call me.",Kung kaipo mo nin tabang sa baby mo tawagan mo lang ako.,,APPROVED
+S0429,,Family and relationships,train,Juan asked my father's permission before marrying my older sister.,Naghagad nin permiso sa akong ama si Juan bago pakasaran yu kagurangi kong pugto.,,APPROVED
+S0430,,Family and relationships,train,"We are not rich, but we are happy together.",Buko kaming mayaman pero maogma kami.,,APPROVED
+S0431,,Family and relationships,train,My mother cried at my graduation because she worked so hard.,Nag iyak yu akong ina ninyo akong graduation dahil sobra siyang nagtrabaho.,,APPROVED
+S0432,,Family and relationships,train,I always ask for my grandparents' blessing when I visit them.,Pirmi akong gahagad nin basbas sa akong lolo buda lola pag gabisita ako sa kila.,,APPROVED
+S0433,,Family and relationships,train,My cousins from Pandan will stay with us during the fiesta.,Madagos sa amo yu akong mga pinsan sa Fiesta.,,APPROVED
+S0434,,Family and relationships,train,"Since our father died, my older brother has supported our family.",Yu kagurangi ng pugto namo ang gasuporta sa among pamilya puno ninyo magdaan yu among ama.,,APPROVED
+S0435,,Family and relationships,train,My aunt taught me how to read and write.,Yu tiya ko ang naghuno sa ako nin pagbasa buda pagsurat.,,APPROVED
+S0436,,Family and relationships,train,Rosa decided to work here so she can stay with her parents.,Nagdesisyon si Rosa na dito na magtrabaho para makaibahan yu kiyang magurang.,,APPROVED
+S0437,,Family and relationships,test,Their father came home from Manila with gifts for everyone.,Ikan darang regalo para sa gabos yu kilang ama na hari sa manila.,,APPROVED
+S0438,,Family and relationships,train,"Do not shout at your younger brother, he is still small.",Mai mo pagkagsingan yu pugto mo ta kadagi pa siya.,,APPROVED
+S0439,,Family and relationships,test,My husband watches the children while I sell fish at the market.,Pigabantayan nin akong asawa yu mga bata namo habang gatinda ako nin isda sa saod.,,APPROVED
+S0440,,Family and relationships,val,"When I was a child, my grandmother sang to me every night.",Pigakantahan ako gurgabi nin akong lola ninyo bata pa ako.,,APPROVED
+S0441,,Family and relationships,train,My half-brother and I are very close to each other.,Malapit kami nin akong kinakapatid.,,APPROVED
+S0442,,Family and relationships,test,"My parents are getting old, so I will take care of them.",Gagurang na yu akong mga magurang kaya aalagaan ko sila.,,APPROVED
+S0443,,Family and relationships,train,We have not visited our relatives in Manila for five years.,Limang taon namo mai nabisita yu among kamag anak sa Manila.,,APPROVED
+S0444,,Family and relationships,val,My son wants to be a seaman like his father.,Gusto nin bata ko na maging seaman parehas nin kiyang ama.,,APPROVED
+S0445,,Family and relationships,train,"If your parents allow you, you can sleep over at our house this Saturday night.",Kung tugutan ka nin magurang mo pwede kang makikaturog sa among baray sa sabadong gabi.,,APPROVED
+S0446,,School and education,train,I am going to school.,Mapa eskwelahan ako.,,APPROVED
+S0447,,School and education,train,Where is your classroom?,Siin yu imong klasrum?,,APPROVED
+S0448,,School and education,train,Our teacher is very kind.,Maboot yu among maestra.,,APPROVED
+S0449,,School and education,val,I forgot my homework.,Nakalimutan ko yu akong sinimbagan.,,APPROVED
+S0450,,School and education,train,The class starts at seven.,Alas syete gasugna yu klase.,,APPROVED
+S0451,,School and education,train,"Please sit down, class.","Paki untad na, class.",,APPROVED
+S0452,,School and education,val,Raise your hand first.,Itaas ngona ang kamot.,,APPROVED
+S0453,,School and education,train,Can I borrow your eraser?,Pwede magsobre nin pambura?,,APPROVED
+S0454,,School and education,train,I passed the exam!,Nakapasar ako sa eksam!,,APPROVED
+S0455,,School and education,val,I failed the quiz.,Nabagsak ako sa quiz.,,APPROVED
+S0456,,School and education,train,Who is your adviser?,Sino ang imong adviser?,,APPROVED
+S0457,,School and education,train,Our school is near.,Karani ang among eskwelahan.,,APPROVED
+S0458,,School and education,test,Read the book aloud.,Basahon nin makusog ang libro.,,APPROVED
+S0459,,School and education,train,Write your name here.,Isurat ang pangaran mo dito.,,APPROVED
+S0460,,School and education,val,I like Math class.,Gusto ko ang klase sa math.,,APPROVED
+S0461,,School and education,test,English is my favorite subject.,English ang paborito kong subject.,,APPROVED
+S0462,,School and education,train,The bell already rang.,Nagtunog na yu bagtingan.,,APPROVED
+S0463,,School and education,train,We have no classes today.,Mai kitang klase nintong ardaw.,,APPROVED
+S0464,,School and education,train,Listen to your teacher.,Magdungog ka sa maestra mo.,,APPROVED
+S0465,,School and education,val,"Stop talking, please.",Pakitunong pagpartaram.,,APPROVED
+S0466,,School and education,train,Is the teacher absent?,Mai nagloog yu maestra?,,APPROVED
+S0467,,School and education,train,Our test is tomorrow.,Sa aga yu atong eksam.,,APPROVED
+S0468,,School and education,train,I am in Grade Six.,Asa grade 6 ako.,,APPROVED
+S0469,,School and education,train,She is in college.,Asa kolehiyo siya.,,APPROVED
+S0470,,School and education,train,I lost my pencil.,Nawara yu lapis ko.,,APPROVED
+S0471,,School and education,train,Open your notebooks.,Buksan yu inyong mga notebook.,,APPROVED
+S0472,,School and education,train,Answer the question.,Simbagan ang mga hingunay.,,APPROVED
+S0473,,School and education,train,Did you study last night?,Nag adar kamo kagabi?,,APPROVED
+S0474,,School and education,test,The library is closed.,Sarado ang library.,,APPROVED
+S0475,,School and education,train,He is our class president.,Siya ang presidente nin among klase.,,APPROVED
+S0476,,School and education,val,I will enroll next week.,Ma enrol ako sa masunod na semana.,,APPROVED
+S0477,,School and education,train,Pass your papers now.,Ipasa na ang inyong mga papel.,,APPROVED
+S0478,,School and education,train,"Clean the blackboard, please.",Paki linigan ang pisara.,,APPROVED
+S0479,,School and education,train,We have a project.,Ikan kami project.,,APPROVED
+S0480,,School and education,test,My bag is too heavy.,Kaginubat nin akong bag.,,APPROVED
+S0481,,School and education,test,Ana got perfect scores.,Nakakuha nin perpek na score si Ana.,,APPROVED
+S0482,,School and education,test,The students are noisy.,Malibok ang mga estudyante.,,APPROVED
+S0483,,School and education,test,"Line up outside, children.",Maglinya sa luwas mga bata.,,APPROVED
+S0484,,School and education,val,What grade are you in?,Anong grado ka?,,APPROVED
+S0485,,School and education,test,Juan is always late.,Pirming murhi si Juan.,,APPROVED
+S0486,,School and education,train,Classes start next Monday.,Mapuno ang klase sa masunod na lunes.,,APPROVED
+S0487,,School and education,train,Is this your notebook?,Imo tong notebook?,,APPROVED
+S0488,,School and education,train,I need a new uniform.,Kaipuhan ko nin bagong uniform.,,APPROVED
+S0489,,School and education,train,Recess is almost over.,Halos tapos na ang reses.,,APPROVED
+S0490,,School and education,train,Do your assignment now.,Gibuhon mo na ninto ang asaynment mo.,,APPROVED
+S0491,,School and education,train,My teacher gave us a lot of homework today.,Grabe ang igatao sa among gibuhon nin maestra.,,APPROVED
+S0492,,School and education,train,We will have a long test in Science tomorrow.,Ikan kami harawig na test sa Science sa aga.,,APPROVED
+S0493,,School and education,train,I walk to school every morning with my friends.,Gapanaw kami nin akong mga barkada kada aga papunta sa eskwelahan.,,APPROVED
+S0494,,School and education,train,Our classroom is on the second floor of the building.,Asa ikawhang palapag ang among klasrum.,,APPROVED
+S0495,,School and education,train,Please bring your book and notebook tomorrow.,Pakidara ang inyong mga libro buda notbuk sa aga.,,APPROVED
+S0496,,School and education,train,The principal called a meeting with all the parents.,Gapabura nin meeting ang prinsipal sa gabos na mga magurang.,,APPROVED
+S0497,,School and education,train,I need to finish my project before Friday.,Kaipuhan kong tapuson yu akong project bago mag byernes.,,APPROVED
+S0498,,School and education,val,My younger brother is still in kindergarten.,Asa kinder pa yu akong batang pugto.,,APPROVED
+S0499,,School and education,test,We practiced our dance for the school program.,Nag praktis kami nin sayaw para sa programa nin eskwelahan.,,APPROVED
+S0500,,School and education,train,Who got the highest score in the exam?,Sino ang nakakuha nin pinakaharangkaw na iskor sa eksam?,,APPROVED
+S0501,,School and education,train,Classes were cancelled because of the strong typhoon.,Pigkansela ang mga klase dahil sa bagyo.,,APPROVED
+S0502,,School and education,test,I want to become a teacher someday.,Gusto kong maging maestra sa maabot na panahon.,,APPROVED
+S0503,,School and education,train,The teacher asked us to read the first chapter.,Pigtarman kami nin maestra na basahon ang primerong tsapter.,,APPROVED
+S0504,,School and education,train,Can you help me with my Math homework?,Pwedeng tabangan mo ako sa akong math homework?,,APPROVED
+S0505,,School and education,train,Our school will hold a sports festival next month.,Maga ka ikan kami nin festival sa sports sa masunod na buran.,,APPROVED
+S0506,,School and education,train,I was absent yesterday because I had a fever.,Mai ako kahapon ta ikan ako kalintura.,,APPROVED
+S0507,,School and education,test,Please do not run inside the classroom.,Mai lamang kamo mag paradaragan sa loog nin klasrum.,,APPROVED
+S0508,,School and education,train,My classmates and I studied together at the library.,Nag adar kami nin akong mga kaklase sa library.,,APPROVED
+S0509,,School and education,train,Maria is the best speller in our class.,Si Maria ang pinakamatibay sa spelling sa among klase.,,APPROVED
+S0510,,School and education,train,The teacher wrote the lesson on the board.,Pigsurat nin maestra sa pisara yu among leksyon.,,APPROVED
+S0511,,School and education,val,How many students are there in your section?,Pilang estudyante ang asa inyong seksyon?,,APPROVED
+S0512,,School and education,train,We need to buy materials for our project.,Kaipuhan ta magbakar nin mga materyales para sa atong mga project.,,APPROVED
+S0513,,School and education,val,Carlo was chosen to join the quiz bee.,Napili si Carlo na magsado sa quiz bee.,,APPROVED
+S0514,,School and education,train,My parents will attend the meeting at school.,Ma atendir nin meeting sa eskwelahan yu akong mga magurang.,,APPROVED
+S0515,,School and education,val,I received my report card this afternoon.,Natanggap ku nintong hapon yu akong kard.,,APPROVED
+S0516,,School and education,val,She studies hard because she wants a scholarship.,Gusto niyang magka ikan nin scholarship kaya gaadar siya nin turtor.,,APPROVED
+S0517,,School and education,train,Our graduation will be held at the plaza.,Gaganapon sa plaza yu among graduation.,,APPROVED
+S0518,,School and education,train,The students planted trees around the school.,Nagtinaman nin mga puno yu mga estudyante sa palibot nin eskwelahan.,,APPROVED
+S0519,,School and education,train,Do not copy your seatmate's answers during the exam.,Mai magkopya paga eksam sa inyong kataning.,,APPROVED
+S0520,,School and education,train,I left my umbrella in our classroom.,Nahubon ko yu payong sa among klasrum.,,APPROVED
+S0521,,School and education,train,Our teacher will check our notebooks tomorrow.,Sa aga tse tsekan nin among maestra yu among mga nutbok.,,APPROVED
+S0522,,School and education,train,He walks one hour to reach his school.,Sadong oras siyang gapanaw bago maka abot sa eskwelahan.,,APPROVED
+S0523,,School and education,test,The school canteen sells rice and viand.,Gapabakar nin humay buda isisida sa skul kantin.,,APPROVED
+S0524,,School and education,train,We are going on a field trip next week.,Ma field trip kami sa masunod na semana.,,APPROVED
+S0525,,School and education,train,I always sit beside my best friend in class.,Pirmi akong gauntad paga klase sa kataning nin akong barkada.,,APPROVED
+S0526,,School and education,train,The teacher was angry because we were noisy.,Naunga yu among maestra ta malibok kami.,,APPROVED
+S0527,,School and education,test,Pedro will recite a poem during the program.,Matula si Pedro pag program.,,APPROVED
+S0528,,School and education,train,Our school does not have enough classrooms.,Kurang kami ning klasrum.,,APPROVED
+S0529,,School and education,train,I have to wake up early for the flag ceremony.,Kaipuhan ko magmata nin agap para sa flag ceremony.,,APPROVED
+S0530,,School and education,test,We are learning how to use the computer.,Gasusod ako painano paggamit nin computer.,,APPROVED
+S0531,,School and education,train,My older sister helps me with my homework.,Pigatabangan ako nin gurang kong pugto sa akong homework.,,APPROVED
+S0532,,School and education,train,Please submit your answers before the bell rings.,Ipasa ang inyong simbag bago mag bagting.,,APPROVED
+S0533,,School and education,train,The new school year will start next week.,Mapuno ang bagong skul year sa masunod na semana.,,APPROVED
+S0534,,School and education,train,Rosa reported in front of the whole class.,Nag report sa atubangan nin bilog na klase si Rosa.,,APPROVED
+S0535,,School and education,val,Our teacher gave us extra points for helping.,Tinawan ako nin akong maestra nin dagdag na puntos para sa pagtabang.,,APPROVED
+S0536,,School and education,train,I still do not understand our lesson today.,Mai ko pa man syempre naintindihan yu among leksyon.,,APPROVED
+S0537,,School and education,train,The students are cleaning the school yard together.,Gairibahan paglimpya yu mga estudyante sa palibot nin eskwelahan.,,CORRECTED
+S0538,,School and education,train,Which high school did you graduate from?,Arin na highschool ka nag graduate?,,APPROVED
+S0539,,School and education,val,We will review for the exam this weekend.,Ma rebyuw kita para sa exam sa wek end.,,APPROVED
+S0540,,School and education,train,My mother bought me new school shoes.,Pigbakaran ako nin akong ina nin bagong sapatos pang pa eskwelahan.,,APPROVED
+S0541,,Food and household,val,I am hungry already.,Nagutom na ako.,,APPROVED
+S0542,,Food and household,train,I am very thirsty.,Kainuhaw ko na.,,APPROVED
+S0543,,Food and household,train,The rice is ready.,Handa na yu humay.,,APPROVED
+S0544,,Food and household,train,Let us eat now.,Makaon na kita.,,APPROVED
+S0545,,Food and household,train,The food is delicious.,Masiram yu pagkaon.,,APPROVED
+S0546,,Food and household,val,This soup is too salty.,Kainasgad nin sabaw.,,APPROVED
+S0547,,Food and household,train,"Pass the fish sauce, please.",Pakiabot ang patis.,,APPROVED
+S0548,,Food and household,train,Is there any coffee left?,Ikan pa nabuhin na kape?,,APPROVED
+S0549,,Food and household,test,Do not waste food.,Mai magsayang nin pagkaon.,,APPROVED
+S0550,,Food and household,train,The rice is burnt.,Nag itip yu humay.,,APPROVED
+S0551,,Food and household,train,Add more water.,Dagdagan mo pa ning tubig.,,APPROVED
+S0552,,Food and household,train,The milk is spoiled.,Panos na yung gatas.,,APPROVED
+S0553,,Food and household,train,I do not eat pork.,Mai ako gakaon ning karneng orig.,,APPROVED
+S0554,,Food and household,test,Wash your hands first.,Maghugas ka muna ning kamot.,,APPROVED
+S0555,,Food and household,train,The plates are dirty.,Magima yung plato.,,APPROVED
+S0556,,Food and household,train,Get a spoon and fork.,Magkuha ka ning sidok buda tinidor.,,APPROVED
+S0557,,Food and household,train,Who cooked this fish?,Sino nagluto ning hantong isda?,,APPROVED
+S0558,,Food and household,train,I am already full.,Busog na ako.,,APPROVED
+S0559,,Food and household,train,Have some more rice.,Magluwag ka pa.,,APPROVED
+S0560,,Food and household,train,The water is boiling.,Gakaraga-kaga na yung tubig.,,APPROVED
+S0561,,Food and household,train,The kitchen is very hot.,Kaininit sa kusina.,,APPROVED
+S0562,,Food and household,train,Turn off the stove.,Partukon mo yung kalan.,,APPROVED
+S0563,,Food and household,test,We ran out of sugar.,Mai na ning asukar.,,APPROVED
+S0564,,Food and household,train,Where is the knife?,Ahin yung kutsilyo?,,CORRECTED
+S0565,,Food and household,train,"Cover the food, please.",Lukdoan mo tabi yung pagkaon.,,APPROVED
+S0566,,Food and household,test,The flies are everywhere.,Maski ahin yung mga langaw.,,CORRECTED
+S0567,,Food and household,train,This mango is sweet.,Matamis yung mangga.,,APPROVED
+S0568,,Food and household,val,The bananas are ripe.,Lanok na yung saging.,,APPROVED
+S0569,,Food and household,train,Make the bed now.,Ayuson mo na yung kama.,,APPROVED
+S0570,,Food and household,train,Fold your blanket.,Tipigon mo yung tamong mo.,,APPROVED
+S0571,,Food and household,train,Take out the trash.,Iluwas mo yung basura.,,APPROVED
+S0572,,Food and household,train,The faucet is leaking.,Gatugno yung gripo.,,APPROVED
+S0573,,Food and household,test,"Mop the floor, please.",Maglampaso ka ning sarog.,,APPROVED
+S0574,,Food and household,train,Feed the dog.,Bahugon mo yung ayam.,,APPROVED
+S0575,,Food and household,train,The cat ate the fish.,Kinanon ning kuting yung isda.,,APPROVED
+S0576,,Food and household,train,Close the refrigerator.,Isara mo yung ref.,,APPROVED
+S0577,,Food and household,train,The rice cooker is broken.,Uyag na yung rice cooker.,,APPROVED
+S0578,,Food and household,test,Buy some eggs.,Magbakar kang sugok.,,APPROVED
+S0579,,Food and household,test,We have no more rice.,Mai na kitang bagas.,Mai na kaming bagas.,APPROVED
+S0580,,Food and household,train,Maria makes good coffee.,Masiram magtimpla si Masira ning kape.,,APPROVED
+S0581,,Food and household,val,"Lunch is ready, everyone!",Luto na yung pangudtohan.,,APPROVED
+S0582,,Food and household,val,Put the plates away.,Ihariu yung plato.,,APPROVED
+S0583,,Food and household,train,The bread is still warm.,Mainit pa yung tinapay.,,APPROVED
+S0584,,Food and household,train,I want fried chicken.,Gusto ko ning fried chicken.,,APPROVED
+S0585,,Food and household,val,Dinner is at seven.,Handa na ang panghapunan.,,APPROVED
+S0586,,Food and household,train,"Wipe the table, please.",Punasan mo tabi ang lamesa.,,APPROVED
+S0587,,Food and household,val,This coconut is fresh.,Bago pa yung lubi.,,APPROVED
+S0588,,Food and household,train,The fish smells bad.,Kalain hangop ning isda.,,APPROVED
+S0589,,Food and household,train,Pedro is grilling fish.,Gaihaw ning isda si Pedro.,,APPROVED
+S0590,,Food and household,test,Is the rice cooked?,Luto na yung tinugon?,,APPROVED
+S0591,,Food and household,train,My mother is cooking chicken adobo for dinner.,Galuto si mama ning adobong manok para sa panghaponan.,,APPROVED
+S0592,,Food and household,train,We usually eat fish and rice every day.,Haros permi kami gakaon ning isda buda humay urardaw.,,APPROVED
+S0593,,Food and household,test,Please buy two kilos of rice at the store.,Magbakar ka tabi ning dawhang kilong bagas sa tindahan.,,APPROVED
+S0594,,Food and household,val,The vegetables we planted are ready to harvest.,Pwede nang huguton ang utanon na tinanaman ta.,,APPROVED
+S0595,,Food and household,train,Can you slice the onions and garlic for me?,Pwede mong hiwaon yung sibuyas buda bawang?,,APPROVED
+S0596,,Food and household,train,I will cook the rice while you fry the fish.,Matugon na ako habang ga prito ka isda.,,APPROVED
+S0597,,Food and household,train,There is leftover food in the refrigerator.,Ikan buhin na pagkaon sa ref.,,APPROVED
+S0598,,Food and household,train,"Do not eat that, it is already spoiled.","Panos na yan, mai mo na pagkaunon.",,APPROVED
+S0599,,Food and household,train,We eat breakfast together before going to work.,Nagkaon kami pamahawan bago nag patarbaho.,,APPROVED
+S0600,,Food and household,train,My grandmother makes the best rice cake in town.,Pinaka masiram maggibo ning rice cake si lola sa banwa.,,APPROVED
+S0601,,Food and household,train,Put the leftover rice in a covered bowl.,Lukdoan mo yung bahaw.,,APPROVED
+S0602,,Food and household,train,Please help me carry the groceries inside.,Tabangan mo akong iloog yung pinamakaran.,,APPROVED
+S0603,,Food and household,train,Our neighbor gave us fresh fish this morning.,Tinawan ako ning kataraning ko ning sariwa na isda.,,APPROVED
+S0604,,Food and household,train,The children love to eat sweet bananas.,Gustong gusto ning mga bata maparkaon ning matamis na saging.,,APPROVED
+S0605,,Food and household,val,We need to clean the house before the visitors arrive.,Kaipuhan nato limpyahan ang baray bago mag abot ang bisita.,,CORRECTED
+S0606,,Food and household,val,Who left the lights on in the kitchen?,Sino naghubon ning ilaw sa kusina na bukas?,Sino yung mai nagpartok ning ilaw sa kusina.,APPROVED
+S0607,,Food and household,train,Whose turn is it to wash the dishes tonight?,Sino na mahugas nintong gabi?,,APPROVED
+S0608,,Food and household,val,The roof is leaking again because of the rain.,Gatugno na naman yung bubong ta gapara uran.,,APPROVED
+S0609,,Food and household,test,We use firewood when we run out of gas.,Gagamit kami kahoy pag mai na ning gas.,,APPROVED
+S0610,,Food and household,train,Please boil some water for the coffee.,Mag init kang tubig para sa kape.,,APPROVED
+S0611,,Food and household,val,My father caught many fish this morning.,Nakadakor ning isda si papa nintong aga.,,APPROVED
+S0612,,Food and household,train,The cat keeps stealing food from the table.,Siging tabag ning pagkaon yung kuting sa lamesa.,,CORRECTED
+S0613,,Food and household,train,We buy our vegetables at the market every Saturday.,Gabakar kaming utanon sa saod kada simba.,,APPROVED
+S0614,,Food and household,val,How much is one kilo of pork at the market?,Amila ang sadong kilo ning karneng orig sa saod?,,CORRECTED
+S0615,,Food and household,train,Do not forget to unplug the electric fan.,Mai paglimitan labnuton yung saksak ning electric fan.,,CORRECTED
+S0616,,Food and household,train,Ana is learning how to cook from her mother.,Ga adar si Ana kung painano mag luto sa mama nya.,,CORRECTED
+S0617,,Food and household,train,Let us make coconut milk for the vegetables.,Magkukod na ning lubi para sa utanon.,,APPROVED
+S0618,,Food and household,test,The rats are eating the rice in the sack.,Tiga kaon ning ilaga yung bagas sa sako.,,CORRECTED
+S0619,,Food and household,train,I put the dried fish in the cabinet.,Binutang ko sa kabinet yung dugang na isda.,,APPROVED
+S0620,,Food and household,test,Please change the water in the drinking jar.,Banlihan mo na yung tubig sa container.,,APPROVED
+S0621,,Food and household,val,We should save water because the faucet is weak.,Mag ipon na dapat na kita ning tubig ta maluya ang buros sa gripo.,,APPROVED
+S0622,,Food and household,train,My brother always eats more than the rest of us.,Kadinakor permi ning tigakaon ning pugto kaysa sa amo.,,APPROVED
+S0623,,Food and household,train,Do you want rice or bread for breakfast?,Ano gusto mo pamahawan? Tinapay o humay?,,APPROVED
+S0624,,Food and household,train,"The food is cold, let me heat it up.","Malipot na yung pagkaon, initon ko muna.",,APPROVED
+S0625,,Food and household,train,We will have a small party for Lola's birthday.,Magkakaikan kami ning kadaging handaan para sa birthday ni Lola.,,CORRECTED
+S0626,,Food and household,train,Carlo forgot to buy the cooking gas.,Nalimutan ni Calo magbakar ning gas.,,APPROVED
+S0627,,Food and household,train,Bring the clothes inside before the rain falls.,Iloog na yung mga bado bago mag uran.,,APPROVED
+S0628,,Food and household,val,The chairs in our house are made of bamboo.,Gibo sa kawayan yung mga untadan namo sa baray.,,APPROVED
+S0629,,Food and household,train,My mother cleans the house every Saturday morning.,Galimpya si mama ning baray kada sabado ning aga.,,CORRECTED
+S0630,,Food and household,train,This dish is spicy because of the chili.,Maharat yung isisida dahil sa sili.,,APPROVED
+S0631,,Food and household,train,We cook root crops when rice is expensive.,Galuto kami ning mga duma pag mahar yung bagas.,,APPROVED
+S0632,,Food and household,train,Rosa sells cooked food in front of their house.,Gapabakar ning lutong-ulam si Rosa sa atubangan ning kilang baray.,,APPROVED
+S0633,,Food and household,train,Please taste the soup if it needs salt.,Namitan mo yung sabaw kung kaipuhan pa ning asin.,,APPROVED
+S0634,,Food and household,train,The dog is barking because it is hungry.,Gapar layat na yung ayam ta gutom.,,APPROVED
+S0635,,Food and household,test,I bought fresh crabs from the fisherman.,Nagbakar akong sariwang mga kinis sa parpangisda.,,APPROVED
+S0636,,Food and household,train,We need a new broom for the kitchen.,Kaipuhan ta ning bagong samhod sa kusina.,,CORRECTED
+S0637,,Food and household,val,Throw away the fish bones before the cat gets them.,Isabod mo na yung mga tunok bago makuha ning kuting.,,APPROVED
+S0638,,Food and household,train,Our water tank is almost empty again today.,Dyabos na naman mahuman ang tanke ning tubig ninto.,,APPROVED
+S0639,,Food and household,train,Wake me up when the food is ready.,Bation mo ako pag luto na yung pagkaon.,,APPROVED
+S0640,,Food and household,test,The pot is too small for all this rice.,Kadigi ang kardero para sa bagas.,,APPROVED
+S0641,,Food and household,test,We grow tomatoes and eggplants in our backyard.,Nagtinaman kami kamatis buda tarong sa tinahang baray.,,APPROVED
+S0642,,Food and household,train,Mother told us not to play inside the kitchen.,Tinarman kami ni mama na mai magparinyaw sa loog kusina.,,APPROVED
+S0643,,Food and household,train,Juan climbed the coconut tree to get some coconuts.,Nagkasakat sa puno ing lubi si Juan para magkuha lubi/ butong.,,APPROVED
+S0644,,Food and household,train,Please sweep the yard before you go out.,Magsighid muna sa sigkaran bago magluwas.,,APPROVED
+S0645,,Food and household,train,Grandfather always eats his rice with dried fish.,Perming tigasida si Lolo ning isda sa humay nya.,,APPROVED
+S0646,,Food and household,test,The ants got into the sugar again.,Ikan na naman mga habon sa asukar.,,APPROVED
+S0647,,Food and household,val,I like my coffee with a little sugar.,Gusto ko yung kape ko na ikan kadiging asukar.,,APPROVED
+S0648,,Food and household,train,"Do not leave the door open, the chickens will enter.","Mai pagbayaan na abrido ang purtahan, maloog ang manok.",,APPROVED
+S0649,,Food and household,train,We share our food with our neighbors during the fiesta.,Gatao kami ning mga pagkaon sa mga kapitbahay pag fiesta.,,APPROVED
+S0650,,Food and household,train,The baby only drinks milk for now.,Gatas palang ang tigainom ning bata ninto.,,APPROVED
+S0651,,Transportation and directions,train,Where is the terminal?,Siin ang terminal?,,APPROVED
+S0652,,Transportation and directions,train,Turn left here.,Magliko dito sa wala.,,APPROVED
+S0653,,Transportation and directions,val,Turn right at the corner.,Magliko sa too sa kanto.,,APPROVED
+S0654,,Transportation and directions,test,Go straight ahead.,Magderetso sana sa inutan.,,APPROVED
+S0655,,Transportation and directions,test,"Stop here, please.",Pakitunong dito.,,APPROVED
+S0656,,Transportation and directions,train,How much is the fare?,Pila ang pamasahe?,,APPROVED
+S0657,,Transportation and directions,train,Is it far from here?,Karayo yan dito?,,APPROVED
+S0658,,Transportation and directions,train,It is very near.,Pagkahinarani sana yan.,,APPROVED
+S0659,,Transportation and directions,val,Wait for the jeepney.,Huraton yu jepney.,,APPROVED
+S0660,,Transportation and directions,train,The van is full.,Puno yu van.,,APPROVED
+S0661,,Transportation and directions,train,Let us take a tricycle.,Masakay kita sa tricycle.,,APPROVED
+S0662,,Transportation and directions,train,I will walk home.,Mapanaw ako paparibod.,,APPROVED
+S0663,,Transportation and directions,val,The road is slippery.,Mahanlas ang daran.,,APPROVED
+S0664,,Transportation and directions,train,The bridge is broken.,Uyag yu tulay.,,APPROVED
+S0665,,Transportation and directions,train,"Slow down, driver.",Paki luway man.,,APPROVED
+S0666,,Transportation and directions,val,We missed the boat.,Mai kami nakasakay sa bangka.,,APPROVED
+S0667,,Transportation and directions,train,The bus is late.,Namurhi yu bus.,,APPROVED
+S0668,,Transportation and directions,train,Where is the church?,Ahin ang simbahan?,,APPROVED
+S0669,,Transportation and directions,val,It is beside the school.,Asa kataning nin eskwelahan.,,APPROVED
+S0670,,Transportation and directions,val,Please follow me.,Sumunod ka sa ako.,,APPROVED
+S0671,,Transportation and directions,train,Cross the street carefully.,Mag ingat pagtawid sa kalsada.,,APPROVED
+S0672,,Transportation and directions,val,Is this the way?,Dito yu agi?,,APPROVED
+S0673,,Transportation and directions,test,We are lost.,Nawara kami.,,APPROVED
+S0674,,Transportation and directions,val,Fasten your seatbelt.,Hugutan yu inyong seatbelt.,,APPROVED
+S0675,,Transportation and directions,train,The motorcycle has no gas.,Maing gas yu motor.,,APPROVED
+S0676,,Transportation and directions,train,Where should I get off?,Siin ako mababa?,,APPROVED
+S0677,,Transportation and directions,train,Get off at the market.,Magbaba ka sa saod.,,APPROVED
+S0678,,Transportation and directions,train,The port is crowded.,Susuan sa pier.,,APPROVED
+S0679,,Transportation and directions,train,The road is closed.,Sarado ang kalsada.,,APPROVED
+S0680,,Transportation and directions,val,Ride behind me.,Magsakay ka sa likudan ko.,,APPROVED
+S0681,,Transportation and directions,train,Here is my payment.,Hanto ang bayad ko.,,APPROVED
+S0682,,Transportation and directions,train,Keep the change.,Imo na yu uli.,,APPROVED
+S0683,,Transportation and directions,train,Juan drives a tricycle.,Ga drive si Juan nin tricy.,,APPROVED
+S0684,,Transportation and directions,val,It takes one hour.,Sadong oras kaipuhan.,,APPROVED
+S0685,,Transportation and directions,train,The airport is in Virac.,Asa Virac ang airport.,,APPROVED
+S0686,,Transportation and directions,train,Hold on tight.,Magkupot nin turtor.,,APPROVED
+S0687,,Transportation and directions,test,Is this seat taken?,Ikan na dito gauntad?,,APPROVED
+S0688,,Transportation and directions,train,Go back that way.,Magbarik ka sa daran na yan.,,APPROVED
+S0689,,Transportation and directions,train,The store is across the road.,Asa gilid nin kalsda yu tindahan.,,APPROVED
+S0690,,Transportation and directions,train,We arrived safely.,Maayos kaming nakaabot.,,APPROVED
+S0691,,Transportation and directions,test,The trip was long.,Harawig yu biyahe.,,APPROVED
+S0692,,Transportation and directions,train,Rosa is waiting outside.,Gahurat sa luwas si Rosa.,,APPROVED
+S0693,,Transportation and directions,test,Honk the horn.,Patunuga yu busina.,,APPROVED
+S0694,,Transportation and directions,train,How do I get to the town plaza?,Painano makapunta sa plaza nin banwa?,,APPROVED
+S0695,,Transportation and directions,train,The jeepney to Virac leaves every hour.,Gahari kada oras ang mga jeep sa virac.,,APPROVED
+S0696,,Transportation and directions,train,Is there a boat going to Tabaco today?,Ikan nin lantsa na papunta nin tabaco nintong ardaw?,,APPROVED
+S0697,,Transportation and directions,train,The road to Pandan is very rough.,Masakit ang daran pa Pandan.,,APPROVED
+S0698,,Transportation and directions,train,Walk straight and turn right at the school.,Deretso ang panaw buda magliko sa too sa ikan eskwelahan.,,APPROVED
+S0699,,Transportation and directions,train,The hospital is near the provincial capitol.,Karani yu hospital sa kapitol nin probinsya.,,APPROVED
+S0700,,Transportation and directions,train,My father drives a van for a living.,Pag drive nin van ang hanap buhay nin akong ama.,,APPROVED
+S0701,,Transportation and directions,val,We waited two hours for the next trip.,Dawhang oras kami naghurat ning masunod na biyahe.,,APPROVED
+S0702,,Transportation and directions,train,The boat trip was cancelled because of big waves.,Mai pigdagos yu biyahe nin lantsa ta kagsarig nin lungso.,,APPROVED
+S0703,,Transportation and directions,train,Please drop me off in front of the church.,Ibaba mo ako sa atubangan nin simbahan.,,APPROVED
+S0704,,Transportation and directions,train,How long does it take to reach the beach?,Inano kaharayo ang biyahe bago makaabot sa beach?,,APPROVED
+S0705,,Transportation and directions,train,The bus to Manila leaves early in the morning.,Gahari nin agap yu bus pamanila.,,APPROVED
+S0706,,Transportation and directions,test,There was a landslide on the road yesterday.,Ikan tilis kahapon sa kalsada.,,APPROVED
+S0707,,Transportation and directions,test,Our house is the blue one near the bridge.,Kulay blue yu among baray harani sa tulay.,,APPROVED
+S0708,,Transportation and directions,train,You can ride a tricycle from the terminal.,Paghari sa terminal magsakay ka sa tricycle.,,APPROVED
+S0709,,Transportation and directions,train,The driver did not give me my change.,Mai nagtao nin sukli ang driver.,,APPROVED
+S0710,,Transportation and directions,train,Carlo rides his motorcycle to work every day.,Gasakay urardaw nin motorbike si Carlo papunta sa trabaho.,,APPROVED
+S0711,,Transportation and directions,test,I get seasick whenever I ride a boat.,Nalaya ako pagasakay sa lantsa.,,APPROVED
+S0712,,Transportation and directions,train,Turn left after you pass the gas station.,Magliko ka sa wala pakalagpas gas station.,,APPROVED
+S0713,,Transportation and directions,val,The fare to the next town is fifty pesos.,Singkwenta pesos pamasahe papunta sa masunod na banwa.,,APPROVED
+S0714,,Transportation and directions,val,Please tell the driver to wait for me.,Pakitarman yu driver na huraton ako.,,APPROVED
+S0715,,Transportation and directions,train,We will walk because the road is flooded.,Mapanaw kita ta baha yu kalsada.,,APPROVED
+S0716,,Transportation and directions,train,Is there a pharmacy near the bus terminal?,Ikan bakaran nin burong harani sa terminal?,,APPROVED
+S0717,,Transportation and directions,train,The market is two blocks from the church.,Dawhang bloke ang harayo nin saod sa simbahan.,,APPROVED
+S0718,,Transportation and directions,train,Our barangay is far from the town center.,Harayo sa banwa ang among barangay.,,APPROVED
+S0719,,Transportation and directions,val,The plane from Manila arrived late this afternoon.,Murhi nag abot yu eroplano hari sa manila nintong hapon.,,APPROVED
+S0720,,Transportation and directions,train,Can you give me a ride to school?,Pwede akong magsugnod pa eskwelahan?,,APPROVED
+S0721,,Transportation and directions,train,The driver was driving too fast on the curve.,Kainispid magmaneho sa kurbada nin driver.,,APPROVED
+S0722,,Transportation and directions,train,Do not ride the motorcycle without a helmet.,Mai magsakay sa motorbike nin maing helmet.,,APPROVED
+S0723,,Transportation and directions,train,We crossed the river on a small boat.,Nagtawid kami nin sarog gamit ang kadaging bangka.,,APPROVED
+S0724,,Transportation and directions,train,The new road made our trip much faster.,Naging mas Madari yu among biyahe dahil bago ang kalsada.,,APPROVED
+S0725,,Transportation and directions,train,Maria takes the first trip every morning.,Primerong biyahe kada aga ang igasakyan ni maria.,,APPROVED
+S0726,,Transportation and directions,train,I almost missed the last jeepney going home.,Madyabos kong mai maabot yu pamurhing jeep paparibod.,,APPROVED
+S0727,,Transportation and directions,train,Where can I buy a ticket for the boat?,Siin ako pwedeng makabakar nin ticket sa lantsa?,,APPROVED
+S0728,,Transportation and directions,train,The town hall is beside the plaza.,Asa kataning nin plasa ang munisipyo.,,APPROVED
+S0729,,Transportation and directions,train,Follow this road until you see the chapel.,Sundan mo tong kalsada hanggang makita mo ang chapel.,,APPROVED
+S0730,,Transportation and directions,test,The tricycle can carry only four passengers.,Apat sanang pasahero ang kaya nin tricycle.,,APPROVED
+S0731,,Transportation and directions,train,My brother will fetch us at the port.,Susunduon kami nin pugto ko sa pier.,,APPROVED
+S0732,,Transportation and directions,train,There are many potholes on this road.,Grabeng lubak sa kalsadang to.,,APPROVED
+S0733,,Transportation and directions,train,"Excuse me, is this the road to the beach?",Hanto tabi ang daran papunta sa beach?,,APPROVED
+S0734,,Transportation and directions,test,We should leave early to avoid the traffic.,Agap dapat kita maghari nganing makaiwas sa traffic.,,APPROVED
+S0735,,Transportation and directions,train,Ana always gets dizzy on long bus trips.,Pirming nalibong si Ana sa harawig na biyahe sa bus.,,APPROVED
+S0736,,Transportation and directions,train,The boat leaves when it is already full.,Gahari ang lantsa pag puno na.,,APPROVED
+S0737,,Transportation and directions,train,"Please slow down, there are children crossing.",Magluway ta ikan mga batang gatawid.,,APPROVED
+S0738,,Transportation and directions,train,How many hours is the trip to Manila?,Pilang oras ang biyahe pa Manila?,,APPROVED
+S0739,,Transportation and directions,test,The bridge was damaged by the typhoon.,Nauyag yu tulay nin bagyo.,,APPROVED
+S0740,,Transportation and directions,train,Pedro fixed the flat tire of the jeepney.,Pigdiyag ni Pedro yu lupos na gulong nin jeep.,,APPROVED
+S0741,,Transportation and directions,test,We had to push the motorcycle up the hill.,Kaipuhan na itulak nato yu motor sa taas nin burod.,,APPROVED
+S0742,,Transportation and directions,train,The school is at the end of this road.,Asa uod nin kalsada na to yu eskwelahan.,,APPROVED
+S0743,,Transportation and directions,test,I will text you when I arrive at the terminal.,I text taka pag abot ko sa terminal.,,APPROVED
+S0744,,Transportation and directions,train,"The road is dark, so bring a flashlight.",Madurom sa kalsada kaya magdara ka nin flashlight.,,APPROVED
+S0745,,Transportation and directions,train,It is faster to walk than to wait for a ride.,Mas madari magpanaw kaysa maghurat nin masasakyan.,,APPROVED
+S0746,,Weather and environment,train,It is very hot today.,Kaininit nintong ardaw.,,APPROVED
+S0747,,Weather and environment,train,It is cold this morning.,Malipot nintong aga.,,APPROVED
+S0748,,Weather and environment,test,It is going to rain.,Mauran.,,APPROVED
+S0749,,Weather and environment,train,The sky is dark.,Madurom ang panganudon.,,APPROVED
+S0750,,Weather and environment,val,The sun is out.,Nagsilang na yu ardaw.,,APPROVED
+S0751,,Weather and environment,val,The wind is strong.,Makusog ang hangin.,,APPROVED
+S0752,,Weather and environment,val,There is a typhoon coming.,Ikan nin maabot na bagyo.,,APPROVED
+S0753,,Weather and environment,train,The rain has stopped.,Nagtunong na yu uran.,,APPROVED
+S0754,,Weather and environment,train,It rained all night.,Magdamrag nin uran.,,APPROVED
+S0755,,Weather and environment,train,Look at the rainbow!,Magtanaw sa bintana!,,APPROVED
+S0756,,Weather and environment,test,The sea is calm.,Kalmado ang dagat.,,APPROVED
+S0757,,Weather and environment,val,The waves are big.,Kagsarig ang lungso.,,APPROVED
+S0758,,Weather and environment,test,The river is overflowing.,Ga apaw yu sarog.,,APPROVED
+S0759,,Weather and environment,train,There is no electricity.,Mai nin kuryente.,,APPROVED
+S0760,,Weather and environment,train,The trees fell down.,Natumba ang mga puno.,,APPROVED
+S0761,,Weather and environment,train,The weather is nice.,Magayon ang panahon.,,APPROVED
+S0762,,Weather and environment,test,It is very humid.,Pagkaarinangahot.,,APPROVED
+S0763,,Weather and environment,train,I heard thunder.,Nakadungog ako nin aringahot.,,APPROVED
+S0764,,Weather and environment,test,Did you see the lightning?,Nakita mo yu kilat?,,APPROVED
+S0765,,Weather and environment,train,The moon is bright tonight.,Maliwanag yu buran ninto gabi.,,APPROVED
+S0766,,Weather and environment,train,The stars are beautiful.,Magayon ang mga bituon.,,APPROVED
+S0767,,Weather and environment,train,Plant more trees.,Magtinaman nin dakor na puno.,,APPROVED
+S0768,,Weather and environment,train,Do not burn plastic.,Mai magsunog nin plastic.,,APPROVED
+S0769,,Weather and environment,train,Throw your trash properly.,Isabod nin turtor yu imong basura.,,APPROVED
+S0770,,Weather and environment,train,The air is fresh here.,Presko ang hangin dito.,,APPROVED
+S0771,,Weather and environment,train,The mountain is covered with fog.,Natampuran nin fog yu burod.,,APPROVED
+S0772,,Weather and environment,train,The ground is still wet.,Labo pa yu labo.,,APPROVED
+S0773,,Weather and environment,train,The plants need water.,Kaipuhan nin tubig yu mga tininaman.,,APPROVED
+S0774,,Weather and environment,train,The field is very dry.,Kadinugang nin uma.,,APPROVED
+S0775,,Weather and environment,train,"Close the windows, it is windy.",Sarhan ang bintana ta mahangjn.,,APPROVED
+S0776,,Weather and environment,train,Juan loves the cold weather.,Gusto ni Juan ang malipot na panahon.,,APPROVED
+S0777,,Weather and environment,train,Is it raining outside?,Gauran sa luwas?,,APPROVED
+S0778,,Weather and environment,val,The beach is very clean.,Kanilinig nin beach.,,APPROVED
+S0779,,Weather and environment,test,The flood reached our knees.,Abot sa among tuhod yu baha.,,APPROVED
+S0780,,Weather and environment,val,Summer is coming soon.,Ma mainiton na.,,APPROVED
+S0781,,Weather and environment,train,The leaves are falling.,Nahurog ang mga dahon.,,APPROVED
+S0782,,Weather and environment,val,It is drizzling outside.,Ga hinik hinik sa luwas.,,APPROVED
+S0783,,Weather and environment,train,The storm is over.,Tapos na ang bagyo.,,APPROVED
+S0784,,Weather and environment,train,The typhoon destroyed many houses in our barangay.,Grabeng nauyag na baray sa among barangay dahil sa bagyo.,,APPROVED
+S0785,,Weather and environment,train,We prepared food and water before the storm came.,Naghanda kami nin pagkaon buda tubig bago magbagyo.,,APPROVED
+S0786,,Weather and environment,train,The radio said signal number three is raised.,Pig itaas na sa number 3 ang signal sabi sa radyo.,,APPROVED
+S0787,,Weather and environment,train,Catanduanes is often hit by strong typhoons.,Pirming iga tamaan nin makusog na bagyo ang catanduanes.,,APPROVED
+S0788,,Weather and environment,train,Many coconut trees fell during the last typhoon.,Grabeng lubi ang natumba ninyo bagyo.,,APPROVED
+S0789,,Weather and environment,train,We stayed at the evacuation center for two nights.,Nagdagos kami nin dawhang gabi sa evacuation center.,,APPROVED
+S0790,,Weather and environment,train,The fishermen cannot go out because of the strong waves.,Mai naka pa dagat ang mga para isda dahil sa makusog ang lungso.,,APPROVED
+S0791,,Weather and environment,val,It is so hot that I cannot sleep.,Pagkaininit kaya mai ako nangaturog.,,APPROVED
+S0792,,Weather and environment,train,The electricity was cut off for one week.,Maing kuryente nin sadong semana.,,APPROVED
+S0793,,Weather and environment,val,Please bring the plants inside before the wind gets stronger.,Idara sa loog ang mga tinaman bago magkusog ang hangin.,,APPROVED
+S0794,,Weather and environment,train,The river near our house is very clean.,Kanilinig nin sarog harani sa among baray.,,APPROVED
+S0795,,Weather and environment,train,Do not throw garbage into the river.,Mai magsabod nin basura sa sarog.,,APPROVED
+S0796,,Weather and environment,test,Our barangay cleans the beach every month.,Galinig yu among barangay sa beach kada semana.,,APPROVED
+S0797,,Weather and environment,test,The rice fields were flooded after the heavy rain.,Binaha yu mga uma pakatapos nin makusog na uranon.,,APPROVED
+S0798,,Weather and environment,train,We collect rainwater in big drums for washing.,Nagkolekta kami nin uranon sa kagsarig na drum panglaba.,,APPROVED
+S0799,,Weather and environment,train,The road is muddy because it rained last night.,Malupak yu daran dahil sa uranon kagabi.,,APPROVED
+S0800,,Weather and environment,train,Maria saw a big snake in the forest.,Nakakita dakurong haras si Maria sa bukid.,,APPROVED
+S0801,,Weather and environment,train,The weather is perfect for drying clothes today.,Magayon ang panahon para sa pagburad nin mga bado.,,APPROVED
+S0802,,Weather and environment,test,The sea is too rough for swimming today.,Kakinusog nin dagat para sa paglangoy nintong ardaw.,,APPROVED
+S0803,,Weather and environment,train,Many people cut trees in the mountains.,Grabeng taho ang gautod nin nga puno sa burod.,,APPROVED
+S0804,,Weather and environment,train,The air feels cool after the rain.,Malipot ang hangin pagkatapos nin uran.,,APPROVED
+S0805,,Weather and environment,train,We need to fix the roof before the rainy season.,Kaipuhan tang ayuson ang bubong bago ang mauranon.,,APPROVED
+S0806,,Weather and environment,train,The sun is very strong at noon.,Kaininit nin ardaw paga kaudto.,,APPROVED
+S0807,,Weather and environment,train,Our town has many beautiful waterfalls and rivers.,Dakor nin magagayon na sarog buda falls ang atong banwa.,,APPROVED
+S0808,,Weather and environment,val,The wind blew away our neighbor's roof.,Pigtarbo nin hangin yu bubong nin atong kapitbahay.,,APPROVED
+S0809,,Weather and environment,test,There are many mosquitoes during the rainy season.,Dakor nin lamok pag mauranon.,,APPROVED
+S0810,,Weather and environment,train,We should segregate our garbage at home.,Iburag burag nato ang mga basura sa atong baray.,,APPROVED
+S0811,,Weather and environment,test,The children played in the rain this afternoon.,Nagpaninyaw sa uranon yu mga bata nintong hapon.,,APPROVED
+S0812,,Weather and environment,val,The farmers are waiting for the rain to come.,Gahurat sa uranon yu mga parlati.,,APPROVED
+S0813,,Weather and environment,train,Carlo checked the news for the weather forecast.,Nagdungog nin balita sa panahon si Carlo.,,APPROVED
+S0814,,Weather and environment,train,The clouds are moving fast because of the wind.,Maispid ang hiwas nin panganod dahil sa panganod.,,APPROVED
+S0815,,Weather and environment,train,We planted mangroves along the shore last year.,Nagtinaman kami nin nangroves sa higad nin baybayon ninyo nakaaging taon.,,APPROVED
+S0816,,Weather and environment,train,It has not rained for almost a month.,Sadong buran ng mai gauran.,,APPROVED
+S0817,,Weather and environment,train,The wells are drying up because of the long drought.,Nadugang yu mga poso dahil sa init.,,APPROVED
+S0818,,Weather and environment,test,Strong winds knocked down the electric posts.,Natumba yu poste nin mga kuryente dahil sa makusog na hangin.,,APPROVED
+S0819,,Weather and environment,train,Rosa covered the window with plywood before the typhoon.,Pigpatungan yu bintana nin plywood bago ang bagyo.,,APPROVED
+S0820,,Weather and environment,val,The water in the river turned brown after the rain.,Naging kulay brown ang sarog pagkatapos nin uran.,,APPROVED
+S0821,,Weather and environment,train,Please keep a flashlight ready in case of brownouts.,Maghanda nin Flashlight kung magbrown out.,,APPROVED
+S0822,,Weather and environment,train,Our house shook during the earthquake last night.,Naghiwas yu among baray paglinog ninyo nakaaging gabi.,,APPROVED
+S0823,,Weather and environment,train,"After the storm, everyone helped clean the streets.",Nagtabang tabang gabos paglinig sa kalsada pagkatapos nin bagyo.,,APPROVED
+S0824,,Weather and environment,train,The beach is full of trash after the typhoon.,Puno nin basura ang beach pagkatapos nin bagyo.,,APPROVED
+S0825,,Weather and environment,train,It is cooler in the mountains than in town.,Mas malipot sa burod kaysa banwa.,,APPROVED
+S0826,,Weather and environment,train,The birds are singing early in the morning.,Amay nin aga gahuni ang mga iwata.,,APPROVED
+S0827,,Weather and environment,train,We cannot dry our clothes because it keeps raining.,Mai kita makadugang nin bado ta gaparauran.,,APPROVED
+S0828,,Weather and environment,test,Pedro tied the boat so the waves would not take it.,Pig gakod ni Pedro ang bangka nganing mai tangayon nin lungso.,,CORRECTED
+S0829,,Weather and environment,train,The sunset at the beach is very beautiful.,Kaginayon nin paglubog nin ardaw sa beach.,,APPROVED
+S0830,,Weather and environment,val,Let us go home before the rain gets heavier.,Maparibod na kita bago pa magkusog yung uran.,,CORRECTED
+S0831,,Health and emergencies,train,I am sick.,Gakarudog ako.,,APPROVED
+S0832,,Health and emergencies,train,I have a headache.,Mahapdos uro ko.,,APPROVED
+S0833,,Health and emergencies,train,My stomach hurts.,Mahapdos bituka ko.,,APPROVED
+S0834,,Health and emergencies,test,I have a fever.,Ikan ako kalintura.,,APPROVED
+S0835,,Health and emergencies,train,I have a cough.,Ikan ako ubo.,,APPROVED
+S0836,,Health and emergencies,train,My tooth is aching.,Gahapdos tingo ko.,,APPROVED
+S0837,,Health and emergencies,test,Call a doctor!,Magbura ka nin doktor!,,APPROVED
+S0838,,Health and emergencies,train,"Help me, please!",Pakitabangan ako!,,APPROVED
+S0839,,Health and emergencies,val,He suddenly fainted.,Nanlumsi siya nin bigla.,,APPROVED
+S0840,,Health and emergencies,train,She is bleeding.,Igadugo siya.,,APPROVED
+S0841,,Health and emergencies,test,Where is the hospital?,Ahin ang hospital?,,APPROVED
+S0842,,Health and emergencies,train,Take your medicine now.,Mag inom kana nin burong.,,APPROVED
+S0843,,Health and emergencies,train,Drink plenty of water.,Mag inom nin dakor na tubig.,,APPROVED
+S0844,,Health and emergencies,train,Get some rest.,Magpahingaro nin saray.,,APPROVED
+S0845,,Health and emergencies,train,I feel dizzy.,Nalibong ako.,,APPROVED
+S0846,,Health and emergencies,train,My back hurts.,Hapdos nin akong likod.,,APPROVED
+S0847,,Health and emergencies,test,Are you feeling better?,Madyag na pagmati mo?,,APPROVED
+S0848,,Health and emergencies,test,I feel much better now.,Madyag na pagbati ko ninto.,,APPROVED
+S0849,,Health and emergencies,train,Do not touch the wound.,Mai pagdutan yu nina.,,APPROVED
+S0850,,Health and emergencies,val,There is a fire!,Ikan nin karayo!,,APPROVED
+S0851,,Health and emergencies,train,Call the police!,Buraan yu pulis!,,APPROVED
+S0852,,Health and emergencies,train,Someone is drowning!,Ikan nin nalumos!,,APPROVED
+S0853,,Health and emergencies,train,"Be careful, it is sharp.",Mag ingat ta matadom yan.,,APPROVED
+S0854,,Health and emergencies,train,I cut my finger.,Nahiwa ko yu akong turdo.,,APPROVED
+S0855,,Health and emergencies,train,The baby has a rash.,Ikan rash yung bata.,,APPROVED
+S0856,,Health and emergencies,train,My eyes are itchy.,Magator yu akong mga mata.,,APPROVED
+S0857,,Health and emergencies,train,Wash the wound with water.,Hugasan yu nina nin tubig.,,APPROVED
+S0858,,Health and emergencies,val,My throat is sore.,Mahapdos yu akong tuturnan.,,APPROVED
+S0859,,Health and emergencies,test,I cannot breathe well.,Mai ako nakaginhawa nin turtor.,,APPROVED
+S0860,,Health and emergencies,val,Bring him to the clinic.,Idara mo siya sa clinic.,,APPROVED
+S0861,,Health and emergencies,train,The nurse is coming.,Paabot na yu nurse.,,APPROVED
+S0862,,Health and emergencies,val,I need a bandage.,Kaipuhan ko nin bandage.,,APPROVED
+S0863,,Health and emergencies,train,Is the doctor here?,Uya yu doktor?,,APPROVED
+S0864,,Health and emergencies,val,Where does it hurt?,Ahin yu mahapdos?,,APPROVED
+S0865,,Health and emergencies,train,My leg is swollen.,Namaga yu akong legs.,,APPROVED
+S0866,,Health and emergencies,test,He was bitten by a dog.,Nakagat siya nin ayam.,,APPROVED
+S0867,,Health and emergencies,train,Cover your mouth when coughing.,Takpuran mo yu imong kimot kung gaubo.,,APPROVED
+S0868,,Health and emergencies,train,Juan broke his arm.,Nabari yu braso ni Juan.,,APPROVED
+S0869,,Health and emergencies,val,My blood pressure is high.,Harangkaw yu kiyang presyon nin dugo.,,APPROVED
+S0870,,Health and emergencies,train,Do not panic.,Mai ka magamo.,,APPROVED
+S0871,,Health and emergencies,train,Stay calm and sit down.,Kalmado ka lang buda mag untad.,,APPROVED
+S0872,,Health and emergencies,test,I was stung by a bee.,Nasugod ako.,,APPROVED
+S0873,,Health and emergencies,train,Maria has the flu.,Gakarudog si maria.,,APPROVED
+S0874,,Health and emergencies,val,Ask for help quickly.,Maghagad ka nin tabang deretso.,,APPROVED
+S0875,,Health and emergencies,train,Get out of the house!,Magluwas ka nin baray!,,APPROVED
+S0876,,Health and emergencies,train,I need to see a doctor this afternoon.,Kaipuhan ko magpunta sa doktor ninto hapon.,,APPROVED
+S0877,,Health and emergencies,train,Take this medicine three times a day after meals.,Inumon mo tong burong tatlo beses sa sadong ardaw pakatapos magkaon.,,APPROVED
+S0878,,Health and emergencies,train,"My grandmother has diabetes, so she avoids sweets.",Ikan diabetes yu akong lola kaya gaiwas suta sa matamis.,,APPROVED
+S0879,,Health and emergencies,train,The health center gives free vaccines to children.,Gatao nin libreng bakuna sa mga bata yu health center.,,APPROVED
+S0880,,Health and emergencies,val,He has been coughing for almost two weeks.,Dawhang semana na siya gaubo.,,APPROVED
+S0881,,Health and emergencies,train,"Please call an ambulance, my father is not breathing well.",Pakibura nin ambulance ta mai nakaginhawa nin turtor yu akong ama.,,APPROVED
+S0882,,Health and emergencies,train,The doctor said I need to rest for three days.,Kaipuhan ko daa magpahingaro nin tatlong ardaw sabi nin doktor.,,APPROVED
+S0883,,Health and emergencies,train,Do not take medicine without asking a doctor first.,Mai mag inom nin burong na mai gahingunay sa doktor.,,APPROVED
+S0884,,Health and emergencies,val,My son has a high fever since last night.,Karangkaw yu kalintura nin akong bata ninyu inutan pang gabi.,,APPROVED
+S0885,,Health and emergencies,train,We brought my mother to the hospital in Virac.,Dinara namo yu among ina sa hospital nin virac.,,APPROVED
+S0886,,Health and emergencies,train,The midwife helped my sister give birth at home.,Tinabangan nin midwife magbata sa baray yu akong pugto.,,APPROVED
+S0887,,Health and emergencies,train,Wash your hands before eating to avoid getting sick.,Maghugas muna nin kamot bago magkaon nganing mai magkarudog.,,APPROVED
+S0888,,Health and emergencies,train,Dengue cases are rising because of the rainy season.,Kadakor ang kaso nin dengue dahil sa uranon.,,APPROVED
+S0889,,Health and emergencies,train,Pedro was rushed to the hospital after the accident.,Pigdara sa hospital si Pedro dahil sa aksidente.,,APPROVED
+S0890,,Health and emergencies,val,The barangay health worker visits our house every month.,Gabisita sa among baray kada buran yu barangay health worker.,,APPROVED
+S0891,,Health and emergencies,val,I fell from the stairs and hurt my knee.,Nahurog ako sa hagdan buda naghapdos yu akong tuhod.,,APPROVED
+S0892,,Health and emergencies,train,Do not swim right after eating a big meal.,Mai maglangoy deretso pagkatapos magkaon nin kadakor.,,APPROVED
+S0893,,Health and emergencies,train,My mother's maintenance medicine is very expensive every month.,Kaminahar nin buranan na burong nin akong ina.,,APPROVED
+S0894,,Health and emergencies,train,Please drink this hot ginger tea for your cough.,Inumon mo tong mainit na nilagang luya para sa imong ubo.,,APPROVED
+S0895,,Health and emergencies,train,The doctor checked my blood pressure and heartbeat.,Pig tsek nin doktor yu akong presyon buda tibok nin puso.,,APPROVED
+S0896,,Health and emergencies,train,There was a motorcycle accident near the bridge.,Ikan aksidente nin motor karani sa tulay.,,APPROVED
+S0897,,Health and emergencies,test,Everyone left the building when the fire alarm rang.,Naghari yu gabos sa building pagtunong nin alarm sa sunog.,,APPROVED
+S0898,,Health and emergencies,train,The firefighters arrived quickly to stop the fire.,Nag abot deretso yu mga bumbero para matunong yu sunog.,,APPROVED
+S0899,,Health and emergencies,train,Keep the medicine away from the children.,Iharayo ang mga burong sa mga bata.,,APPROVED
+S0900,,Health and emergencies,test,My father stopped smoking because of his lungs.,Pig tunong nin akong ama yu pagsigarilyo dahil sa baga.,,APPROVED
+S0901,,Health and emergencies,train,Ana has been absent because she has chickenpox.,Mai nakaloog si Ana dahil sa chicken pox.,,APPROVED
+S0902,,Health and emergencies,train,Boil the water first before you drink it.,Ipakarakaga ngona yu tubig bago mo inumon.,,APPROVED
+S0903,,Health and emergencies,train,He cannot walk because his ankle is sprained.,Mai siya nakapanaw ta nalupo yu kiyang siki.,,APPROVED
+S0904,,Health and emergencies,train,The clinic in our barangay is closed on Sundays.,Sarado pag simba ang among barangay clinic.,,APPROVED
+S0905,,Health and emergencies,train,You should eat vegetables to stay healthy.,Kumaon ka ning gulay nganing makusog ka.,,APPROVED
+S0906,,Health and emergencies,train,My eyes hurt when I read for too long.,Mahapdos sa mata pag huray akong nagbasa.,,APPROVED
+S0907,,Health and emergencies,train,"The child swallowed a coin, call the doctor!","Nakaturon yu bata nin barya, buraan yu doktor!",,APPROVED
+S0908,,Health and emergencies,train,We need to clean the house to stop mosquitoes.,Kaipuhan linigon yung baray nganing mapunok yu lamok.,,APPROVED
+S0909,,Health and emergencies,train,The old man fell down and could not stand.,Yu gurang natumba mai naka buhat HAHA.,,APPROVED
+S0910,,Health and emergencies,test,I was vaccinated at the health center yesterday.,Ig bakunahan ako sa clinic kahapon.,,APPROVED
+S0911,,Health and emergencies,val,Carlo got food poisoning from the spoiled fish.,Si carlo nahilobta nagkaon agok na isda.,,CORRECTED
+S0912,,Health and emergencies,test,Put a wet towel on his forehead for the fever.,Butangan ning towel yu angog para sa kalintura.,,APPROVED
+S0913,,Health and emergencies,val,Where can I buy medicine at this hour?,Siin makabakar burong ning kuntong oras?,,APPROVED
+S0914,,Health and emergencies,train,The nurse gave me an injection in my arm.,Ig tudukan ako ning nurse sa braso.,,APPROVED
+S0915,,Health and emergencies,train,My grandfather needs a wheelchair to move around.,Si lolo ko kaipuhan wheelchair nganing makaluwas luwas.,,APPROVED
+S0916,,Health and emergencies,train,Please lie down while I call for help.,Maghigda ka sana tabi mabura akong tabang.,,APPROVED
+S0917,,Health and emergencies,train,She has been sick in bed for a week.,Kinalintura siya ning sadong semana puro sana lugod sa katre.,,APPROVED
+S0918,,Health and emergencies,train,The rescuers saved the family trapped in the flood.,Sadong pamilya yung ig rescue na inanod ning baha.,,APPROVED
+S0919,,Health and emergencies,train,Do not let the children play with matches.,Mai tugutan yung mga bata magpaninyaw posporo.,,CORRECTED
+S0920,,Health and emergencies,test,My friend was bitten by a snake in the field.,Si tropa ko nakagat haras sa uma.,,CORRECTED
+S0921,,Health and emergencies,test,The pharmacy near the market sells cheap medicine.,Ang botika harani sa saod gapabakar ning baratong burong.,,CORRECTED
+S0922,,Health and emergencies,train,I sprained my wrist while playing basketball.,Nakatikbaro ako habang ga basketball.,,APPROVED
+S0923,,Health and emergencies,train,Rosa stayed in the hospital for three days.,Si rosa nag stay sa hospital ning 3 ardaw.,,APPROVED
+S0924,,Health and emergencies,val,You need to exercise and sleep early every night.,Kaipuhan mo mag hiwas hiwas buda magkaturog amay.,,APPROVED
+S0925,,Health and emergencies,train,The doctor told him to avoid salty food.,Tinarman si ning doctor na mai na magkaon ning maasgad.,,APPROVED
+S0926,,Health and emergencies,train,My little sister is afraid of injections.,Si pugto ko takot sa tudok.,,APPROVED
+S0927,,Health and emergencies,train,Someone fainted in the church during the mass.,Ikan nabungaw sa simbahan habang ga misa.,,CORRECTED
+S0928,,Health and emergencies,train,We should prepare a first aid kit at home.,Kaipuhan mag preparar ning first aid kit sa baray.,,APPROVED
+S0929,,Health and emergencies,train,How long have you had this cough?,Sano kapa igapar ubo baga?,,APPROVED
+S0930,,Health and emergencies,test,Your wound will heal in a few days.,Yu imong nina mapila sana yan ning pilang ardaw.,,APPROVED
+S0931,,Work and occupations,train,I work at the market.,Gatrabaho ako sa market.,,APPROVED
+S0932,,Work and occupations,val,She is a nurse.,Nurse yun siya.,,APPROVED
+S0933,,Work and occupations,test,He is a carpenter.,Karpintero yan siya.,,APPROVED
+S0934,,Work and occupations,train,My mother is a teacher.,Si mama ko teacher.,,APPROVED
+S0935,,Work and occupations,val,Where do you work?,Ahin ka ga trabaho?,,APPROVED
+S0936,,Work and occupations,val,I start work early.,Agap ako nagpuno pag trabaho.,,APPROVED
+S0937,,Work and occupations,train,I am looking for work.,Gahanap ako nin trabaho.,,APPROVED
+S0938,,Work and occupations,train,He lost his job.,Nawaran siya nin trabaho.,,APPROVED
+S0939,,Work and occupations,train,Today is payday.,Sweldo nintong ardaw.,,APPROVED
+S0940,,Work and occupations,train,The boss is angry.,Naunga yu amo.,,APPROVED
+S0941,,Work and occupations,val,We work every day.,Ga trabaho kami ur ardaw.,,APPROVED
+S0942,,Work and occupations,val,I am off today.,Mai ako loog ninto ardaw.,,APPROVED
+S0943,,Work and occupations,test,The work is hard.,Masakit yu trabaho.,,APPROVED
+S0944,,Work and occupations,test,She sells fish.,Gatinda siya nin isda.,,APPROVED
+S0945,,Work and occupations,test,He is a tricycle driver.,Drayber siya nin tricycle.,,APPROVED
+S0946,,Work and occupations,train,They are farmers.,Parauma sila.,,APPROVED
+S0947,,Work and occupations,train,The pay is low.,Kababa ang bayad.,,APPROVED
+S0948,,Work and occupations,test,I finished my work.,Tapos na ang trabaho ko.,,APPROVED
+S0949,,Work and occupations,train,Are you working today?,Ga trabaho ka nintong ardaw?,,APPROVED
+S0950,,Work and occupations,val,My uncle is a policeman.,Pulis ang tiyo ko.,,APPROVED
+S0951,,Work and occupations,train,Juan is a fisherman.,Para pangisda si Juan.,,APPROVED
+S0952,,Work and occupations,val,She works at the bank.,Ga trabaho siya sa banko.,,APPROVED
+S0953,,Work and occupations,train,I am a student.,Estudyante ako.,,APPROVED
+S0954,,Work and occupations,val,He repairs motorcycles.,Pardiyag siya nin motor.,,APPROVED
+S0955,,Work and occupations,train,The office is closed.,Sarado na ang opisina.,,APPROVED
+S0956,,Work and occupations,train,We need more workers.,Kaipuhan pa namo nin trabahador.,,APPROVED
+S0957,,Work and occupations,train,Our shift ends at five.,Tapos na yu among oras pag alas singko.,,APPROVED
+S0958,,Work and occupations,test,I work part-time.,Ga trabaho ako part time.,,APPROVED
+S0959,,Work and occupations,train,He makes furniture.,Ga gibo siya furniture.,,APPROVED
+S0960,,Work and occupations,test,She cuts hair.,Ga gunting siya nin buhok.,,APPROVED
+S0961,,Work and occupations,val,He is a security guard.,Security guard siya.,,APPROVED
+S0962,,Work and occupations,test,Rosa is a dressmaker.,Partahi si Rosa.,,APPROVED
+S0963,,Work and occupations,train,I applied for a job.,Nag apply ako nin trabaho.,,APPROVED
+S0964,,Work and occupations,train,The store opens at eight.,Bukas ang tindahan pag alas otso.,,APPROVED
+S0965,,Work and occupations,train,I quit my job.,Nag hari ako sa trabaho.,,APPROVED
+S0966,,Work and occupations,test,Work is finished for today.,Tapos na ang trabaho nintong ardaw.,,APPROVED
+S0967,,Work and occupations,train,He builds houses.,Nag gibo siya ning baray.,,APPROVED
+S0968,,Work and occupations,train,She works at night.,Ga tarabaho sya ning gabi.,,APPROVED
+S0969,,Work and occupations,train,The farmer is plowing.,Ga arado yung paraoma.,,APPROVED
+S0970,,Work and occupations,train,My cousin is a soldier.,Sondalo yung pinsan ko.,,APPROVED
+S0971,,Work and occupations,train,My father goes fishing early every morning.,Na ngisda yung ama ko kada ardaw.,,CORRECTED
+S0972,,Work and occupations,train,She works as a cashier at the grocery store.,Ga trabaho siya bilang cashier sa grocery store.,,APPROVED
+S0973,,Work and occupations,train,The farmers will harvest the rice next week.,Yung mga paraoma maani ning paroy sa masunod na semana.,,APPROVED
+S0974,,Work and occupations,val,I need to find a job to help my family.,Kaipohan ko mag hanap ning trabaho para matabangan ko yung akong pamilya.,,APPROVED
+S0975,,Work and occupations,train,He works in Manila and comes home every Christmas.,Ga trabaho siya sa Manila tapos ga paribod kada pasko.,,APPROVED
+S0976,,Work and occupations,train,My mother sells vegetables at the market every morning.,Ga tinda ning gulay yung akong ina sa saod kada aga.,,APPROVED
+S0977,,Work and occupations,train,How much do you earn in one day?,Pila ang tiga kita mo sa sadong ardaw?,,APPROVED
+S0978,,Work and occupations,train,The carpenter is fixing the door of our house.,Tiga ayos ning karpinteroyung pintuan sa among baray.,,APPROVED
+S0979,,Work and occupations,train,Many young people leave the province to find work.,Kadakor na kabataan yung ga hari sa probinsya para maghanap ning trabaho.,,APPROVED
+S0980,,Work and occupations,train,My uncle is a construction worker in the city.,Yung tiyo ko ga trabaho bilang construction sa siyudad.,,APPROVED
+S0981,,Work and occupations,train,She was hired as a teacher in our school.,Kinuha sya na maestra sa among eskwelahan.,,APPROVED
+S0982,,Work and occupations,train,The fishermen sold their catch at the port.,Tig pabakar ning mangingisda yung nadakop nila sa pantalan.,,APPROVED
+S0983,,Work and occupations,train,I will apply for a job at the municipal hall.,Ma apply ako ning trabaho sa munisipyo.,,APPROVED
+S0984,,Work and occupations,train,Pedro makes abaca rope for a living.,Ga gibo si Pedro ning pisi na abaka para sa kiyang kinabuhayan.,,APPROVED
+S0985,,Work and occupations,val,My aunt works as a nurse in a hospital abroad.,Ga trabaho yung akong tita bilang sadong nurse sa hospital sa ibang bansa.,,CORRECTED
+S0986,,Work and occupations,train,The workers are building a new bridge.,Gapa tindog ning bagong tulay yung mga trabahador.,,APPROVED
+S0987,,Work and occupations,train,He works hard so his children can go to school.,Ga trabaho siya ning mahigos para maka adar yung mga bata nya.,,APPROVED
+S0988,,Work and occupations,train,We plant abaca on our land in the mountains.,Nag tinaman kami ning abaka sa among lupa sa lati.,,APPROVED
+S0989,,Work and occupations,train,The salary is not enough for our daily needs.,Bukong sako yung sweldo para sa atong pang ur-ardaw.,,APPROVED
+S0990,,Work and occupations,train,She opened a small sari-sari store in front of their house.,Nagbukas diya ning kadagi na sari-sari stire sa atubangan ning kilang baray.,,APPROVED
+S0991,,Work and occupations,train,The barangay captain hired workers to clean the canal.,Nag-arkila yung kapitan ning mga trabahador para linigan yung kanal.,,APPROVED
+S0992,,Work and occupations,train,My brother drives a jeepney from Virac to Bato.,Nag maneho ning dyip yung akong pugto na laraki haring Virac to Bato.,,APPROVED
+S0993,,Work and occupations,val,I was late for work because of the rain.,Na late ako sa trabaho dahil sa uran.,,APPROVED
+S0994,,Work and occupations,train,Maria is training to become a midwife.,Ga traning si Maria para maging midwife.,,APPROVED
+S0995,,Work and occupations,train,The tailor finished my uniform in two days.,Natapos ning mananahi tung akong uniporme sa loog ning dawhang ardaw.,,APPROVED
+S0996,,Work and occupations,train,He has been a farmer for thirty years.,Trenta anyos na siyang para uma.,,APPROVED
+S0997,,Work and occupations,train,Our boss gave us a bonus for Christmas.,Tinawan kami ning among boss nin bonus para sa pasko.,,APPROVED
+S0998,,Work and occupations,train,The fish vendor goes around the village every morning.,Naglibot yung paratinda nin isda sa baryo kabagong aga.,,APPROVED
+S0999,,Work and occupations,train,Do you like your new job at the store?,Nagustuhan mo ba yung bago mong trabaho sa tindahan?,,APPROVED
+S1000,,Work and occupations,val,He guards the bank from evening until morning.,Pinabantayan niya yung bangko punong gabi hanggang aga.,,APPROVED
+S1001,,Work and occupations,train,My mother makes rice cakes to sell at school.,Galuto yung akong ina nin mga kakanin para ipabakar sa eskwelahan.,,APPROVED
+S1002,,Work and occupations,train,The mechanic said the engine needs a new part.,Sabi nin mekaniko kaipuhan ng bagong pyesa sa makina.,,APPROVED
+S1003,,Work and occupations,train,Carlo works on a fishing boat for weeks at a time.,Gatrabaho si Carlo sa sadong bangkang parabanwit nin pilang semana sa kada biyahe.,,APPROVED
+S1004,,Work and occupations,test,She takes care of other people's children for a living.,Igaalagaan niya ang mga bata nin ibang taho bilang trabaho niya.,,APPROVED
+S1005,,Work and occupations,train,I help my father in the farm every weekend.,Igatabangan ko yung ama ko sa uma kada semana.,,APPROVED
+S1006,,Work and occupations,test,The government office is full of people today.,Puno nin taho sa opisina nin gobyerno ninto.,,APPROVED
+S1007,,Work and occupations,train,"We are paid twice a month, every fifteen days.","Dawhang beses kami igaswelduhan kada buran, kada kinse dias.",,APPROVED
+S1008,,Work and occupations,train,My cousin is studying to become a police officer.,Gaadar ang pinsan ko tanganing maging pulis.,,APPROVED
+S1009,,Work and occupations,train,The workers took a break under the coconut trees.,Nagpahingaro buda nagpasilong sa punong lubi ang mga trabahador.,,CORRECTED
+S1010,,Work and occupations,train,I sell snacks to the students during recess.,Gapabakar ako ning mga miryenda sa mga estudyante kada recess.,,APPROVED
+S1011,,Work and occupations,train,My neighbor weaves mats and bags from pandan leaves.,Gagibo yung kataning namong baray ning banig buda bag ang ginamit niyang dahon ay pandan.,,CORRECTED
+S1012,,Work and occupations,train,He lost his job when the store closed down.,Nawaran siya nin trabaho ta nagsarado na nin tindahan.,,APPROVED
+S1013,,Work and occupations,train,The doctor works at the provincial hospital.,Gatrabaho ang doktor sa opisina nin probinsya.,,APPROVED
+S1014,,Work and occupations,train,My sister works from home using her computer.,Gatrabaho ang akong pugto sa baray gamit ang kiyang computer.,,CORRECTED
+S1015,,Work and occupations,train,Ana is the new secretary at the town hall.,Si Ana ang bagong sekretarya sa munisipyo.,,APPROVED
+S1016,,Work and occupations,train,It is hard to find work during the rainy season.,Masakit maghanap nin trabaho kapag mauranon ang panahon.,,APPROVED
+S1017,,Work and occupations,test,The masons finished the wall before it rained.,Natapos man ning mga mason ang pader bago nag uran.,,APPROVED
+S1018,,Work and occupations,val,My grandfather was a fisherman when he was young.,Parabanwit na ang lolo ko ninyo bata-bata pa siya.,,APPROVED
+S1019,,Work and occupations,train,Who will take care of the store while I am away?,Sino ang maasikaso sa tindahan habang wara ako?,,APPROVED
+S1020,,Work and occupations,test,She saves part of her salary every month.,Nagipon siya ning kiyang sahod kada buran.,,APPROVED
+S1021,,Questions and requests,val,What is this?,Ano to?,,APPROVED
+S1022,,Questions and requests,train,Who is that man?,Sinong laraki yan?,,APPROVED
+S1023,,Questions and requests,train,When will you come back?,Saano ka mabarik?,,APPROVED
+S1024,,Questions and requests,train,Why are you crying?,Tayun ta gaiyak ka?,,APPROVED
+S1025,,Questions and requests,train,How are you feeling?,Kamusta pagmati mo?,,APPROVED
+S1026,,Questions and requests,test,Can you help me carry this?,Pa tabang akong i alsa to?,,APPROVED
+S1027,,Questions and requests,train,May I come in?,Pwede ako mag loog?,,APPROVED
+S1028,,Questions and requests,val,Please wait a moment.,Hurat muna.,,APPROVED
+S1029,,Questions and requests,train,Can I use your phone?,Maki gamit ako ning cellphone mo?,,APPROVED
+S1030,,Questions and requests,train,Where did you buy that?,Siin mo tig bakar yan?,,APPROVED
+S1031,,Questions and requests,test,How much is this?,Apila to?,,APPROVED
+S1032,,Questions and requests,train,Is this yours?,Saimo bato?,,APPROVED
+S1033,,Questions and requests,train,What happened here?,Anong nangyari uya?,,APPROVED
+S1034,,Questions and requests,train,Who told you that?,Sino nagtaram ninyan saimo?,,APPROVED
+S1035,,Questions and requests,test,Can you repeat that?,Pa utro daw?,,APPROVED
+S1036,,Questions and requests,val,Please speak slowly.,Pa luway daw mag taram.,,APPROVED
+S1037,,Questions and requests,train,What do you want?,Anong gusto mo?,,CORRECTED
+S1038,,Questions and requests,train,Do you have change?,Ikan ka bang pang sukli?,,APPROVED
+S1039,,Questions and requests,train,Can I sit here?,Pwede mag untad uya?,,APPROVED
+S1040,,Questions and requests,test,Please pass the salt.,Paki abot ning asin.,,APPROVED
+S1041,,Questions and requests,test,Where is the comfort room?,Ahin yu banyo?,,APPROVED
+S1042,,Questions and requests,train,What time will you leave?,Anong oras ka ma hari?,,APPROVED
+S1043,,Questions and requests,train,Are you coming with us?,Maiba ka sa amo?,,APPROVED
+S1044,,Questions and requests,train,Please lower your voice.,Paki luwayan yu boses mo.,,APPROVED
+S1045,,Questions and requests,train,Can you open the door?,Paki abri ning pintuan?,,APPROVED
+S1046,,Questions and requests,val,Why are you late?,Tayon ka late?,,APPROVED
+S1047,,Questions and requests,train,Where are the children?,Ahin yu mga bata?,,APPROVED
+S1048,,Questions and requests,train,Is your mother home?,Asa baray ba si mama mo?,,APPROVED
+S1049,,Questions and requests,train,Can I borrow your umbrella?,Maki subri ako ning payong mo?,,APPROVED
+S1050,,Questions and requests,test,Please turn on the fan.,Paki abrihan yu electric fan.,,APPROVED
+S1051,,Questions and requests,train,Which one do you like?,Arin dyan yu gusto mo?,,APPROVED
+S1052,,Questions and requests,train,What are you cooking?,Anong tiga luto mo?,,APPROVED
+S1053,,Questions and requests,train,Did you lock the door?,Tig kandado mo na ba yu pintuan?,,APPROVED
+S1054,,Questions and requests,test,May I ask a question?,Pwede mag hingunay?,,APPROVED
+S1055,,Questions and requests,val,Please call me later.,Paki buraan mo nalang ako aban-aban.,,APPROVED
+S1056,,Questions and requests,train,What is your address?,Anoha yung lugar?,,APPROVED
+S1057,,Questions and requests,val,"Who is calling, please?",Sino tabi yu gabura?,,APPROVED
+S1058,,Questions and requests,val,How old is your son?,Pilang edad yung bata mo?,,APPROVED
+S1059,,Questions and requests,test,Can you lend me money?,Ma utang daw ako kwarta?,,APPROVED
+S1060,,Questions and requests,test,Please wait for me outside.,Ihurat mo nalang ako sa luwas.,,APPROVED
+S1061,,Questions and requests,train,Did Juan call you?,Tig buran kaba ni Juan?,,APPROVED
+S1062,,Questions and requests,train,Is Maria still there?,Adyan paba si Maria?,,APPROVED
+S1063,,Questions and requests,train,Are you angry with me?,Na unga kaba sako?,,APPROVED
+S1064,,Questions and requests,train,What day is today?,Anong ardawa ninto?,,APPROVED
+S1065,,Questions and requests,train,How was your trip?,Kumusta yung larga mo?,,APPROVED
+S1066,,Questions and requests,train,Please close the gate.,Paki sirado ning gate.,,APPROVED
+S1067,,Questions and requests,train,Do you understand me?,Nasabutan mo ba ako?,,APPROVED
+S1068,,Questions and requests,train,Can you hear me?,Na dudungog mo ba ako?,,APPROVED
+S1069,,Questions and requests,train,Whose bag is this?,Kinong bag to?,,APPROVED
+S1070,,Questions and requests,train,Please take off your slippers.,Paki tanggar ning tsinelas.,,CORRECTED
+S1071,,Questions and requests,train,Can you tell me where the municipal hall is?,Pwede mo ba itaram sako kung ahin yung munisipyo?,,APPROVED
+S1072,,Questions and requests,val,Would you like some coffee before you leave?,Gusto mo ba nong kape bago mag hari?,,APPROVED
+S1073,,Questions and requests,train,Could you please help me fix this chair?,Patabang daw ako mag ayos nintong untadan?,,APPROVED
+S1074,,Questions and requests,train,Why did you not come to the meeting yesterday?,Tayon ta mai ka nag punta sa miting kahapon?,,APPROVED
+S1075,,Questions and requests,train,How many people will attend the party tonight?,Pilang mga taho yu ma attend sa bayle nintong gabi?,,APPROVED
+S1076,,Questions and requests,train,Can you watch the baby while I take a bath?,Paki bantayan yu bata habang ga karigos ako?,,APPROVED
+S1077,,Questions and requests,test,Please tell your father that I am looking for him.,Paki taram ki papa mo na tiga hanap ko sya.,,APPROVED
+S1078,,Questions and requests,test,What time does the last boat leave for Tabaco?,Anong oras ga larga yung barko papuntang Tabaco?,,APPROVED
+S1079,,Questions and requests,train,Do you know anyone who sells fresh fish here?,Ikan ka bang aram na ga tinda ning sariwang isda dito?,,APPROVED
+S1080,,Questions and requests,train,Could you send me the pictures from the fiesta?,Paki send ning pictures hari sa fiesta?,,APPROVED
+S1081,,Questions and requests,test,May I borrow your bicycle for a few hours?,Maki subri ako ning bike mo ning pilang oras?,,APPROVED
+S1082,,Questions and requests,train,When are you going back to Manila?,Sano ka mabarik sa Manila?,,APPROVED
+S1083,,Questions and requests,train,Can you buy me some bread on your way home?,Ibakar mo ako ning tinapay pag paribod mo?,,APPROVED
+S1084,,Questions and requests,val,Who will take care of the dog while we are away?,Sino yung maalaga ning ayam habang wara kita?,,APPROVED
+S1085,,Questions and requests,test,Please do not tell anyone about this yet.,Nakimaherak ako na mai nguna ninyo itaram maski kino yung tungkol dito.,,APPROVED
+S1086,,Questions and requests,train,Why is the road closed this afternoon?,Tayon ta naka sira yung daran nintong hapon?,,APPROVED
+S1087,,Questions and requests,train,Can you teach me how to say this in Bikol?,Mapa huno daw ako kung pano to itaram sa Bicol?,,APPROVED
+S1088,,Questions and requests,train,What did the doctor say about your cough?,Anong tig sabi ning doctor sa imong ubo?,,APPROVED
+S1089,,Questions and requests,val,Please remind me to call my mother tonight.,Paki paalala daw sako na tawagan si mama nintong gabi.,,APPROVED
+S1090,,Questions and requests,val,Have you seen my keys anywhere in the house?,Nakita mo ba yung susi ko dito sa baray?,,APPROVED
+S1091,,Questions and requests,val,Can we meet at the plaza after lunch?,Pwede ba kita ma kita sa plaza pakatapos mangudto?,,APPROVED
+S1092,,Questions and requests,train,How long have you been living in this town?,Inano na kahuray kang ga istar uya sa lugar nato?,,APPROVED
+S1093,,Questions and requests,val,Could you lower the price a little bit?,Pwede ba paki babaan yung presyo maski kadagi?,,APPROVED
+S1094,,Questions and requests,train,Is it okay if I stay here for the night?,Okay lang bang mag stay na muna ako uya nintong gabi?,,APPROVED
+S1095,,Questions and requests,train,Where did you put the scissors I lent you?,Ahin mo tig laag yung gunting na tig pa subri ko saimo?,,APPROVED
+S1096,,Questions and requests,train,Please help me look for my lost earring.,Paki tabangan mo daw akong hanapon yung nawara kong hikaw.,,APPROVED
+S1097,,Questions and requests,train,Do you want to come with us to the beach?,Gusto mo bang mag iba sa amo sa dagat?,,APPROVED
+S1098,,Questions and requests,train,Can you write your number on this paper?,Paki surat yung number mo dito sa papel?,,APPROVED
+S1099,,Questions and requests,train,What do you usually eat for breakfast?,Ano yu pirmi mong tiga kaon sa pamahawan?,,APPROVED
+S1100,,Questions and requests,train,Please give this letter to the barangay captain.,Paki tao tabi tong surat sa capitan ning barangay.,,APPROVED
+S1101,,Questions and requests,val,Why does the baby keep crying tonight?,Tayon daw ta gapara iyak yung bata nintong gabi?,,APPROVED
+S1102,,Questions and requests,train,How do you cook this kind of fish?,Painano mo tiga luto yung arog kuntong isda?,,APPROVED
+S1103,,Questions and requests,train,Can you check if the rice is already cooked?,Paki tanaw kung luto na yu humay?,,APPROVED
+S1104,,Questions and requests,train,Please ask your brother to help us carry the table.,Buran mo daw yung pugto mo na tabangan kita mag alsa nintong lamesa.,,APPROVED
+S1105,,Questions and requests,test,Do you think it will rain this afternoon?,Sa tingin mo ma uran nintong hapon?,,APPROVED
+S1106,,Questions and requests,train,Who won the basketball game last night?,Sino nang gana sa basketball kagabi?,,CORRECTED
+S1107,,Questions and requests,train,Can you please turn off the radio?,Paki parong tabi yung radio?,,APPROVED
+S1108,,Questions and requests,val,Where can I charge my phone around here?,Siin ko pwedeng i charge yung cellphone ko dito?,,APPROVED
+S1109,,Questions and requests,val,Please save a seat for me at the church.,Paki Ireserba daw ako ning untadan sa simbahan.,,APPROVED
+S1110,,Questions and requests,val,What is the name of your new teacher?,Anong pangaran ning bago nyong Maestro / Maestra?,,APPROVED
+S1111,,Questions and requests,train,How much did you spend at the market today?,Pila na gastos mo sa saod ninto?,,APPROVED
+S1112,,Questions and requests,train,Could you check if the gate is locked?,Paki tanaw daw kung naka kandado na yung gate?,,APPROVED
+S1113,,Questions and requests,test,"Ana, can you help me fold these clothes?","Ana, mapatabang daw ako mag tipig nintong mga bado?",,APPROVED
+S1114,,Questions and requests,train,What will you do after you graduate?,Anoha gigibuhon mo paka graduate?,,APPROVED
+S1115,,Questions and requests,train,Please bring an extra shirt in case it rains.,Mag dara kamo ning ekstrang bado kung sakaling mag uran.,,APPROVED
+S1116,,Questions and requests,train,Did you already pay the electric bill this month?,Nakabayad kanaba sa kuryente nintong buran?,,APPROVED
+S1117,,Questions and requests,train,Can I ask you a favor this weekend?,Pwede maki suyo nintong semana?,,APPROVED
+S1118,,Questions and requests,test,How did you know that I was here?,Painano mo naaraman na uya ako?,,APPROVED
+S1119,,Questions and requests,train,Please wake me up at five tomorrow morning.,Paki mata ako sa agang alas singko.,,APPROVED
+S1120,,Questions and requests,train,Which road should I take to get to Bato?,Siin na daran ang dapat kong agihan papuntang bato?,,APPROVED
+S1121,,Questions and requests,train,Can you carry my bag while I buy tickets?,Paki-bitbit ning bag ko habang ga bakar ako nong ticket?,,APPROVED
+S1122,,Questions and requests,train,Is there still food left for the visitors?,Ikan pa bang pagkaon na nabuhin para sa bisita?,,APPROVED
+S1123,,Questions and requests,train,"Pedro, could you climb the tree and get the mangoes?","Pedro, pwede ka bang mag sakat sa puno para mag kuha ning manga?",,APPROVED
+S1124,,Questions and requests,train,Why are the dogs barking outside right now?,Tayon ta ga layat yung mga ayam sa luwas ninto?,,APPROVED
+S1125,,Questions and requests,train,Please water the plants while I am away.,Paki baribhi yung mga tinaman habang wara ako.,,APPROVED
+S1126,,Questions and requests,train,Will you join the clean-up drive on Saturday?,Ma sado kaba sa clean-up drive sa sabado?,,APPROVED
+S1127,,Questions and requests,train,What did you bring for the potluck?,Anong tig dara mo para sa potluck?,,APPROVED
+S1128,,Questions and requests,train,Can you lend me your notes from yesterday?,Pahiram ning imong notes kahapon?,,APPROVED
+S1129,,Questions and requests,train,How far is your house from the school?,Inano ka harayo yung baray nyo sa eskwelahan?,,APPROVED
+S1130,,Questions and requests,train,Please let me know if you need anything.,Ipaaram mo na sana sa ako pag ikan ka ning kaipohan.,,APPROVED
+S1131,,Emotions and opinions,train,I am very happy.,Sobra akong maugma.,,APPROVED
+S1132,,Emotions and opinions,train,I am so sad.,Na mundo ako.,,APPROVED
+S1133,,Emotions and opinions,train,He is angry.,Naunga siya.,,CORRECTED
+S1134,,Emotions and opinions,train,She is scared.,Na takot siya.,,APPROVED
+S1135,,Emotions and opinions,train,I am nervous.,Tiga kabahan ako.,,APPROVED
+S1136,,Emotions and opinions,val,I am tired of waiting.,Na pagar ako ning kakahurat.,,APPROVED
+S1137,,Emotions and opinions,train,I love you.,Mahar taka.,,APPROVED
+S1138,,Emotions and opinions,train,I miss you.,Na miss taka na.,,APPROVED
+S1139,,Emotions and opinions,train,I am proud of you.,Na proud ako saimo.,,APPROVED
+S1140,,Emotions and opinions,train,Do not be sad.,Mai ka ma mundo.,,APPROVED
+S1141,,Emotions and opinions,train,I feel lonely.,Mai ka mapungaw.,,APPROVED
+S1142,,Emotions and opinions,train,That is so funny!,Kaguguro man ninto!,,APPROVED
+S1143,,Emotions and opinions,train,This movie is boring.,Nakasawa man tong movie.,,APPROVED
+S1144,,Emotions and opinions,train,She is very shy.,Sobra nyan masusupgon.,,APPROVED
+S1145,,Emotions and opinions,train,I am worried about him.,Ga alala ako sa kiya.,,APPROVED
+S1146,,Emotions and opinions,train,I like your dress.,Gusto ko yung bado mo.,,APPROVED
+S1147,,Emotions and opinions,train,I do not like that.,Mai ko gusto yan.,,APPROVED
+S1148,,Emotions and opinions,train,That is a good idea.,Magayon na ideya yan.,,APPROVED
+S1149,,Emotions and opinions,train,I agree with you.,Uyon ako sa imo.,,APPROVED
+S1150,,Emotions and opinions,train,I disagree with you.,Mai ako uyon sa imo.,,APPROVED
+S1151,,Emotions and opinions,train,You are right.,Tama ka.,,APPROVED
+S1152,,Emotions and opinions,train,He is wrong.,Mali siya.,,APPROVED
+S1153,,Emotions and opinions,train,I am sorry.,Pasensya na.,,APPROVED
+S1154,,Emotions and opinions,test,I forgive you.,Pinapatawad takana.,,APPROVED
+S1155,,Emotions and opinions,test,Thank you for your help.,Salamat sa pagtabang.,,APPROVED
+S1156,,Emotions and opinions,test,I am excited for tomorrow.,Excited ako para sa aga.,,APPROVED
+S1157,,Emotions and opinions,test,Do not worry about me.,Mai ka magalala sa ako.,,APPROVED
+S1158,,Emotions and opinions,train,I am embarrassed.,Nasusupog ako.,,APPROVED
+S1159,,Emotions and opinions,train,She is jealous.,Nagseselos siya.,,APPROVED
+S1160,,Emotions and opinions,train,He is very kind.,Kabinoot niya.,,APPROVED
+S1161,,Emotions and opinions,test,They are very noisy.,Pagkanilibok nila.,,APPROVED
+S1162,,Emotions and opinions,test,That is beautiful!,Kaginayon niya!,,APPROVED
+S1163,,Emotions and opinions,train,I hate snakes.,Mai ko gusto ang mga haras.,,APPROVED
+S1164,,Emotions and opinions,train,I am afraid of the dark.,Natatakot ako sa durom.,,APPROVED
+S1165,,Emotions and opinions,train,Ana is very happy today.,Maugma si Ana ninto.,,APPROVED
+S1166,,Emotions and opinions,train,You look tired.,Mukha kang pagar.,,APPROVED
+S1167,,Emotions and opinions,train,I feel relieved now.,Mas magaan ang pagmati ko ninto.,,APPROVED
+S1168,,Emotions and opinions,val,Are you okay?,Ayos ka lang ba?,,APPROVED
+S1169,,Emotions and opinions,train,I am confused.,Nalilito ako.,,APPROVED
+S1170,,Emotions and opinions,train,He looks upset.,Mukha may problema siya.,,APPROVED
+S1171,,Emotions and opinions,val,I think so too.,Iso man huna ko.,,APPROVED
+S1172,,Emotions and opinions,test,I am so grateful.,Grabi kung pasasalamat.,,APPROVED
+S1173,,Emotions and opinions,val,Carlo is in love.,In love si Carlo.,,APPROVED
+S1174,,Emotions and opinions,train,I am happy because my brother came home today.,Maugma ako ta nagparibod ang pugto ko ninto.,,CORRECTED
+S1175,,Emotions and opinions,train,She cried when she heard the sad news.,Gaiyak siya kapag nadungog niya ang malungkot na balita.,,APPROVED
+S1176,,Emotions and opinions,test,I was so scared during the typhoon last year.,Grabi kung takot ninyong bagyo na nakaaging taon.,,APPROVED
+S1177,,Emotions and opinions,train,"Do not be angry, I did not mean it.","Mai ka maunga, mai koman igasadya.",,APPROVED
+S1178,,Emotions and opinions,train,I think our new teacher explains the lesson well.,Sa pagkita ko mahigos magpaliwanag nin leksyon ang bago namong maestro.,,APPROVED
+S1179,,Emotions and opinions,train,"In my opinion, the food here is too expensive.","Sa palagay ko, masyadong mahar ang pagkaon uya.",,APPROVED
+S1180,,Emotions and opinions,train,I feel sad whenever I remember my grandfather.,Napupungaw ako pagnagilumdomon ko yung akong lolo.,,APPROVED
+S1181,,Emotions and opinions,test,We were very proud when she passed the board exam.,Proud na proud kami na nakapasa siya sa board exam.,,APPROVED
+S1182,,Emotions and opinions,val,I am nervous because tomorrow is my first day.,Igakabahan ako dahil sa aga ang inot kung ardaw.,,APPROVED
+S1183,,Emotions and opinions,train,He gets angry easily when he is hungry.,Madari siya maunga kung gutom siya.,,APPROVED
+S1184,,Emotions and opinions,test,I believe that hard work always pays off.,Naniwara ako na perming magayon ang resulta sa pagtrabaho.,,APPROVED
+S1185,,Emotions and opinions,train,She was embarrassed when she fell in front of everyone.,Nasupog siya nang madapa siya sa atubangan ning mga taho.,,APPROVED
+S1186,,Emotions and opinions,train,I do not like it when people lie to me.,Dili ko gusto sa taho na igabuwaan ako.,,APPROVED
+S1187,,Emotions and opinions,train,I am worried because my son is not home yet.,Gaalala ako ta mai pa nagparibod yung bata ko.,,APPROVED
+S1188,,Emotions and opinions,train,We laughed so hard at his funny story.,Gapar guro kami sa kagugurong niyang istorya.,,APPROVED
+S1189,,Emotions and opinions,train,I feel lonely since my best friend moved away.,Napupungaw ako ta naghari sa lugar namo ang akong barkada.,,APPROVED
+S1190,,Emotions and opinions,train,I think it is better to stay home tonight.,Sa pagkita ko mas madyag na mag stay mona sa baray nintong gabi.,,APPROVED
+S1191,,Emotions and opinions,train,She looks happy now that she has a new job.,Maugma siya ninto ta ikan siyang bagong trabaho.,,APPROVED
+S1192,,Emotions and opinions,train,I am sorry for what I said yesterday.,Pasensya na sa mga naitaram ko kahapon.,,APPROVED
+S1193,,Emotions and opinions,train,He was disappointed because he lost the game.,Nadismaya siya ta nadaog siya sa kawat.,,APPROVED
+S1194,,Emotions and opinions,train,"Honestly, I prefer living in the province than in the city.",Sa totoo sana mas gusto kong mag istar sa probinsya kaysa sa syudad.,,APPROVED
+S1195,,Emotions and opinions,test,It makes me happy to see my family together.,Maugma ako kapag nakikita ko na magkairibahan ang pamilya ko.,,APPROVED
+S1196,,Emotions and opinions,val,I was surprised when they visited us last night.,Nabigla ako nang binisita kami ninyo kagabi.,,APPROVED
+S1197,,Emotions and opinions,train,Why do you look so sad this morning?,Tayun ta malungkot ka nintong aga?,,APPROVED
+S1198,,Emotions and opinions,val,I am afraid to go out alone at night.,Natakot ako magluwas nin solo sa gabi.,,APPROVED
+S1199,,Emotions and opinions,train,My mother was angry because I came home late.,Naunga yung ina ko dahil late akong nakaparibod.,,APPROVED
+S1200,,Emotions and opinions,train,I like the quiet life here in Catanduanes.,Gusto ko bukong malibok na pamumuhay dito sa Catanduanes.,,APPROVED
+S1201,,Emotions and opinions,val,She feels shy when she talks to strangers.,Nasusupog siya kapag nakihuron siya sa ibang taho na mai niyang bisto.,,APPROVED
+S1202,,Emotions and opinions,train,I think this color looks better on you.,Sa pagkita ko mas bagay sa imo ang kulay na to.,,APPROVED
+S1203,,Emotions and opinions,train,We are excited about the fiesta next week.,Excited na kami sa pista sa sunod na semana.,,APPROVED
+S1204,,Emotions and opinions,val,I was hurt by what he said to me.,Nahapdosan ako sa mga tinaram niya sa ako.,,APPROVED
+S1205,,Emotions and opinions,val,Do you think he is telling the truth?,Sa pagkita mo gataram ba siya ning totoo?,,APPROVED
+S1206,,Emotions and opinions,train,I am thankful for everything you have done for us.,Nagpapasalamat ako sa gabos na ginibo mo para sa amo.,,APPROVED
+S1207,,Emotions and opinions,train,Maria was nervous before her speech at school.,Kinakabahan si Maria bago ang kiyang talumpati sa eskwelahan.,,APPROVED
+S1208,,Emotions and opinions,train,I do not agree with your plan.,Mai ako uyon sa plano mo.,,APPROVED
+S1209,,Emotions and opinions,train,He feels guilty for breaking the window.,Nakokonsensya siya ta pinusa niya yung bintana.,,APPROVED
+S1210,,Emotions and opinions,test,The children were happy when it started to rain.,Maugma ang mga bata ta nagpuno na maguran.,,APPROVED
+S1211,,Emotions and opinions,train,"I hope you feel better soon, my friend.",Sana maging madyag na ang pagmati mo akong barkada.,,APPROVED
+S1212,,Emotions and opinions,train,I miss the days when we were still kids.,Napungaw ako sa mga panahon ninyo mga bata pa kita.,,APPROVED
+S1213,,Emotions and opinions,val,Rosa was jealous because her friend got a new phone.,Gaselos si Rosa ta nagkaikan ning bagong cellphone ang kiyang barkada.,,APPROVED
+S1214,,Emotions and opinions,train,I feel calm when I am near the sea.,Kalma na pagmati ko bagang harani ako sa dagat.,,APPROVED
+S1215,,Emotions and opinions,train,It is sad that many young people leave our town.,Kapupungaw na grabing mga bata ang gahari sa atong lugar.,,APPROVED
+S1216,,Emotions and opinions,test,"I am tired, but I am happy with our work.",Pagar ako pero maugma ako sa ginibo natong trabaho.,,APPROVED
+S1217,,Emotions and opinions,val,Please do not be upset with your sister.,Pakihuronan na mai ka magtampo buda maung sa pugto mo.,,CORRECTED
+S1218,,Emotions and opinions,train,I think we should help our neighbors after the typhoon.,Sa pagkita ko dapat nato tabangan ang mga kataraning tang baray pagkatapos ning bagyo.,,APPROVED
+S1219,,Emotions and opinions,train,She smiled when she saw her old friends.,Nagguro siya nang makita niya ang dating barkada.,,APPROVED
+S1220,,Emotions and opinions,val,"I was angry at first, but now I understand.",Noong inot naunga ako pero naintindihan ko na ninto.,,APPROVED
+S1221,,Emotions and opinions,test,They were scared when they heard the strange noise.,Natakot sila nang madungog nila ang kakaibang tunog.,,APPROVED
+S1222,,Emotions and opinions,train,I love the smell of rain in the morning.,Gustong-gusto ko ang hangop ning uran kada aga.,,APPROVED
+S1223,,Emotions and opinions,train,He is happy that his children are doing well.,Maugma siya ta maayos ang kiyang kalagayan ning kiyang mga bata.,,APPROVED
+S1224,,Emotions and opinions,train,I feel excited and nervous at the same time.,Excited buda kinakabahan ako sa parehong oras.,,APPROVED
+S1225,,Emotions and opinions,val,It is not fair that he always gets the blame.,Mai makatarungan na siya na sana pirming ang sinisisi.,,APPROVED
+S1226,,Local culture and community,train,The fiesta is next week.,Sa sunod na semana ang pista.,,APPROVED
+S1227,,Local culture and community,test,Let us go to church.,Mapunta kita sa simbahan.,,APPROVED
+S1228,,Local culture and community,test,The mass starts at six.,Gapuno ning misa mga alas-sais.,,APPROVED
+S1229,,Local culture and community,test,The band is playing.,Gatugtog na ang banda.,,APPROVED
+S1230,,Local culture and community,train,There is a dance tonight.,Ikan sayawan nintong gabi.,,APPROVED
+S1231,,Local culture and community,val,We will attend the wedding.,Ma attend kami ning kasar.,,APPROVED
+S1232,,Local culture and community,train,The procession is long.,Haraba ang prusisyon.,,APPROVED
+S1233,,Local culture and community,train,Light a candle for Lolo.,Sindihan mo ning kandila si lolo.,,APPROVED
+S1234,,Local culture and community,train,Let us pray together.,Magdasar kita nin sabay-sabay.,,APPROVED
+S1235,,Local culture and community,train,The children are caroling.,Nangangaroling na ang mga bata.,,APPROVED
+S1236,,Local culture and community,test,"Merry Christmas, Lola!",Maugmang pasko lola!,,APPROVED
+S1237,,Local culture and community,train,The baptism is on Sunday.,Gaganapon ang bunyag sa simba.,,APPROVED
+S1238,,Local culture and community,train,Who is the godfather?,Sino ang ninong?,,APPROVED
+S1239,,Local culture and community,train,The basketball league starts tomorrow.,Mapuno na sa aga yung paliga sa basketball.,,APPROVED
+S1240,,Local culture and community,test,We will visit the cemetery.,Mabisita kami sa sementeryo.,,APPROVED
+S1241,,Local culture and community,test,The chapel is very old.,Napakaluma na ning kapilya.,,APPROVED
+S1242,,Local culture and community,train,Everyone is invited.,Imbitado gabos.,,APPROVED
+S1243,,Local culture and community,train,The barangay hall is full.,Puno ang barangay hall.,,APPROVED
+S1244,,Local culture and community,train,The town plaza is crowded.,Mataho sa plaza ning banwa.,,APPROVED
+S1245,,Local culture and community,val,Bring food for the fiesta.,Magdara ning pagkaon para sa pista.,,APPROVED
+S1246,,Local culture and community,train,The priest blessed the house.,Binendisyunan ning padi ang baray.,,APPROVED
+S1247,,Local culture and community,train,They are decorating the church.,Ginagayakan nila ang simbahan.,,APPROVED
+S1248,,Local culture and community,train,We help each other here.,Nagtarabangan kami dito.,,APPROVED
+S1249,,Local culture and community,test,The wake is tonight.,Gaganapon sa gabi ang lamay.,,APPROVED
+S1250,,Local culture and community,train,Let us visit our neighbor.,Bisitahon nato yung mga kataraning tang baray.,,APPROVED
+S1251,,Local culture and community,val,The community pantry is open.,Bukas ang community pantry.,,APPROVED
+S1252,,Local culture and community,train,There is a beauty pageant tonight.,Ikan ning patimpalak sa kagayunan nintong gabi.,,APPROVED
+S1253,,Local culture and community,train,The fireworks are beautiful.,Magayon ang paputok.,,APPROVED
+S1254,,Local culture and community,val,Juan will lead the prayer.,Si Juan ang nainot sa pagdasar.,,APPROVED
+S1255,,Local culture and community,train,The singing contest is tonight.,Gaganapon nintong gabi ang patimpalak sa pagkanta.,,APPROVED
+S1256,,Local culture and community,val,We dance at the plaza.,Gasayaw kami sa plaza.,,APPROVED
+S1257,,Local culture and community,val,The town is celebrating.,Nagselebrar ang banwa.,,APPROVED
+S1258,,Local culture and community,train,Who is your town's patron saint?,Sino ang patron saint ning inyong banwa?,,APPROVED
+S1259,,Local culture and community,val,The houses have Christmas lanterns.,Ikan nang mga parol ang mga baray.,,APPROVED
+S1260,,Local culture and community,train,The elders are respected here.,Igagarang dito ang mga gurang.,,APPROVED
+S1261,,Local culture and community,test,Bring flowers to the cemetery.,Magdara ning mga burak sa sementeryo.,,APPROVED
+S1262,,Local culture and community,train,The meeting is at the hall.,Gaganapon ang meeting sa hall.,,APPROVED
+S1263,,Local culture and community,train,The street is very festive.,Maugma buda makulay ang daran.,,APPROVED
+S1264,,Local culture and community,test,We share food with everyone.,Igatawan kami ning pagkaon sa gabos.,,APPROVED
+S1265,,Local culture and community,train,The bride is very beautiful.,Magayonon ang nobya.,,APPROVED
+S1266,,Local culture and community,train,Maria sings in the church choir.,Gakanta si Maria sa koro ning simbahan.,,APPROVED
+S1267,,Local culture and community,train,The game is about to start.,Mapuno pa sana ang kawat.,,APPROVED
+S1268,,Local culture and community,train,Our town is very peaceful.,Maugmahon ang among banwa.,,APPROVED
+S1269,,Local culture and community,train,Our barangay celebrates its fiesta with a mass and a feast.,Ipinagdiriwang ang among barangay ang pista paagi sa misa buda kadakor ning handa.,,APPROVED
+S1270,,Local culture and community,train,"During the fiesta, every house prepares food for visitors.",Kada pista kada baray gaharanda ning mga pagkaon para sa bisita.,,APPROVED
+S1271,,Local culture and community,test,We visit the graves of our relatives on All Saints' Day.,Binibisita namo ang mga puntod ang among kamag anak pag All Saints' Day.,,APPROVED
+S1272,,Local culture and community,train,The whole barangay helped build the new chapel.,Nagtarabangan ang bilog na barangay sa pagtindog ning bagong kapilya.,,APPROVED
+S1273,,Local culture and community,train,People here still help each other through bayanihan.,Nagtarabangan pa man ang mga taho dito paagi sa bayanihan.,,APPROVED
+S1274,,Local culture and community,val,My grandmother taught us how to pray the rosary.,Tinuruan kami ning among lola kung paano magrosary.,,APPROVED
+S1275,,Local culture and community,train,The young people organized a basketball league this summer.,Nag-organisar ang mga taho ning liga ning basketball nintong na summer.,,APPROVED
+S1276,,Local culture and community,val,Neighbors bring food to the family during the wake.,Gadara ning pagkaon ang mga kataning namong baray para sa pamilya habang may lamay.,,APPROVED
+S1277,,Local culture and community,train,We go to the dawn masses before Christmas.,Gapunta kami sa mga misa ning madaling-araw bago mag pasko.,,APPROVED
+S1278,,Local culture and community,train,The children go caroling from house to house in December.,Nangangaroling ang mga bata sa bawat baray kada disyembre.,,APPROVED
+S1279,,Local culture and community,train,The wedding reception will be held at the barangay hall.,Gaganapon ang sado sado pagkatapos ning kasar sa barangay hall.,,APPROVED
+S1280,,Local culture and community,train,It is our custom to kiss the hands of the elders.,Kaugalian namo ang pagmamano sa mga gurang.,,APPROVED
+S1281,,Local culture and community,train,The town celebrates its founding anniversary with a parade.,Ipinagdariwang ning banwa ang anibersaryo ng pagkakatindog ning paagi sa parada.,,APPROVED
+S1282,,Local culture and community,train,Many people from Manila come home for the town fiesta.,Kadakor na taho hari sa manila ang nagparibod para sa pista ning banwa.,,APPROVED
+S1283,,Local culture and community,train,We always share our catch with our neighbors.,Permi kung igabanga ang mga nadakop ning among kataning na baray.,,APPROVED
+S1284,,Local culture and community,train,The barangay captain announced a meeting for all residents.,Nag-anunsyo ang kapitan ning barangay na magkaikan ning meeting para sa gabos na residente.,,APPROVED
+S1285,,Local culture and community,train,Old people here still tell stories about the war.,Ang mga gurang dito gaistoryahan pa man ning maayos about sa gera.,,APPROVED
+S1286,,Local culture and community,train,The women of our barangay make beautiful abaca crafts.,Naggibo ning magayon na handicraft na abaka ning mga babaye sa atong barangay.,,APPROVED
+S1287,,Local culture and community,train,Surfers come to Puraran every year for the big waves.,Nagpunta ang mga surfers sa puraran kada taon dahil sa masarig na lungso.,,APPROVED
+S1288,,Local culture and community,val,"During Holy Week, people walk in a procession at night.",Tuwing semana santa gapanaw ang mga taho sa prusisyon kada gabi.,,APPROVED
+S1289,,Local culture and community,train,We celebrate New Year with fireworks and a big dinner.,Ipinagdiriwang namo ang Bagong Taon paagi sa mga fireworks buda masarig na panghaponan.,,CORRECTED
+S1290,,Local culture and community,train,The volunteers cleaned the plaza after the program.,Nilinigan ng mga boluntaryo ang plaza pagkatapos ning program.,,APPROVED
+S1291,,Local culture and community,val,Everyone in our street knows each other well.,Gabos na taho sa kalsada magkabiristo ning maayos.,,APPROVED
+S1292,,Local culture and community,val,My father plays the guitar at every family gathering.,Gagitara ang akong ama kada magtiripon ang among pamilya.,,APPROVED
+S1293,,Local culture and community,train,The tanod guards the barangay at night.,Binabantayan ning tanod ang barangay kada gabi.,,APPROVED
+S1294,,Local culture and community,train,The beauty pageant is the highlight of the fiesta.,Ang beauty pageant ang pinakatampok na parte ning pista.,,APPROVED
+S1295,,Local culture and community,train,Our neighbors helped us rebuild our house after the typhoon.,Tinabangan kami ning mga kataning namong baray na itindog ang baray pagkatapos ning bagyo.,,APPROVED
+S1296,,Local culture and community,train,It is rude to leave without saying goodbye to the host.,Bastos ang maghari na mai lamang nagpaaram sa kagsadili ning baray.,,APPROVED
+S1297,,Local culture and community,train,We bring rice cakes when we visit our relatives.,Madara kami ning mga kakanin kapag igabisita namo ang mga kamag anak.,,APPROVED
+S1298,,Local culture and community,val,The church bells ring every afternoon at six.,Gabagting na ang kampana ning simbahan kada alas sais ning hapon.,,APPROVED
+S1299,,Local culture and community,test,The young people perform a folk dance during the program.,Nagsayaw ning folk dance ang mga kabataan habang igaganap ang programa.,,APPROVED
+S1300,,Local culture and community,train,We gather at my grandparents' house every Christmas Eve.,Nagtiripon kami sa baray ning among lolo buda lola kada bisperas ning pasko.,,APPROVED
+S1301,,Local culture and community,val,Pedro was chosen as the leader of the youth group.,Napili si Pedro bilang lider ning grupo ning mga kabataan.,,APPROVED
+S1302,,Local culture and community,train,Our town hall gives rice to families after a typhoon.,Gatao ning bagas ang among munisipyo sa mga pamilya pagkatapos ning bagyo.,,APPROVED
+S1303,,Local culture and community,train,The elders settle small disputes between neighbors in our barangay.,Igaayos ning mga gurang ang kadiging away sa pagitan ning among kataning baray sa among barangay.,,APPROVED
+S1304,,Local culture and community,train,There will be a free medical mission at the plaza.,Magkaikan ning libreng serbisyong medikal sa plaza.,,APPROVED
+S1305,,Local culture and community,train,Many families in our barangay depend on fishing.,Kadakor na pamilya sa among barangay na gahanapbuhay na para isda.,,CORRECTED
+S1306,,Local culture and community,train,People here are friendly and welcoming to visitors.,Maboot buda makibarkada sa mga taho.,,APPROVED
+S1307,,Local culture and community,train,We light candles and pray for the dead in November.,Nagsindi kami ning mga kandila buda gadasar para sa mga nagdaan kada nobyembre.,,CORRECTED
+S1308,,Local culture and community,train,The basketball court is the center of our barangay.,Ang basketball court ang sentro ning among barangay.,,APPROVED
+S1309,,Local culture and community,train,Ana joined the dance group for the fiesta program.,Nagbali si Ana sa grupo ning mga parsayaw para sa programa ning pista.,,APPROVED
+S1310,,Local culture and community,train,Our relatives abroad sent money to fix the chapel.,Nagpadara ning kwarta ang mga kamag anak namo na nasa ibang bansa tanganing ipaayos ang kapilya.,,CORRECTED
+S1311,,Local culture and community,test,The town plaza is full of food stalls tonight.,Puno ning mga pwesto ning pagkaon sa plaza ning banwa nintong gabi.,,APPROVED
+S1312,,Local culture and community,train,Everyone helped carry the boat back to the shore.,Nagtabangan ang gabos sa pagdara ning bangka pabarik sa baybayon.,,APPROVED
+S1313,,Local culture and community,train,My lola still speaks the old words of our dialect.,Nagtataram pa ang lola ko ning mga dating tataramon namo.,,APPROVED
+S1314,,Local culture and community,train,We celebrate the harvest with a small thanksgiving party.,Gapasalamat kami sa maabot na ani paagi sa kadigi na handaan.,,APPROVED
+S1315,,Local culture and community,test,The barangay will hold an election next month.,Magkakaikan ning eleksyon ang barangay sa sunod na buran.,,APPROVED
+S1316,,Local culture and community,train,It is our tradition to give food to the visitors.,Kaugalian namo na magtao ning pagkaon sa mga bisita.,,APPROVED
+S1317,,Local culture and community,train,Children play traditional games during the fiesta.,Gakarawat ang mga bata ning mga tradisyonal na kawat kada pista.,,APPROVED
+S1318,,Local culture and community,train,Carlo and his friends formed a band last summer.,Nagbuo ning banda si Carlo buda yung mga barkada niya kang nakaaging summer.,,APPROVED
+S1319,,Local culture and community,test,Our dialect is different from the one spoken in Naga.,Iba ang among tataramon sa tataramon na igagamit ning Naga.,,APPROVED
+S1320,,Local culture and community,train,We always welcome visitors with food and a warm smile.,Permi namong igaako ang mga bisita na kan pagkaon buda ugma.,,APPROVED
+S1321,,Common verbs and structures,train,I want to sleep.,Gusto ko nang magkaturog.,,APPROVED
+S1322,,Common verbs and structures,train,I need some money.,Kaipuhan ko ning kwarta.,,CORRECTED
+S1323,,Common verbs and structures,train,She can swim.,Kaya niyang maglangoy.,,APPROVED
+S1324,,Common verbs and structures,test,He cannot come today.,Mai siya makakapunta ninto.,,APPROVED
+S1325,,Common verbs and structures,val,We must go now.,Kaipuhan tana maghari ninto.,,APPROVED
+S1326,,Common verbs and structures,val,You should eat first.,Magkaon kana mona.,,APPROVED
+S1327,,Common verbs and structures,test,I have two dogs.,Ikan akong dawhang ayam.,,APPROVED
+S1328,,Common verbs and structures,train,There is no water.,Maing tubig.,,APPROVED
+S1329,,Common verbs and structures,train,There are many people.,Grabing taho.,,APPROVED
+S1330,,Common verbs and structures,train,This is bigger than that.,Mas masarig to kaysa doon.,,APPROVED
+S1331,,Common verbs and structures,train,She is taller than me.,Mas harangkaw siya kaysa sa ako.,,APPROVED
+S1332,,Common verbs and structures,val,He is the tallest.,Siya ang pinakaharangkaw.,,APPROVED
+S1333,,Common verbs and structures,train,Give me the book.,Itao mo sa ako yung libro.,,APPROVED
+S1334,,Common verbs and structures,train,Show me your hands.,Ipakita mo sa ako yung kamot.,,APPROVED
+S1335,,Common verbs and structures,train,Let me try.,Pabayaan mo sana na ako ang magibo.,,APPROVED
+S1336,,Common verbs and structures,train,I already know.,Aram ko na.,,APPROVED
+S1337,,Common verbs and structures,train,I do not know him.,Mai ko siya bisto.,,APPROVED
+S1338,,Common verbs and structures,val,Nobody came to the party.,Mai ning nag-abot sa party.,,APPROVED
+S1339,,Common verbs and structures,train,Everyone is here.,Uya na ang gabos.,,APPROVED
+S1340,,Common verbs and structures,train,Somebody took my pen.,Ikan ning nagkuha ning ballpen ko.,,APPROVED
+S1341,,Common verbs and structures,test,It is mine.,Ako yan.,,APPROVED
+S1342,,Common verbs and structures,test,That is theirs.,Sakila yan.,,APPROVED
+S1343,,Common verbs and structures,val,Bring it here.,Idara mo uya.,,APPROVED
+S1344,,Common verbs and structures,train,Put it there.,Ibutang mo dito.,,APPROVED
+S1345,,Common verbs and structures,train,I made him laugh.,Napaguro ko siya.,,APPROVED
+S1346,,Common verbs and structures,train,She let me go.,Tinugutan niya ako maghari.,,APPROVED
+S1347,,Common verbs and structures,train,He was punished.,Pinarusahan siya.,,APPROVED
+S1348,,Common verbs and structures,val,The door was opened.,Bukas ang pinto.,,APPROVED
+S1349,,Common verbs and structures,test,I almost fell.,Muntik na akong matumba.,,APPROVED
+S1350,,Common verbs and structures,train,I still remember.,Naalala ko paman.,,APPROVED
+S1351,,Common verbs and structures,train,I am not done yet.,Mai pa ako tapos.,,APPROVED
+S1352,,Common verbs and structures,train,Maybe we will go tomorrow.,Baka magpunta kita sa aga.,,APPROVED
+S1353,,Common verbs and structures,train,I just arrived.,Kakaabot kolang.,,APPROVED
+S1354,,Common verbs and structures,train,I used to live here.,Dating nakaistar na ako dito.,,APPROVED
+S1355,,Common verbs and structures,train,Do it again.,Gibuhon mo utro.,,APPROVED
+S1356,,Common verbs and structures,val,Try to understand.,Sabuton mo.,,APPROVED
+S1357,,Common verbs and structures,train,I keep forgetting.,Pirmi kung nalilimutan.,,APPROVED
+S1358,,Common verbs and structures,train,Stop doing that.,Tunongan mo na yan.,,CORRECTED
+S1359,,Common verbs and structures,train,Ana wants to dance.,Gusto ni Ana na magsayaw.,,APPROVED
+S1360,,Common verbs and structures,train,Pedro can fix it.,Kayang ayuson ni Pedro yan.,,APPROVED
+S1361,,Common verbs and structures,train,"I want to go home, but it is still raining.",Gusto ko nang magparibod pero naguran pa man.,,APPROVED
+S1362,,Common verbs and structures,train,"If you are hungry, you can eat first.",Kung gutom ka na pwede kanang maginot magkaon.,,CORRECTED
+S1363,,Common verbs and structures,train,You must finish your work before you leave.,Kaipuhan mong matapos yung trabaho mo bago ka maghari.,,APPROVED
+S1364,,Common verbs and structures,train,"She can cook, but she cannot bake.",Aram niyang magluto pero mai siya batid mag bake.,,APPROVED
+S1365,,Common verbs and structures,val,There is still some rice in the pot.,Ikan pa ning nabuhin na humay sa kaldero.,,APPROVED
+S1366,,Common verbs and structures,train,There are no more chairs in the room.,Mai na ning nabuhin na untadan sa kwarto.,,APPROVED
+S1367,,Common verbs and structures,train,My house is smaller than your house.,Mas kadigi ang baray ko kaysa sa imong baray.,,APPROVED
+S1368,,Common verbs and structures,train,This is the most delicious food I have eaten.,Hanto yung pinakamasiram na pagkaon na nakaon ko.,,APPROVED
+S1369,,Common verbs and structures,val,I asked my brother to buy some bread.,Tigsugo ko yung pugto kong laraki na magbakar ning tinapay.,,APPROVED
+S1370,,Common verbs and structures,train,The teacher made the students clean the room.,Pinalinig ning maestro ang mga estudyante sa kwarto.,,APPROVED
+S1371,,Common verbs and structures,train,The window was broken by the strong wind.,Nautod ang bintana dahil sa makusog na hangin.,,APPROVED
+S1372,,Common verbs and structures,train,He was bitten by our neighbor's cat.,Kinagat siya ning kuting ning among kataning baray.,,APPROVED
+S1373,,Common verbs and structures,train,I have never been to Manila in my life.,Mai pa ako nakaabot sa Manila sa bilog kung buhay.,,APPROVED
+S1374,,Common verbs and structures,val,Have you ever tried swimming in the river?,Nasubukan mo na ba maglangoy sa sarog?,,APPROVED
+S1375,,Common verbs and structures,test,I have been waiting here for one hour.,Sadong oras na akong gaparhurat uya.,,APPROVED
+S1376,,Common verbs and structures,train,She was cooking when the lights went out.,Nagluluto siya nang biglang nawaran ning kuryente.,,APPROVED
+S1377,,Common verbs and structures,train,"By the time we arrived, they had already left.",Pag abot namo nakahari na sila.,,APPROVED
+S1378,,Common verbs and structures,test,I will call you as soon as I get home.,Tatawagan taka pagabot ko sa baray.,,APPROVED
+S1379,,Common verbs and structures,train,"Unless it rains, we will go to the beach.",Mapunta kita sa dagat basta mai maguran.,,APPROVED
+S1380,,Common verbs and structures,train,"Even if he is tired, he still helps us.",Maski pagar siya igatabangan paman niya kami.,,APPROVED
+S1381,,Common verbs and structures,train,Both my brother and sister work in Manila.,Pareho na gatrabaho sa manila ang pugto kung laraki buda pugto kung babaye.,,APPROVED
+S1382,,Common verbs and structures,train,Either you come with us or you stay here.,Pwede kang magiba sa amo pero magtambay ka dito.,,APPROVED
+S1383,,Common verbs and structures,train,Neither of them knew the answer to the question.,Mai aram ning kung sino sa dawha ang nagsimbag sa hingunay.,,APPROVED
+S1384,,Common verbs and structures,train,"I do not want to go, and neither does she.",Dili kung magpunta buda dili man niyang magpunta.,,APPROVED
+S1385,,Common verbs and structures,test,"The more you practice, the better you become.",Habang nagsasanay ka mas lalo kang maurag.,,APPROVED
+S1386,,Common verbs and structures,train,He talks too much when he is happy.,Sobra siya magtaram kung maugma siya.,,APPROVED
+S1387,,Common verbs and structures,train,I need you to help me with this.,Kaipuhan ko ning tabang mo.,,APPROVED
+S1388,,Common verbs and structures,train,Let us not argue about small things.,Mai na kita mag-araway buda magpadaog para sa kadiging na bagay.,,APPROVED
+S1389,,Common verbs and structures,train,It is cheaper to cook than to buy food.,Mas barato ang magluto kaysa magbakar ning pagkaon.,,APPROVED
+S1390,,Common verbs and structures,test,She told me that she would come tomorrow.,Tinaram niya sa ako na mapunta siya sa aga.,,APPROVED
+S1391,,Common verbs and structures,train,He asked me where I was going.,Tighingunay niya ako kung siin ako mapunta.,,APPROVED
+S1392,,Common verbs and structures,train,I wonder why he did not call me.,Nagtataka ako kung tayun mai niya ako binuraan.,,APPROVED
+S1393,,Common verbs and structures,train,The man who helped us is my uncle.,Ang laraki nagtabang sa amo iso man sana yung tiyo ko.,,APPROVED
+S1394,,Common verbs and structures,train,The house that we built is very strong.,Pagkatinibay ang baray na namo pagkagibo.,,APPROVED
+S1395,,Common verbs and structures,train,I saw the boy whose father is a fisherman.,Nakita ko ang batang laraki na para isda ang kiyang ama.,,CORRECTED
+S1396,,Common verbs and structures,train,"Whatever you decide, I will support you.",Ano man ang desisyon mo susupprtahan taka.,,APPROVED
+S1397,,Common verbs and structures,val,"Wherever you go, please be careful and safe.",Siin kaman magpunta mag-ingat ka permi buda ligtas.,,APPROVED
+S1398,,Common verbs and structures,train,Whoever finishes first will get a prize.,Sino mang mainot na matapos siya ang makakuha ning premyo.,,APPROVED
+S1399,,Common verbs and structures,test,I did not go because I was sick.,Mai ako nakapunta ta ikan akong sakit.,,APPROVED
+S1400,,Common verbs and structures,train,I went to bed early so I could wake up early.,Maaga akong nagkaturog tanganing maaga man ako magmata.,,APPROVED
+S1401,,Common verbs and structures,test,"Although it was raining, they still played outside.",Maski nag uran nagkawat pa man syempre sila sa luwas.,,APPROVED
+S1402,,Common verbs and structures,val,We stayed home instead of going to the party.,Sa baray na sana kami ma stay kaysa ma attend ning party.,,APPROVED
+S1403,,Common verbs and structures,test,Carlo is as tall as his father.,Parehas silang harangkaw ni Carlo buda yung kiyang ama.,,APPROVED
+S1404,,Common verbs and structures,val,Maria sings better than her older sister does.,Mas magayon magkanta si Maria kaysa sa kiyang ate.,,APPROVED
+S1405,,Common verbs and structures,train,I would help you if I had time.,Tabangan taka kutana kung ikan ako ning oras.,,APPROVED
+S1406,,Common verbs and structures,train,You should have told me about it earlier.,Dapat tinaram mo na sa ako yun ning maaga.,,APPROVED
+S1407,,Common verbs and structures,val,He might come late because of the rain.,Baka mamurhi siya nin pag-abot dahil sa uran.,,APPROVED
+S1408,,Common verbs and structures,train,They have to leave before it gets dark.,Kaipuhan na nilang maghari bago pa magdurom.,,APPROVED
+S1409,,Common verbs and structures,train,Can you show me how to do this?,Pwede mo daw ipakita sa ako kung paano gibuhon to?,,APPROVED
+S1410,,Common verbs and structures,test,I am used to waking up early.,Sanay akong magmata ning maaga.,,APPROVED
+S1411,,Compound and complex sentences,train,"When my father comes home from fishing, we help him.",Kung magparibod ang ama ko hari sa pagbanwit igatabangan ko siya.,,APPROVED
+S1412,,Compound and complex sentences,test,"Because the road was flooded, we walked the long way.",Dahil baha yung daran nagpanaw kami sa mas harayong daran.,,APPROVED
+S1413,,Compound and complex sentences,train,"If you finish your chores early, you can play outside.",Kung matapos mo ning maaga ang mga trabaho mo sa baray pwede kanang magkawat sa luwas.,,APPROVED
+S1414,,Compound and complex sentences,train,My grandmother says the river was cleaner when she was young.,Sabi ni lola ko masmalinig ang sarog ninyo bata pa siya.,,APPROVED
+S1415,,Compound and complex sentences,train,"After the typhoon, the barangay worked together to clear the trees.",Pagkatapos ning bagyo nagtarabangan ang mga taga barangay para harion ang mga natumbang puno.,,APPROVED
+S1416,,Compound and complex sentences,train,"Although the fare is expensive, many people still come home.",Maski mahar ang pamasahe dakor paman syempre ang gapararibod.,,APPROVED
+S1417,,Compound and complex sentences,train,Bring your notebooks because we will have a quiz tomorrow.,Magdara kamo ning notebook ninyo ta magkaikan kita ning quiz sa aga.,,CORRECTED
+S1418,,Compound and complex sentences,train,"Before you go to the market, check if we have rice.",Bago ka magpunta sa saod kitaon kung ikan pa kitang bagas.,,APPROVED
+S1419,,Compound and complex sentences,test,"My brother wants to study in Manila, but our parents disagree.",Gusto ning pugto kung laraki na mag-adar sa Manila mai gusto ning among magurang.,,APPROVED
+S1420,,Compound and complex sentences,val,"When the electricity went out, we lit candles and told stories.",Nang nawaran ning kuryente nagsindi kami ning mga kandila buda nagistoryahan.,,APPROVED
+S1421,,Compound and complex sentences,test,The doctor said my grandfather needs to rest and avoid salt.,Sabi ning doktor kaipuhan magpahingaro ang lolo ko buda iwasan magkaon ning ma asgad.,,APPROVED
+S1422,,Compound and complex sentences,val,"Since my mother works in the morning, I watch my siblings.",Dahil nagtatrabaho sa aga ang ina ko ako ang nagalaga sa mga pugto ko.,,APPROVED
+S1423,,Compound and complex sentences,train,We waited three hours because the boat left very late.,Naghurat kami ning tatlong oras ta late na nakahari yung bangka.,,APPROVED
+S1424,,Compound and complex sentences,train,"If it does not rain tomorrow, we will go swimming.",Kung mai mag uran sa aga mapunta kami para maglangoy.,,APPROVED
+S1425,,Compound and complex sentences,test,The children were so excited that they woke up early.,Sobrang excited ang mga bata kaya maaga sila nagmata.,,APPROVED
+S1426,,Compound and complex sentences,train,My aunt sent us clothes and food from abroad.,Nagpadara sa amo ang tiyaon ko ning mga bado buda pagkaon hari sa ibang bansa.,,APPROVED
+S1427,,Compound and complex sentences,train,I could not answer because I did not study last night.,Mai ako nakasimbag ta mai ako nag adar kagabi.,,APPROVED
+S1428,,Compound and complex sentences,val,The fishermen stayed home because the waves were too big.,Nagstay mona sa baray ang mga parabanwit ta kagsarig ang mga lungso.,,APPROVED
+S1429,,Compound and complex sentences,train,"When I grow up, I want to be a nurse.",Kapag masarig na ako gusto ko maging nurse.,,APPROVED
+S1430,,Compound and complex sentences,train,Our neighbor lent us his ladder so we could fix the roof.,Pinasubri kami ning kataning namong baray ning hagdan nila tanganing maayos yung bubong.,,APPROVED
+S1431,,Compound and complex sentences,train,"After dinner, my father usually listens to the news on the radio.",Pagkatapos manghapon perming gadungog ang ama ko ning balita sa radyo.,,APPROVED
+S1432,,Compound and complex sentences,train,The barangay captain asked everyone to clean up to prevent dengue.,Nakihuron sa among gabos yung kapitan na maglinig tanganing maiwasan ang dengue sa among barangay.,,APPROVED
+S1433,,Compound and complex sentences,train,"Even though she was tired, my mother still cooked dinner for us.",Maski pagar na ang ina ko nagluto paman syempre siya ning hapunan para sa amo.,,APPROVED
+S1434,,Compound and complex sentences,train,My friends and I walked along the beach until sunset.,Nagpanaw kami ning mga barkada ko sa baybayon hanggang paglubog ning ardaw.,,APPROVED
+S1435,,Compound and complex sentences,test,"If you see Juan, tell him that I am looking for him.",Kung makita mo si Juan taraman mo sakiya na igahanap ko siya.,,APPROVED
+S1436,,Compound and complex sentences,train,The students cleaned their classroom because the principal will visit.,Naglinig ang mga estudyante sa eskwelahan sakilang classroom ta mabisita ang principal.,,APPROVED
+S1437,,Compound and complex sentences,train,We left early because the first trip to Virac leaves at five.,Maaga kami naghari ta alas singko gahari yung inot na biyahe papuntang virac.,,APPROVED
+S1438,,Compound and complex sentences,val,My sister cried when she found out her doll was broken.,Nagiyak ang pugto kung babaye na naaraman niya na uyag yung kiyang manika.,,APPROVED
+S1439,,Compound and complex sentences,test,The new bridge helps farmers bring their vegetables to town.,Nakatabang ang bagong tulay para sa parauma ta mas madari nang madara ang mga gulay sa kilang lugar.,,APPROVED
+S1440,,Compound and complex sentences,test,"Because he had no umbrella, he got wet on his way home.",Dahil mai siyang payong nalabo siya habang gaparibod siya sakila.,,APPROVED
+S1441,,Compound and complex sentences,train,My parents saved money for years to build their own house.,Nagtipid buda nagipon ning kwarta ang mga magurang ko para makapatindog ning sadili nilang baray.,,CORRECTED
+S1442,,Compound and complex sentences,train,The tricycle driver helped the old woman carry her heavy bags.,Tinabangan ning tricycle driver yung gurang na babaye pagbuhat ning mga magubat na bag.,,APPROVED
+S1443,,Compound and complex sentences,train,"When the bell rang, the students ran out to buy snacks.",Nagtunog ang kampana nagdaragan paluwas ang mga estudyante para magbakar ning meryinda.,,APPROVED
+S1444,,Compound and complex sentences,test,We planted coconut trees along the road for more shade.,Nagtinaman kami ning mga puno ning lubi sa kataning ning tinampo para magkadakor ning lilom.,,APPROVED
+S1445,,Compound and complex sentences,train,I asked my teacher to explain again because I was confused.,Hiningunay ko yung maestra ko na ipaliwanag utro ta namumurong ako.,,APPROVED
+S1446,,Compound and complex sentences,train,Maria stayed in our town instead of working in the city.,Nagstay sa among baray si Maria sa among banwa imbes na magtrabaho sa siyudad.,,APPROVED
+S1447,,Compound and complex sentences,train,The baby fell asleep after his mother sang to him.,Nagkaturog ang bata pagkatapos siyang kantahan ning kiyang ina.,,APPROVED
+S1448,,Compound and complex sentences,train,"During the rainy season, we keep extra food and water at home.",Panahon na tag uran igatago namo yung mga ekstrang pagkaon buda tubig sa baray.,,APPROVED
+S1449,,Compound and complex sentences,val,My cousin from Pandan will visit us next week with his family.,Bibisitahon ko yung pinsan ko hari sa pandan kaibahan ang kiyang pamilya sa sunod na semana.,,APPROVED
+S1450,,Compound and complex sentences,train,"Since the store was closed, I had to walk to the market.",Dahil sarado ang tindahan kaipuhan kong magpanaw papunta sa saod.,,APPROVED
+S1451,,Compound and complex sentences,test,"The firefighters came quickly, so nobody was hurt in the fire.",Madaring nakaabot ang mga bumbero kaya maing nahapdosan sa sunog.,,APPROVED
+S1452,,Compound and complex sentences,train,"If we leave now, we can still catch the last jeepney.",Kung mahari kita ninto maabutan pa nato ang namurhing jeep.,,APPROVED
+S1453,,Compound and complex sentences,train,My grandfather still remembers everyone who lived on our street.,Naalala pa man ning lolo ko ang gabos na nakaistar sa among kalye.,,APPROVED
+S1454,,Compound and complex sentences,train,The rain was so heavy that water came inside our house.,Sobrang kusog ning uran kaya nagloog ang tubig sa among baray.,,APPROVED
+S1455,,Compound and complex sentences,train,Do not swim in the river because the current is strong.,Mai kamo maglangoy sa sarog ta makusog ang tubig.,,APPROVED
+S1456,,Compound and complex sentences,val,"Pedro fixed our neighbor's motorcycle, so they gave him fresh fish.",Inayos ni Pedro ang motorsiklo ning among kataning baray kaya tinawan siya ning sariwang isda.,,APPROVED
+S1457,,Compound and complex sentences,train,"Although our house is small, we are happy as a family.",Maski kadigi ang among baray maugma kami bilang sadong pamilya.,,APPROVED
+S1458,,Compound and complex sentences,train,"After Sunday mass, we eat lunch at my grandmother's house.",Pagkatapos ning misa kada simba nanghahapon kami sa baray ning lola ko.,,APPROVED
+S1459,,Compound and complex sentences,train,The nurse said visitors can stay only until eight o'clock.,Sabi ning nurse na hanggang alas-otso sana pwedeng magstay ang mga bisita.,,APPROVED
+S1460,,Compound and complex sentences,train,My mother was surprised that we had cleaned the whole house.,Nabigla ang ina ko nang maaraman niyang nilinigan namo ang bilog na baray.,,APPROVED
+S1461,,Compound and complex sentences,test,The fiesta was lively because many people came home from abroad.,Makusog ang selebrasyon ning pista ta kadakor taho ang maparibod hari sa ibang bansa.,,APPROVED
+S1462,,Compound and complex sentences,val,"When there is a typhoon, we move our animals uphill.",Kung ikan bagyo ililipat namo sa mataas lugar ang among mga alagang hayop.,,APPROVED
+S1463,,Compound and complex sentences,train,Ana borrowed my notes because she was absent during the lesson.,Sinubri ni Ana ang mga notes ko ta absent siya sa klase ninyo igaleksyon.,,APPROVED
+S1464,,Compound and complex sentences,train,I will text you the address so you will not get lost.,Ite-text ko sa imo ang address tanganing mai ka maligaw.,,APPROVED
+S1465,,Compound and complex sentences,test,The farmers are worried because it has not rained for months.,Gaalala ang mga parauma ta pilang buran nang mai gauran.,,APPROVED
+S1466,,Compound and complex sentences,train,My father taught me to fix fishing nets when I was ten.,Tinuruan ako ning ama ko magkumpuni ning mga lambat na pangisda ninyo ten anyos pa ako.,,APPROVED
+S1467,,Compound and complex sentences,train,"After the meeting, the officials gave rice to every family.",Pagkatapos ning meeting nagtao ning bagas ang mga opisyal sa ka da pamilya.,,CORRECTED
+S1468,,Compound and complex sentences,train,"If the boat trip is cancelled again, we will stay another night.",Kung makansela na naman ang biyahe ning bangka ma stay pa kami ning sado pang gabi.,,APPROVED
+S1469,,Compound and complex sentences,val,Our teacher reminded us to always respect our parents and elders.,Igapaalala sa amo ning among maestra na perming garangon ang mga magurang namo buda mas gurang.,,APPROVED
+S1470,,Compound and complex sentences,train,"Carlo wants a new phone, but he has not saved enough yet.",Gusto ni Carlo ning bagong cellphone pero mai pa nakatipon ning kuarta.,,APPROVED
+S1471,,Compound and complex sentences,train,"When we arrived at the beach, the sun was already setting.",Nang nakaabot kami sa baybayon papalubog na yung ardaw.,,APPROVED
+S1472,,Compound and complex sentences,train,My older sister checks my homework every night after her work.,Perming iga check ning pugto ko yung mga assignment ko kada gabi pagkatapos ning trabaho niya.,,CORRECTED
+S1473,,Compound and complex sentences,val,"The road to our barangay is rough, so the trip is long.",Mabato buda malubak ang daran sa among barangay kaya huray ang biyahe.,,APPROVED
+S1474,,Compound and complex sentences,train,"Because the water was cut off, we fetched water from the well.",Dahil nawaran kaming tubig nagkuha kami ning tubig hari sa balon.,,APPROVED
+S1475,,Compound and complex sentences,train,The children laughed loudly while splashing in the puddles outside.,Makusog ang guroan ning mga bata habang gatampisaw ning mga naipon na tubig sa luwas.,,APPROVED
+S1476,,Compound and complex sentences,train,Rosa has been selling vegetables at the market for ten years.,Sampurong taon nang gatinda ning mga gulay si Rosa sa saod.,,APPROVED
+S1477,,Compound and complex sentences,train,"I forgot my wallet, so my friend paid for my lunch.",Nahubon ko yung akong pitaka kaya yung barkada ko ang nagbayad para sa pangodtohan ko.,,APPROVED
+S1478,,Compound and complex sentences,train,We should prepare food and medicine before the typhoon arrives.,Dapat kitang maghanda ning pagkaon buda burong bago magabot yung bagyo.,,APPROVED
+S1479,,Compound and complex sentences,val,My grandmother cooks fish soup whenever her grandchildren come home.,Nagluluto ning sabaw na isda ang lola ko sa kada paribod ning mga apo niya.,,APPROVED
+S1480,,Compound and complex sentences,train,"The bus to Manila was full, so we waited for the next.",Puno na ang bus papuntang manila kaya mahurat kami sa masunod na bus.,,APPROVED
+S1481,,Compound and complex sentences,train,"Although he is old, my grandfather still goes to his farm daily.",Maski gurang na yung lolo ko gaparpunta pa man syempre siya sa uma kada ardaw.,,APPROVED
+S1482,,Compound and complex sentences,test,"The new teacher is patient, so all the students like her.",Matiyaga ang bagong maestro kaya gusto siya ning gabos na mga estudyante.,,APPROVED
+S1483,,Compound and complex sentences,train,"If you need anything while we are away, ask our neighbor.",Kung kan kang kaipuhan habang wara kami maghingunay ka sa kataning namong baray.,,APPROVED
+S1484,,Compound and complex sentences,val,We cleaned the church because the bishop will visit next Sunday.,Nilinigan namo ang simbahan ta mabisita si obispo sa sunod na simba.,,CORRECTED
+S1485,,Compound and complex sentences,train,My little brother sleeps with the light on because he is scared.,Nagkaturog ang kadigi kung pugto na nakabukas ang ilaw ta natatakot siya.,,CORRECTED
+S1486,,Compound and complex sentences,train,Our mango trees have many fruits because of the hot weather.,Kadakor ning bunga ang mga puno ning mangga dahil sa mainit na panahon.,,APPROVED
+S1487,,Compound and complex sentences,train,"When my mother is busy, my father cooks lunch for us.",Kung na abara ang ina ko ang ama ko ang galuto ning pangodtohan para sa amo.,,APPROVED
+S1488,,Compound and complex sentences,train,The students who passed will receive their certificates at the program.,Tatanggapon ning mga estudyanteng nakapasa ang kilang mga sertipiko sa programa.,,APPROVED
+S1489,,Compound and complex sentences,train,"I did not know you were sick, or I would have visited.",Mai ko aram na ikan siyang sakit kung aram ko sana binisita taka kotana.,,APPROVED
+S1490,,Compound and complex sentences,train,We pushed the jeepney because its engine stopped on the road.,Tinulak namo ang jeep ta nagtunong ang makina nito sa daran.,,APPROVED
+S1491,,Compound and complex sentences,train,"My friend invited me to her party, but I had to work.",Inimbitaran ako ning barkada ko sa kiyang party pero kaipuhan ko magtrabaho.,,APPROVED
+S1492,,Compound and complex sentences,train,"Every morning, the fish vendor passes by and shouts his prices.",Kada aga gaagi ang tindero ning isda buda makusog ang kagsing ning mga presyo.,,APPROVED
+S1493,,Compound and complex sentences,train,"Our school roof was damaged, so classes were held at the hall.",Nauyag ang bubong ning among eskwelahan kaya sa hall mona ginanap yung klase.,,APPROVED
+S1494,,Compound and complex sentences,test,"After many years abroad, my uncle finally came home for good.",Pagkatapos ning dakor na taon sa ibang bansa sa wakas nakaparibod na ang tiyo ko nang tuluyan.,,APPROVED
+S1495,,Compound and complex sentences,train,Make sure the windows are closed before you leave the house.,Siguraduhon nakasara ang mga bintawa bago ka maghari sa baray.,,APPROVED
+S1496,,Compound and complex sentences,val,The old woman near the church makes the best rice cakes.,Ang gurang na babaye na harani sa simbahan ang gagibo ning pinakamasiram na kakanin.,,APPROVED
+S1497,,Compound and complex sentences,val,"When the power came back, everyone cheered and turned on the television.",Nang nagbarik na ang kuryente nagugma ang gabos buda binuksan ang telebisyon.,,APPROVED
+S1498,,Compound and complex sentences,train,My parents say that nobody can take my education away from me.,Tinarman ning mga magurang ko na mai ning makakuha sa ako ning akong edukasyon.,,APPROVED
+S1499,,Compound and complex sentences,train,We missed the start of mass because our tricycle broke down.,Namurhi kami sa pagabot sa misa ta nauyagan ang among traysikel.,,APPROVED
+S1500,,Compound and complex sentences,val,Juan promised his mother that he would finish college next year.,Nangako si Juan sa kiyang ina matatapos niya ang kolehiyo sa sunod na taon.,,APPROVED

@@ -1,0 +1,17 @@
+category,train,val,test,total
+Common verbs and structures,63,14,13,90
+Compound and complex sentences,63,14,13,90
+Daily conversations,84,18,18,120
+Emotions and opinions,67,14,14,95
+Family and relationships,67,14,14,95
+Food and household,77,17,16,110
+Greetings and introductions,56,12,12,80
+Health and emergencies,70,15,15,100
+Local culture and community,67,14,14,95
+"Past, present, and future",105,24,21,150
+Questions and requests,77,17,16,110
+School and education,67,14,14,95
+Transportation and directions,67,14,14,95
+Weather and environment,59,13,13,85
+Work and occupations,63,14,13,90
+TOTAL,1052,228,220,1500

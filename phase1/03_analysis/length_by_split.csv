@@ -1,0 +1,13 @@
+language,split,sentences,mean_words,median_words,min_words,max_words
+English,train,1052,6.74,7,3,16
+Viracnon,train,1052,6.98,7,2,18
+English,val,228,6.54,7,3,12
+Viracnon,val,228,6.75,6,2,17
+English,test,220,6.5,6,3,12
+Viracnon,test,220,6.72,6,2,20
+English,all,1500,6.68,7,3,16
+Viracnon,all,1500,6.91,6,2,20
+Pandan,train,1052,6.92,6,1,17
+Pandan,val,228,6.73,6,2,16
+Pandan,test,220,6.51,5,1,18
+Pandan,all,1500,6.83,6,1,18
