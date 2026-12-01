@@ -2,7 +2,8 @@
 
 Translation between **English**, **Viracnon** (Southern Catanduanes Bikol) and **Pandan Bikol** (Northern Catanduanes Bikol),
 built by fine-tuning Meta's **NLLB-200-distilled-600M** with **LoRA** (parameter-efficient fine-tuning) on a new
-3,000-pair parallel corpus collected from native speakers, served through a **FastAPI** REST API and a **Bootstrap 5** web interface.
+3,000-pair parallel corpus collected from native speakers, served through a **FastAPI** REST API and a **Bootstrap 5** web interface, with an extra **Gradio** demo
+(also published as a public Hugging Face Space).
 
 **Team:** Mark Angelo T. Perlas · Ernesto J. Araojo Jr. · Mario T. Icaranom · Franz Adriel T. Castilla
 
@@ -14,8 +15,30 @@ built by fine-tuning Meta's **NLLB-200-distilled-600M** with **LoRA** (parameter
 ## Results
 
 <!-- RESULTS:START -->
-Results are produced by `evaluate.py` and saved in `results/` (`metrics_table.md`, `latency_table.md`,
-`training_log.csv`, `loss_curve.png`, `error_analysis_summary.md`).
+**Links:** LoRA adapter → [huggingface.co/GeekJabberwocky/bikol-nmt-lora](https://huggingface.co/GeekJabberwocky/bikol-nmt-lora) ·
+int8 web-app model → [huggingface.co/GeekJabberwocky/bikol-nmt-ct2-int8](https://huggingface.co/GeekJabberwocky/bikol-nmt-ct2-int8) ·
+code → [github.com/DaVinci010011/bikol-nmt](https://github.com/DaVinci010011/bikol-nmt)
+
+**Test split (220 sentences per direction), zero-shot NLLB-200 baseline vs our LoRA fine-tuned model**
+
+| Direction | BLEU base | BLEU fine-tuned | chrF++ base | chrF++ fine-tuned | TER base | TER fine-tuned |
+|---|---|---|---|---|---|---|
+| English → Viracnon | 4.70 | **14.73** | 28.57 | **39.87** | 97.16 | **73.61** |
+| Viracnon → English | 14.47 | **35.83** | 35.03 | **53.93** | 83.36 | **49.09** |
+| English → Pandan | 0.94 | **15.54** | 24.11 | **43.10** | 103.28 | **70.06** |
+| Pandan → English | 18.56 | **40.78** | 40.33 | **58.35** | 78.74 | **46.01** |
+| Viracnon → Pandan | 0.89 | **13.91** | 21.78 | **41.17** | 108.72 | **79.20** |
+| Pandan → Viracnon | 3.28 | **13.49** | 25.73 | **38.93** | 97.50 | **75.85** |
+| **Average** | 7.14 | **22.38** | 29.26 | **45.89** | 94.79 | **65.64** |
+
+BLEU and chrF++: higher is better; TER: lower is better. Fine-tuning improves every direction on every metric
+(average +15.2 BLEU, +16.6 chrF++, −29.2 TER).
+
+**Training:** 20 epochs on a Colab T4 (23 min); 2,359,296 trainable parameters (0.38% of 617M); best validation loss 2.078
+at epoch 17 (checkpoint kept); adapter 9.46 MB. See `results/loss_curve.png` and `results/training_log.csv`.
+
+**Latency (T4 GPU, PyTorch, beam 4, one sentence per call):** mean 226 ms (1–8 tokens: 172 ms; 17–24 tokens: 290 ms);
+full table in `results/latency_table.md`. Laptop CPU latency of the int8 web app: `results/api_latency_table.md`.
 <!-- RESULTS:END -->
 
 ## Repository structure
@@ -32,6 +55,8 @@ Results are produced by `evaluate.py` and saved in `results/` (`metrics_table.md
 | `error_analysis.py` | Picks 48 mistranslated test sentences and suggests OOV / affix / word-order categories (Task 4.3) |
 | `app/main.py` | FastAPI service: `POST /api/v1/translate`, feedback endpoints (Task 3.1) |
 | `app/static/index.html` | Bootstrap 5 side-by-side translator with copy buttons and *Report Inaccurate Translation* (Task 3.2) |
+| `app/gradio_ui.py` | The same translator built with Gradio, served at `/gradio` (same model and feedback database) |
+| `scripts/deploy_space.py` | Publishes the int8 model and the Gradio demo to Hugging Face (public live demo) |
 | `scripts/benchmark_api.py` | End-to-end latency of the running API |
 | `notebooks/Phase2_Train_Evaluate_Colab.ipynb` | Runs training, evaluation, error analysis and export on a free Colab T4 GPU |
 | `results/` | Metrics, predictions, loss curve, latency and error-analysis tables |
@@ -136,6 +161,17 @@ Web interface (`app/static/index.html`, Bootstrap 5 served locally): language dr
 input/output, copy-to-clipboard buttons, confidence and latency badges, Ctrl+Enter shortcut, and the report form.
 
 Measure live latency: `python scripts/benchmark_api.py` → `results/api_latency_table.md`.
+
+**Gradio version.** The same server also serves a Gradio interface at `http://127.0.0.1:8000/gradio`
+(`app/gradio_ui.py`), using the same model, API logic and SQLite feedback table. The Bootstrap page remains the main interface
+required by the project instructions; Gradio is an additional demo.
+
+**Run on any laptop without training.** `python scripts/download_model.py` downloads the trained int8 model and
+adapter from the Hugging Face Hub into `outputs/`; then start the app with `uvicorn app.main:app --port 8000`.
+
+**Temporary public link.** `python scripts/gradio_share.py` serves the Gradio demo at a public `https://….gradio.live`
+address (valid while the program runs, up to one week). `scripts/deploy_space.py` can publish a permanent Hugging Face
+Space, but Hugging Face now requires a paid plan for Gradio Spaces, so we use the share link instead.
 
 ## 7. Reproducibility
 

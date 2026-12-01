@@ -1,0 +1,5 @@
+{
+  "device": "cuda",
+  "split": "test",
+  "sentences": 220
+}

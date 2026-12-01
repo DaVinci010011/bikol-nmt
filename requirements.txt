@@ -10,7 +10,8 @@ sacrebleu==2.4.3
 ctranslate2==4.9.1
 pandas>=2.0
 matplotlib>=3.7
-fastapi==0.165.0
+fastapi==0.163.2
 uvicorn==0.55.0
 requests>=2.31
 huggingface_hub>=0.34
+gradio==5.50.0

@@ -1,0 +1,36 @@
+{
+  "base_model": "facebook/nllb-200-distilled-600M",
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "learning_rate": 0.0003,
+  "optimizer": "AdamW",
+  "scheduler": "linear decay with warmup",
+  "warmup_ratio": 0.06,
+  "epochs": 20,
+  "batch_size": 16,
+  "seed": 42,
+  "directions": [
+    "en-vir",
+    "vir-en",
+    "en-pan",
+    "pan-en",
+    "vir-pan",
+    "pan-vir"
+  ],
+  "train_examples": 6312,
+  "val_examples": 1368,
+  "trainable_params": 2359296,
+  "total_params": 617433088,
+  "trainable_percent": 0.382,
+  "best_epoch": 17,
+  "best_val_loss": 2.0775,
+  "final_train_loss": 1.4987,
+  "adapter_size_mb": 9.46,
+  "training_minutes": 23.3,
+  "gpu": "Tesla T4"
+}

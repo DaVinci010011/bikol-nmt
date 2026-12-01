@@ -1,0 +1,1321 @@
+model,direction,sentence_id,source,reference,hypothesis,sentence_chrf,confidence
+finetuned,en-vir,S0006,"Good evening, everyone.",Mayad na banggi saindo gabos.,"Madyag na banggi, tanan.",34.23,0.7056
+finetuned,en-vir,S0010,Nice to meet you.,Maugma akong mamidbidan taka.,Maugma na makilala kamo.,26.5,0.6092
+finetuned,en-vir,S0017,Thank you very much.,Mabalos ning grabi.,Maraming salamat.,16.29,0.552
+finetuned,en-vir,S0026,I am from Pandan.,Taga Pandan ako.,Asa Pandan ako.,73.7,0.84
+finetuned,en-vir,S0037,I am a college student in Virac.,Estudyante ako ning kolehiyo sa Virac.,Asa kolehiyo ako sa Virac.,47.86,0.7818
+finetuned,en-vir,S0059,"Have you already met my husband, Juan?","Namidbidan mo na su agom ko, juan?","Nakailaog ka na sa asawa ko, Juan?",21.3,0.5769
+finetuned,en-vir,S0061,How many brothers and sisters do you have?,Pila ang tugang mo?,Pila ang mga tugang mo?,78.09,0.7406
+finetuned,en-vir,S0063,Merry Christmas to you and your whole family!,Maligayang pasko saimo buda saindong pamilya!,Maugma na Pasko saimo buda saimong pamilya!,58.09,0.6824
+finetuned,en-vir,S0066,"Good morning, everyone, I am Ana, your new teacher.","Marhay na aldaw sa saindong gabos, Ako si Ana, bag'o nindo na guro.","Madyag na aga sa tanan, si Ana ako, ang bag-ong maestra ninyo.",22.96,0.6472
+finetuned,en-vir,S0071,Please write down your number so I can call you.,Paki surat na sana su number mo para maapudan taka.,Paki sulat daw tabi ang number mo para mabakal ako saimo.,42.34,0.436
+finetuned,en-vir,S0078,You are like a younger brother to me.,Bagi ka nang nakababatang tugang ko.,Para sako ikaw kasing tugang na tugang.,31.85,0.4891
+finetuned,en-vir,S0079,"Good afternoon, I am looking for the barangay captain.","Mayad na hapon, yahanap ko tabi si Kapitan.","Madyag na hapon, igahanap ko ang kapitan ning barangay.",43.85,0.5885
+finetuned,en-vir,S0090,"Of course, I can help.","Aw ta mag dai, iyo makatuwang ako.",Siyempre pwede ako magtabangan.,18.75,0.5327
+finetuned,en-vir,S0096,I am washing the clothes.,Nanlalaba baga ako ning mga bado.,Gahugas ako nin bado.,28.32,0.7667
+finetuned,en-vir,S0108,"Hurry up, we are late.","Darian mo na, huri na kita.","Magdagdag ka sana, late na kami.",15.81,0.5308
+finetuned,en-vir,S0116,Call Ana for dinner.,Apudon mo si Anna ta makaon na.,Mag apod ka ni Ana para sa pamanggihan.,14.03,0.6633
+finetuned,en-vir,S0137,"My phone has no more load, can I borrow yours?","Dai na nin load an phone ko, pwede makisubri nin saimo?","Dai na nagkarga ang selpon ko, pwede ko bayadan ang inyong selpon?",32.61,0.5016
+finetuned,en-vir,S0148,Our neighbor's dog kept barking the whole night.,Nagparatahol su ayam kang kataning mi bilog na banggi.,Gahiling su ayam kang kapitbahay nimi kasu banggi.,41.3,0.4726
+finetuned,en-vir,S0149,I will wait for you in front of the church.,Mahallat ako saimo sa inutan nin simbahan.,Maghuhulat ako saimo sa atubangan kan simbahan.,55.8,0.5945
+finetuned,en-vir,S0151,Why did you not answer my text message?,Ngata ta dai mo sinimbag su text message ko?,Ngata ta dai mo nasagot su text message ko?,74.27,0.5932
+finetuned,en-vir,S0156,Let us eat together at the canteen later.,Mara sabay ta magsiba abab-aban sa kantin.,Makaon kita magkita sa kantin.,33.13,0.4707
+finetuned,en-vir,S0166,Can you watch our store for a while?,Pwedeng pakibantayan muna ang tindahan mi saglit?,Pwede ka magbantay sa tindahan?,29.16,0.4633
+finetuned,en-vir,S0167,I will text you when I get home.,Ma text na sana ako saimo pag nakasampot na ako sa hallong.,Ma text ako saimo pag nag paribod ako.,38.37,0.665
+finetuned,en-vir,S0172,I heard that there will be a dance tonight.,Balita ko igwang pa bayle aban aban na banggi.,Nadangog ko na igwa nin sayawan ngunyan na banggi.,36.09,0.6783
+finetuned,en-vir,S0174,You should sleep early because you look tired.,Amayan mo dapat ang katulog mo ta baging pagall ka.,Dapat magkaturog ka ning aga ta mabari ka.,24.97,0.4546
+finetuned,en-vir,S0175,I am going to the barber to get a haircut.,Mapunta ako sa paguntingan ta mapagunting lamang.,Mapunta ako sa barber para mag cut hair.,33.35,0.7559
+finetuned,en-vir,S0185,I have been looking for my slippers all morning.,Kaso bagong aga pa akong hanap kaso tsinelas ko.,Naghanap ako nin tsinebo ko ngunyan na aga.,27.18,0.4856
+finetuned,en-vir,S0187,"It is raining hard, so let us just stay home.","Kusog kusog kang ulan, kaya uya sana kami sa halong.","Makusog ang uran, kaya mag stay kita sa halong.",41.12,0.6367
+finetuned,en-vir,S0195,Do you remember the man who carried our bags at the port?,Namidbidan mo pa su tawong nagbuhat kaso mga bag tah sa port?,Naalala mo su lalaki na nagdala ning mga bag mi sa port?,31.32,0.5377
+finetuned,en-vir,S0199,Let us save money because the fiesta is next week.,Magtipid na kita ning imo tah su fiesta sa masunod na semana na.,Magtipid na kita ta masunod ang pista sa sunod na semana.,56.85,0.602
+finetuned,en-vir,S0213,I am frying fish.,Gaprito ako ning sira.,Galuto ako nin sila.,36.23,0.7987
+finetuned,en-vir,S0214,He fried fish.,Nagluto siya ning sira.,Nagluto siya nin sila.,64.09,0.5586
+finetuned,en-vir,S0215,She will fry fish.,Siya maluto ning sira.,Ma fries siya ning sila.,27.9,0.4865
+finetuned,en-vir,S0249,I am drinking coffee.,Gainom ako nin kape.,Ga inom ako nin kape.,93.64,0.6855
+finetuned,en-vir,S0250,He drank coffee.,Nag-inom siya nin kape.,Nag inom siya nin kape.,80.99,0.8831
+finetuned,en-vir,S0251,She will drink coffee.,Mainom siya nin kape.,Makainom siya nin kape.,89.13,0.7028
+finetuned,en-vir,S0264,He is planting rice.,Gatanom siya ning paloy.,Ga tanom siya ning maluto.,63.12,0.7685
+finetuned,en-vir,S0265,She planted rice.,Nagtanom siya ning paroy.,Nagtinaman siya ning maluto.,40.47,0.7729
+finetuned,en-vir,S0266,They will plant rice.,Matanom sinda ning paroy.,Ma tanom sinda ning maluto.,63.12,0.7325
+finetuned,en-vir,S0291,She is watching television.,Gahiling siya ning tv.,Gabantay siya nin telebisyon.,28.36,0.6119
+finetuned,en-vir,S0292,They watched television.,Naghiling sinda ning tv.,Naghiling sinda nin telebisyon.,66.42,0.6761
+finetuned,en-vir,S0293,I will watch television.,Mahiling ako ning tv.,Makabantay ako nin telebisyon.,24.82,0.5755
+finetuned,en-vir,S0300,He is fetching water.,Gatabo siya ning tubig.,Gakuha siya nin tubig.,46.73,0.6257
+finetuned,en-vir,S0301,She fetched water.,Gatabo siya ning tubig.,Nagdara siya nin tubig.,45.67,0.7458
+finetuned,en-vir,S0302,They will fetch water.,Matabo sinda ning tubig.,Maabot sinda nin tubig.,52.68,0.6495
+finetuned,en-vir,S0315,She is making a list.,Nagibo siya nin listahan.,Ga list siya.,19.92,0.7114
+finetuned,en-vir,S0316,They made a list.,Naggibo sinda nin listahan.,Naggibo sinda nin list.,76.55,0.7794
+finetuned,en-vir,S0317,I will make a list.,Magibo ako nin listahan.,Makiabot ako nin lista.,50.58,0.5534
+finetuned,en-vir,S0318,They are making tea.,Gatimpla sinda nin tsaa.,Galuto sinda nin kape.,37.84,0.664
+finetuned,en-vir,S0319,I made tea.,Nagtimpla ako nin tsaa.,Nagluto ako nin kape.,32.54,0.6718
+finetuned,en-vir,S0320,He will make tea.,Matimpla siya nin tsaa.,Siya ang maluto nin kape.,18.76,0.5364
+finetuned,en-vir,S0351,This is my mother.,Ini si mama ko.,Ina ko ini.,20.12,0.4781
+finetuned,en-vir,S0355,He is my younger brother.,Nguhod ko syang lalaking tugang.,Siya ang tugang kong tugang.,33.62,0.6599
+finetuned,en-vir,S0357,Where is your father?,Asain si papa mo?,Ahin ang ama mo?,23.46,0.6579
+finetuned,en-vir,S0360,My parents are strict.,Strikto ang magulang ko.,Stigtigtig ang mga magurang ko.,37.71,0.5548
+finetuned,en-vir,S0364,Are you married?,Nag agom ka na?,Nagkasal ka?,19.91,0.6052
+finetuned,en-vir,S0369,Juan is my godfather.,Ninong ko si Juan.,Si Juan ang apod ko.,27.56,0.5987
+finetuned,en-vir,S0400,My best friend and I have known each other since childhood.,Ang barkada ko bisto ko na an puon araki pa kami.,Nagkakilala kami nin kamag-anak ko sa pagka bata.,18.76,0.4082
+finetuned,en-vir,S0405,My mother taught me how to sew.,Su mama ko ang nagtutulo sako mag tahi.,Inaturuan ako ning ina ko mag sugay.,22.65,0.4584
+finetuned,en-vir,S0407,My sister is the eldest among us.,Su tugang kong babayi an pinaka matua samuya.,Ang tugang ko ang tugang na babayi.,28.84,0.6268
+finetuned,en-vir,S0417,Your brother looks just like your father.,Kapandok ning ama mo su tugang mo na lalaki.,Ang tugang mo pareho sa ama mo.,32.32,0.5396
+finetuned,en-vir,S0422,"My father worked abroad, so my mother raised us alone.","Su ama ko nagtrabaho sa abroad, kaya su ina ko pinadakura ako ning solo sana.",Asa abroad nagtrabaho su ama ko kaya nagpadako kami mag-isa su ina ko.,45.83,0.5695
+finetuned,en-vir,S0437,Their father came home from Manila with gifts for everyone.,Nagparibod su ama ninda hari ning manila na may regalo para sa gabos.,Nagparibod an ama nimi sa Manila na may regalo para sa gabos.,65.56,0.571
+finetuned,en-vir,S0439,My husband watches the children while I sell fish at the market.,Su agom ko ang gabantay sa mga aki habang gatinda ako ning sila sa saod.,Ang asawa ko gabantay sa mga aki habang gabenta ako ning sila sa saod.,71.41,0.6366
+finetuned,en-vir,S0442,"My parents are getting old, so I will take care of them.","Ga gurang na ang mga magurang ko, kaya i alagaan ko sinda.","Ang mga magurang ko gaedad na, kaya ako ang maasikaso sa ila.",44.35,0.5516
+finetuned,en-vir,S0458,Read the book aloud.,Kusugan mo pagbasahi.,Basahon mo ang libro nin malakas.,20.35,0.5394
+finetuned,en-vir,S0461,English is my favorite subject.,Ang paborito ko na Asignatura ay Ingles.,Ang Ingles ang paborito kong subject.,43.58,0.7755
+finetuned,en-vir,S0474,The library is closed.,Sarado su library.,Sarado ang library.,61.21,0.7187
+finetuned,en-vir,S0480,My bag is too heavy.,Kaginabat ning bag ko.,Su bag ko masyado mag abot.,25.96,0.3801
+finetuned,en-vir,S0481,Ana got perfect scores.,Naka perfect score si Ana.,Perpekto ang score ni Ana.,32.13,0.6775
+finetuned,en-vir,S0482,The students are noisy.,Malibok su mga studyante.,Makusog an mga estudyante.,40.66,0.4851
+finetuned,en-vir,S0483,"Line up outside, children.",Linya kamo sa luwas mga aki.,"Maghibo kamo sa luwas, mga aki.",65.06,0.6388
+finetuned,en-vir,S0485,Juan is always late.,Late permi si Juan.,Pirmi na late si Juan.,46.22,0.6202
+finetuned,en-vir,S0499,We practiced our dance for the school program.,Nag praktis kami ning sayaw para sa programa sa eskwelahan.,Nagpraktis kami sa pag sayaw para sa programa sa eskwelahan.,82.52,0.6272
+finetuned,en-vir,S0502,I want to become a teacher someday.,Gusto ko maging maestra pag abot ning panahon.,Gusto ko mag maestra ning banggi.,43.63,0.5721
+finetuned,en-vir,S0507,Please do not run inside the classroom.,Dae tabi mag dalagan sa laog kan klase.,Dai kamo maglaog sa sulod nin klase.,28.94,0.4722
+finetuned,en-vir,S0523,The school canteen sells rice and viand.,Sa canteen gatinda ning maluto buda ulam.,Gabenta so maluto buda viand sa kantina ning eskwelahan.,36.8,0.6491
+finetuned,en-vir,S0527,Pedro will recite a poem during the program.,Matula si Pedro sa programa.,Si Pedro ma recitar nin balak sa programa.,51.84,0.5983
+finetuned,en-vir,S0530,We are learning how to use the computer.,Ga adal kami painano igamit ang kompyuter.,Ga adal kami pag gamit ning computer.,47.13,0.6372
+finetuned,en-vir,S0549,Do not waste food.,Dai ka magsayang ning pagkaon.,Dai ka magdala ning pagkaon.,67.56,0.4635
+finetuned,en-vir,S0554,Wash your hands first.,Maghugas ka muna nin kamot.,Maghugas muna nin mga kamot.,63.66,0.66
+finetuned,en-vir,S0563,We ran out of sugar.,Naubos na so asukar.,Nagkabulos kami nin asukar.,37.25,0.534
+finetuned,en-vir,S0566,The flies are everywhere.,Ga kalat so mga dokumento.,Ang mga luwas an gabos na lugar.,12.81,0.3765
+finetuned,en-vir,S0573,"Mop the floor, please.",Limpyahan mo na so salog.,Paki limpya ang salog.,33.11,0.5136
+finetuned,en-vir,S0578,Buy some eggs.,Bakal ka ning sugok.,Mabakal ka nin mga itlog.,38.94,0.6856
+finetuned,en-vir,S0579,We have no more rice.,Dai na kami nin sobrang maluto.,Dai na kaming humay.,37.21,0.6298
+finetuned,en-vir,S0590,Is the rice cooked?,Luto na su maluto?,Luto na so maluto?,68.4,0.6668
+finetuned,en-vir,S0593,Please buy two kilos of rice at the store.,Magbakal ka ning duwang kilo na bagas sa tindahan.,Magbakar ka ning duwang kilo ning maluto sa tindahan.,68.0,0.7002
+finetuned,en-vir,S0609,We use firewood when we run out of gas.,Gagamit kami ning kahoy pag nauubusan kmi ning gasul.,Nagamit kami nin kahoy pag gagibo kami nin gasolina.,45.73,0.5491
+finetuned,en-vir,S0618,The rats are eating the rice in the sack.,Ang mga kino tiga kalaon ang paloy sa sako.,Ga kakanon ang mga banwa sa bag.,23.88,0.5091
+finetuned,en-vir,S0620,Please change the water in the drinking jar.,Paki palitan ang tubig sa pitsel.,Paki balihan tabi ang tubig sa tinuman.,44.32,0.3868
+finetuned,en-vir,S0635,I bought fresh crabs from the fisherman.,Nag bakal ako ning mga sariwa na an-it sa maninila.,Nagbakar ako nin bagas na mga karapa sa parasila.,31.14,0.4981
+finetuned,en-vir,S0640,The pot is too small for all this rice.,Kasinaday ning kahangan para sa bagas na uni.,Too small ang pot para sa bagas na ini.,40.01,0.4072
+finetuned,en-vir,S0641,We grow tomatoes and eggplants in our backyard.,Gapatubo kami nin kamatis buda talong sa rikod namo.,Nag tinaman kami nin mga tomates buda eggplants sa harong nimi.,30.59,0.621
+finetuned,en-vir,S0646,The ants got into the sugar again.,Nakalaog nanaman ang mga tanga sa asukar.,Naglaog na naman an mga bulong sa asukar.,53.5,0.4432
+finetuned,en-vir,S0654,Go straight ahead.,Diretso sana tabi.,Magdiretso ka.,25.09,0.3919
+finetuned,en-vir,S0655,"Stop here, please.","Uya na ako, tunong na tabi.",Mag halt ka uya.,8.53,0.5036
+finetuned,en-vir,S0673,We are lost.,Nalaog kita.,Nawara kami.,13.37,0.5952
+finetuned,en-vir,S0687,Is this seat taken?,Igwa na tabi nin gatukaw uya?,Nabari na yan?,12.73,0.3633
+finetuned,en-vir,S0691,The trip was long.,Halawig an biyahe.,Halayo ang biyahe.,46.14,0.5788
+finetuned,en-vir,S0693,Honk the horn.,Patanogon an sungay.,Ipon mo na so trumpeta.,12.71,0.3445
+finetuned,en-vir,S0706,There was a landslide on the road yesterday.,Kaso hapon nagguho so lupa sa tinampo kaso hapon.,Igwa nin landslide sa agihan kahapon.,16.73,0.5413
+finetuned,en-vir,S0707,Our house is the blue one near the bridge.,Su halong na kolor blue na halani sa tulay ang samong halong.,Ang halong mi ang biru harani sa tulay.,32.62,0.6221
+finetuned,en-vir,S0711,I get seasick whenever I ride a boat.,Nalibong ako pag gasakay nin barko.,Gahari ako ning maluto pag nagsakay ako sa bangka.,27.1,0.4508
+finetuned,en-vir,S0730,The tricycle can carry only four passengers.,Apat sanang pasahero ang kayang isakay ning tricycle.,Ang traysikel mag apat lamang nin apat na pasahero.,25.06,0.5722
+finetuned,en-vir,S0734,We should leave early to avoid the traffic.,Dapat maghari kitang amay nganing dae kita mamurhi.,Dapat maghari na kita para maiwasan ang trapiko.,34.96,0.6857
+finetuned,en-vir,S0739,The bridge was damaged by the typhoon.,Nauyag su tulay ning bagyo.,Na damaged ang tulay dahil sa bagyo.,33.63,0.5609
+finetuned,en-vir,S0741,We had to push the motorcycle up the hill.,Kaipo nita i turak su motor sa tukadon.,Kaipuhan ta magdala nin motorsiklo patong burol.,21.9,0.5251
+finetuned,en-vir,S0743,I will text you when I arrive at the terminal.,Ma text ako saimo pag abot ko ning terminal.,Ma text ako saimo pag nakaabot ako sa terminal.,66.52,0.7994
+finetuned,en-vir,S0748,It is going to rain.,Ma ulan yan.,Mapulan.,26.76,0.5869
+finetuned,en-vir,S0756,The sea is calm.,Kalmado ang dagat.,Kalma ang dagat.,67.56,0.6765
+finetuned,en-vir,S0758,The river is overflowing.,Ang sapa gaapaw.,Ang walog ga-bulugan.,17.46,0.2377
+finetuned,en-vir,S0762,It is very humid.,Napaka maaringahot.,Grabeng humid.,10.87,0.3493
+finetuned,en-vir,S0764,Did you see the lightning?,Nahiling mo su kidlat?,Nakita mo ang kilat?,21.73,0.5656
+finetuned,en-vir,S0779,The flood reached our knees.,Abot tuhod mi su baha.,Ang baha nag abot sa among mga lutong.,18.21,0.4645
+finetuned,en-vir,S0796,Our barangay cleans the beach every month.,Su barangay mi ga limpya sa baybayon kada bulan.,Ga limpya su barangay nimi sa baybayon kada bulan.,72.98,0.6198
+finetuned,en-vir,S0797,The rice fields were flooded after the heavy rain.,Ang mga palayan baha ta sa makusog na ulan.,Ang mga uma nin maluto pagkatapos nin grabeng uran.,24.45,0.5836
+finetuned,en-vir,S0802,The sea is too rough for swimming today.,And dagat ngunyan makusog.,Too kasar ang dagat para maglangoy ngunyan.,32.92,0.6521
+finetuned,en-vir,S0809,There are many mosquitoes during the rainy season.,Dakol nin lamok pag ga ulanon.,Dakol ang mga lamok sa panahon ning uran.,31.25,0.4449
+finetuned,en-vir,S0811,The children played in the rain this afternoon.,Yung mga aki nagkalawat sa uran ngunyan na hapon.,Nag-play an mga aki sa ulan ngunyan na hapon.,54.3,0.6646
+finetuned,en-vir,S0818,Strong winds knocked down the electric posts.,Ang makusog na hangin tinumba so poste.,Ang makusog na hangin nagbarog sa mga poste nin kuryente.,58.95,0.6278
+finetuned,en-vir,S0828,Pedro tied the boat so the waves would not take it.,Piggakod ni Pedro ang sainyang bangka tanganing dai madala ning alon.,Pinatipon ni Pedro su bangka para maiyak ning bangka.,29.38,0.4544
+finetuned,en-vir,S0834,I have a fever.,Kalinturado ako.,Mainit ako.,28.99,0.6126
+finetuned,en-vir,S0837,Call a doctor!,Mag apod ka nin doktor!,Mag apod ka sa doktor!,67.43,0.5716
+finetuned,en-vir,S0841,Where is the hospital?,Saen an ospital?,Sain ang ospital?,53.07,0.6069
+finetuned,en-vir,S0847,Are you feeling better?,Marinas na ba an pagmati mo?,Nagmahal ka na?,14.4,0.3821
+finetuned,en-vir,S0848,I feel much better now.,Marinas rinas naman an pagmati ko.,Mas maayos na ako ninto.,13.97,0.5295
+finetuned,en-vir,S0859,I cannot breathe well.,Di ako naka hangos.,Dai ako maghinga ning maayos.,23.83,0.3828
+finetuned,en-vir,S0866,He was bitten by a dog.,Nakagat siya ning ayam.,Sinugutan siya ning ayam.,64.95,0.4314
+finetuned,en-vir,S0872,I was stung by a bee.,Na tusok ako ning bubuyog.,Igwa ako nin inoy.,21.33,0.3692
+finetuned,en-vir,S0897,Everyone left the building when the fire alarm rang.,Naghali gabos ning gusali kang nag tanog ang fire alarm.,Naghari an gabos sa harong pag naggulo ang alarma.,26.83,0.5257
+finetuned,en-vir,S0900,My father stopped smoking because of his lungs.,Ang papa ko nag tungka na magsigarilyo tah dahil sainya baga.,Naghari na su ama ko nin pagsigari dahil sa lungsuran niya.,30.34,0.439
+finetuned,en-vir,S0910,I was vaccinated at the health center yesterday.,Nabakunahan ako sa health center kagahapon.,Nabakunahan ako kahapon sa health center.,74.2,0.6864
+finetuned,en-vir,S0912,Put a wet towel on his forehead for the fever.,Kanghan mo ning labong bimpo ang sainyang payo para mabawasan kalintura nya.,Ibutang mo an humog na towel sa forehead niya para sa demensia.,14.81,0.512
+finetuned,en-vir,S0920,My friend was bitten by a snake in the field.,Pig-kagat ning halas su barkada ko sa bukid.,Sinugutan ning halas su barkada ko sa uma.,62.74,0.4907
+finetuned,en-vir,S0921,The pharmacy near the market sells cheap medicine.,Barato ang bulong sa halani sa saod.,Ang pharmacy harani sa saod gatinda ning malusog na gamot.,31.54,0.5317
+finetuned,en-vir,S0930,Your wound will heal in a few days.,Maayad ka na sa sunod na aldaw.,Madaling na so sugat mo sa loob nin pira na araw.,23.13,0.4424
+finetuned,en-vir,S0933,He is a carpenter.,Karpentero sya.,Karpintero siya.,40.53,0.7675
+finetuned,en-vir,S0943,The work is hard.,Ung sakit kaso trabaho.,Masakit ang trabaho.,45.7,0.5145
+finetuned,en-vir,S0944,She sells fish.,Ga-tinda syang sila.,Nagbakar siya nin sila.,29.96,0.6549
+finetuned,en-vir,S0945,He is a tricycle driver.,Tricycle driver sya.,Tricycle driver siya.,77.36,0.6112
+finetuned,en-vir,S0948,I finished my work.,Tapos na ako ning gibuhon ko.,Natapos ko ang trabaho ko.,21.08,0.7049
+finetuned,en-vir,S0958,I work part-time.,Ga raket ako.,Part-time ako ga trabaho.,20.94,0.78
+finetuned,en-vir,S0960,She cuts hair.,Gagunting siya ning buhok.,Nag cut siya ning buhok.,64.73,0.605
+finetuned,en-vir,S0962,Rosa is a dressmaker.,Mananahi si Rosa.,Ga dressmaker si Rosa.,42.87,0.4843
+finetuned,en-vir,S0966,Work is finished for today.,Tapos na trabaho ko ngunyan na aldaw.,Natapos na ang trabaho ngunyan na aldaw.,69.59,0.7153
+finetuned,en-vir,S1004,She takes care of other people's children for a living.,Siya ang gaalaga ning mga aki kang ibang tawo bilang hanapbuhay.,Nag-atiman siya ning mga aki kang iba para sa pangubuhayan niya.,41.92,0.5121
+finetuned,en-vir,S1006,The government office is full of people today.,Puno ning mga tawo ang opisina kang gobyerno ngunyan na aydaw.,Puno nin mga tawo an opisina nin gobyerno ngunyan na aldaw.,62.97,0.6751
+finetuned,en-vir,S1017,The masons finished the wall before it rained.,Tinapos kaso mga mason Yung pader bago pa mag-ulan.,Ang mga masones natapos ang pader bago mag ulan.,43.65,0.668
+finetuned,en-vir,S1020,She saves part of her salary every month.,Tiga ipon niya Yung diit na parte ning sahod niya bulan bulan.,Nagtipon siya ning parte kang suweldo niya kada bulan.,30.48,0.5219
+finetuned,en-vir,S1026,Can you help me carry this?,Pedeng tuwangan mo ako pagbitbit kaini?,Pwede mo ako tabangan magdala ning ini?,31.39,0.5441
+finetuned,en-vir,S1031,How much is this?,Atig pila ini?,Pila daw ito?,13.07,0.4874
+finetuned,en-vir,S1035,Can you repeat that?,Pedeng utrohon mo ito?,Pwede mo ulit?,16.15,0.5884
+finetuned,en-vir,S1040,Please pass the salt.,Paabot daw ning asin.,Paki pasensya tabi so asin.,25.77,0.4418
+finetuned,en-vir,S1041,Where is the comfort room?,Sain ang cr?,Sain ang komportable na kwarto?,45.2,0.6231
+finetuned,en-vir,S1050,Please turn on the fan.,Ipalsok mo po ang electric fan.,Paki pakilos yung fan.,17.47,0.4113
+finetuned,en-vir,S1054,May I ask a question?,Pwede mag hapot?,Pwede ako magtanong?,29.07,0.6708
+finetuned,en-vir,S1059,Can you lend me money?,Pwede mag subri ning imo?,Pwede mo ako mabari ning pera?,36.35,0.4704
+finetuned,en-vir,S1060,Please wait for me outside.,Mag halat ka sa luwas sako.,Maghulat ka sa luwas.,56.65,0.5983
+finetuned,en-vir,S1077,Please tell your father that I am looking for him.,Pakitalam sa ama mo na yahanap ko siya.,Sabihan mo daw si ama mo na gahanap ako saimo.,34.84,0.5563
+finetuned,en-vir,S1078,What time does the last boat leave for Tabaco?,Ano oras mahari su huling bangka pa Tabaco?,Anong oras ang pamungot na bangka pa hari papuntang tabaco?,37.36,0.5512
+finetuned,en-vir,S1081,May I borrow your bicycle for a few hours?,Pwede ko masubri su bike mo pilang oras sana?,Pwede ako magsubri ning bike para sa mga oras?,30.57,0.582
+finetuned,en-vir,S1085,Please do not tell anyone about this yet.,Pwede dai mo muna ini italam sa iba?,Dai mo pa nataram ning asin sinong.,13.73,0.4129
+finetuned,en-vir,S1105,Do you think it will rain this afternoon?,Sa hiling mo maulan ngunyan na udto?,Saimo daw mag uran ngunyan na hapon?,37.01,0.6146
+finetuned,en-vir,S1113,"Ana, can you help me fold these clothes?","Ana, pwde mo tabi akong tuwangan pag tupi kang mga bado?","Ana, pwede mo ako tabangan magpago ning mga bado?",42.87,0.5654
+finetuned,en-vir,S1118,How did you know that I was here?,Pano mo naisihan na uya ako?,Paano mo naaram na uya ako?,56.71,0.6294
+finetuned,en-vir,S1154,I forgive you.,Yapatawad taka na.,Igwa ko saimo.,9.02,0.5891
+finetuned,en-vir,S1155,Thank you for your help.,Mabalos sa tuwang mo.,Mabalos sa buda saimo.,46.81,0.6533
+finetuned,en-vir,S1156,I am excited for tomorrow.,Excited ako para sa aga.,Excited ako sa aga.,66.93,0.6406
+finetuned,en-vir,S1157,Do not worry about me.,Dai mo ako alalahanon.,Dai ka mag-alala sa ako.,27.83,0.6072
+finetuned,en-vir,S1161,They are very noisy.,Kaniribok ninda.,Grabeng makulog sinda.,21.48,0.4447
+finetuned,en-vir,S1162,That is beautiful!,Kaginayon kaito!,Maginindot yan!,19.19,0.6898
+finetuned,en-vir,S1172,I am so grateful.,Mapasalamat ako marhay.,Nagpasalamat ako.,48.22,0.5011
+finetuned,en-vir,S1176,I was so scared during the typhoon last year.,Katinakot ko kasu nakaaging bagyo.,Takot ako pag nakaabot ang bagyo kaso nakaaging taon.,41.94,0.594
+finetuned,en-vir,S1181,We were very proud when she passed the board exam.,Proud kami ning grabi kang nakapasa siya sa board exam.,Ga proud kami pag nagpasa siya sa eksamin ning board.,43.37,0.659
+finetuned,en-vir,S1184,I believe that hard work always pays off.,Nanubod ako na an paghihigos pirming may bunga.,"Sa pagtapod ko, pirmi ang gabos ning makusog na trabaho.",22.95,0.4979
+finetuned,en-vir,S1195,It makes me happy to see my family together.,Nauugma ako ta nahiling ko na gailibahan ang salong pamilya.,Maugma ako pag makita ang pamilya ko magkasama.,30.25,0.6031
+finetuned,en-vir,S1210,The children were happy when it started to rain.,Nauugma so mga aki kang nagpoon mag-ulan.,Maugma an mga aki pag nag uran.,28.93,0.5905
+finetuned,en-vir,S1216,"I am tired, but I am happy with our work.","Ngalo ako, pero maugma ako sa satuyang trabaho.","Makapoy ako, pero maugma ako sa among trabaho.",68.27,0.5501
+finetuned,en-vir,S1221,They were scared when they heard the strange noise.,Nakatakot pag na ka tangog ako ning ibang tanog.,Natatakot sinda pag nadangog nila so kakailiman na rirog.,29.6,0.4434
+finetuned,en-vir,S1227,Let us go to church.,Mapunta kita sa simbahan.,Maka simbahan kita.,43.05,0.5104
+finetuned,en-vir,S1228,The mass starts at six.,Ang simba ma simula sa ala sais.,Ga start ang misa pag alas singko.,15.58,0.6484
+finetuned,en-vir,S1229,The band is playing.,Ang band ga kawat.,Ga kanta ang grupo.,16.02,0.4718
+finetuned,en-vir,S1236,"Merry Christmas, Lola!",Maligayang pasko lola!,"Madyag na Pasko, Lola!",22.01,0.6941
+finetuned,en-vir,S1240,We will visit the cemetery.,Ma punta kita sa sementeryo.,Mabisita kami sa lubid.,15.31,0.6791
+finetuned,en-vir,S1241,The chapel is very old.,Ang chapel luma na.,Kadinakuran na ang kapilya.,15.98,0.4269
+finetuned,en-vir,S1249,The wake is tonight.,Ngonyan na banggi ang lamay.,Ang pag-awa ngunyan na banggi.,46.25,0.4716
+finetuned,en-vir,S1261,Bring flowers to the cemetery.,Magdala ka nin burak sa kamposanto.,Magdala ka nin mga bulak sa lubid.,45.8,0.6917
+finetuned,en-vir,S1264,We share food with everyone.,Nagtatao kami nin pagkaon sa gabos.,Nag-ambit kami nin pagkaon sa gabos.,77.22,0.5599
+finetuned,en-vir,S1271,We visit the graves of our relatives on All Saints' Day.,Gabisita kami sa puntod nin samong pamilya kung aldaw nin mga gadan.,Nagbisita kami sa mga lubid kang mga kamag anak nimi sa Araw kang Santos.,29.88,0.5928
+finetuned,en-vir,S1299,The young people perform a folk dance during the program.,Nag sayaw ning folk dance ang mga aki sa programa.,Nag perform an mga kabataan nin mga folk dance sa programa.,47.66,0.5233
+finetuned,en-vir,S1311,The town plaza is full of food stalls tonight.,Puno nin mga tindahan nin mga pagkaon ang plaza ngunyan na banggi.,Ang plaza nin banwa puno nin mga food stalls ngunyan na banggi.,51.98,0.7402
+finetuned,en-vir,S1315,The barangay will hold an election next month.,Magkakaigwa nin eleksyon sa maabot na bullan an barangay.,Ma igwa nin eleksyon an barangay sa masunod na bulan.,56.25,0.7015
+finetuned,en-vir,S1319,Our dialect is different from the one spoken in Naga.,Iba an samong diyalekto na tigatallam kaysa sa Naga.,Diwa ang dialekto mi sa nagamit sa Naga.,30.51,0.41
+finetuned,en-vir,S1324,He cannot come today.,Dai siya makapunta ngunyan na aldaw.,Dai siya makaabot ngunyan na aldaw.,75.17,0.7723
+finetuned,en-vir,S1327,I have two dogs.,Igwa ako nin duwang ayam.,Igwang ayam ko.,35.83,0.6634
+finetuned,en-vir,S1341,It is mine.,Sakuya ini.,Ako na yan.,13.05,0.4052
+finetuned,en-vir,S1342,That is theirs.,Sainda an.,Iya su mga ini.,14.76,0.4269
+finetuned,en-vir,S1349,I almost fell.,Mayabos akong mahullog.,Halos ako natumba.,23.24,0.5432
+finetuned,en-vir,S1375,I have been waiting here for one hour.,Nagparahalat ako uya ning sarong oras.,Asa isa na oras na gahulat ako uya.,35.57,0.5754
+finetuned,en-vir,S1378,I will call you as soon as I get home.,I apudan taka pag naka abot ako ning halong.,"Pagaribod ko na sana, apod ka na sana.",13.5,0.3794
+finetuned,en-vir,S1385,"The more you practice, the better you become.","Kung mas pirmi ka ga ensayo, mas lalo ka nagiging marhay.","Kung mas mag adal ka, mas matalino ka.",28.32,0.4542
+finetuned,en-vir,S1390,She told me that she would come tomorrow.,Pigtalman niya ako na mapunta siya saaga.,Tinarman niya ako na mabalik siya saaga.,62.51,0.5763
+finetuned,en-vir,S1399,I did not go because I was sick.,Dai ako nagpunta ta may hilang ako.,Dai ako naghari ta masakit ako.,42.06,0.7039
+finetuned,en-vir,S1401,"Although it was raining, they still played outside.","Maski gaulan, nagkawat pa rin sila sa luwas.","Maski nag uran, nagsugal pa sinda sa luwas.",42.25,0.6789
+finetuned,en-vir,S1403,Carlo is as tall as his father.,Kasing halangkaw ni carlo ang ama niya.,Matarig si Carlo sama kang ama niya.,37.67,0.4146
+finetuned,en-vir,S1410,I am used to waking up early.,Sayang akong agap mag mata.,Naing ako magmata ning aga.,37.73,0.484
+finetuned,en-vir,S1412,"Because the road was flooded, we walked the long way.",Sa halabang dalan kami nag agi ta binaha yu kalsada.,"Dahil may tubig ang agihan, halayo kaming naglaog.",20.73,0.4517
+finetuned,en-vir,S1419,"My brother wants to study in Manila, but our parents disagree.","Gusto ning tugang ko na mag adal sa manila, pero dai nagtugot ang magulang mi.","Gusto mag adal ang sakuyang tugang sa Manila, pero dai gayon su mga magurang nimi.",46.94,0.6338
+finetuned,en-vir,S1421,The doctor said my grandfather needs to rest and avoid salt.,"Sabi ning doctor, kaipuhan ni Lolo ning pahingalo tas iwasan ang asin.","Sabi ning doktor, kaipuhan mag pahuway an sakuyang lolo buda maiwasan ang asin.",51.8,0.6176
+finetuned,en-vir,S1425,The children were so excited that they woke up early.,"Sa sobrang excited ning mga bata, nagmata pati silang agap.",Ang mga aki sobrang excited kaya aga na sinda.,34.69,0.3687
+finetuned,en-vir,S1435,"If you see Juan, tell him that I am looking for him.","Pag nahiling mo si Juan, italam mo na yahanap ko siya.","Pag makita mo si Juan, sabihin mo saimo na igahanap ko saimo.",44.6,0.5865
+finetuned,en-vir,S1439,The new bridge helps farmers bring their vegetables to town.,Nakatabang an bagong tulay sa mga parauma tanganing madara an saindang mga gulay sa banwaan.,Ang bag-ong tulay nagtarabangan kan mga parauma magdala ning mga gulay sa banwa.,48.52,0.6478
+finetuned,en-vir,S1440,"Because he had no umbrella, he got wet on his way home.",Nalabo siya pagparibod tah dai siya dara na payong.,"Dahil dai siya ning payong, nagbakar siya pag paparibod.",45.39,0.5131
+finetuned,en-vir,S1444,We planted coconut trees along the road for more shade.,Nagtanom kami nin mga niyog sa gilid kan tinampo tanganing magkaigwa nin mas dakol na lindong.,Nagtanom kami nin mga puno nin manok sa gilid nin kalsada para sa mas dakol na alom.,47.57,0.4861
+finetuned,en-vir,S1451,"The firefighters came quickly, so nobody was hurt in the fire.",Kapinaspas mag abot ning bumbero kaya dai man ning nakulgan kang igwang sulo.,"Nagkaabot an mga firefighters ning madari, kaya maibahan sa apoy an gabos.",19.68,0.4232
+finetuned,en-vir,S1461,The fiesta was lively because many people came home from abroad.,Ang fiesta ay buhay na buhay ta dakol na tawo ang nagparibod haring ibang bansa.,Madasig ang pista ta dakol na tawo ang nag-ari sa abroad.,36.63,0.569
+finetuned,en-vir,S1465,The farmers are worried because it has not rained for months.,Ang mga gaani ay nagamo ta dai pa nag ulan ulan ngonyan na bulan.,Ang mga parauma ga alaga ta dai nag ulan nin mga bulan.,41.98,0.4594
+finetuned,en-vir,S1482,"The new teacher is patient, so all the students like her.","Ang maestra ay mapasensiya, kaya gusto siya ning gabos na estudyante.","Patience ang bag-ong maestra, kaya gusto siya ning mga estudyante.",58.96,0.6009
+finetuned,en-vir,S1494,"After many years abroad, my uncle finally came home for good.","Pagkatapos nin dakol na taon sa abroad, nagparibod na man sa wakas an sakuyang tiyo para mag istar na digdi.","Pagkatapos ning mga taon sa abroad, ang tiyo ko ay naghari para sa tanan.",38.66,0.5746
+finetuned,vir-en,S0006,Mayad na banggi saindo gabos.,"Good evening, everyone.",Good evening everyone.,77.77,0.712
+finetuned,vir-en,S0010,Maugma akong mamidbidan taka.,Nice to meet you.,I am happy to welcome you.,26.93,0.8768
+finetuned,vir-en,S0017,Mabalos ning grabi.,Thank you very much.,There will be heavy rain.,10.91,0.5301
+finetuned,vir-en,S0026,Taga Pandan ako.,I am from Pandan.,I am from Pandan.,100.0,0.9654
+finetuned,vir-en,S0037,Estudyante ako ning kolehiyo sa Virac.,I am a college student in Virac.,I am a college student in Virac.,100.0,0.9649
+finetuned,vir-en,S0059,"Namidbidan mo na su agom ko, juan?","Have you already met my husband, Juan?","Did you kiss my grandmother, Juan?",28.45,0.6229
+finetuned,vir-en,S0061,Pila ang tugang mo?,How many brothers and sisters do you have?,How many are your siblings?,24.14,0.8401
+finetuned,vir-en,S0063,Maligayang pasko saimo buda saindong pamilya!,Merry Christmas to you and your whole family!,Happy Christmas to you and your family!,69.89,0.9479
+finetuned,vir-en,S0066,"Marhay na aldaw sa saindong gabos, Ako si Ana, bag'o nindo na guro.","Good morning, everyone, I am Ana, your new teacher.","Happy birthday to you all, I am Ana, our new teacher.",47.64,0.74
+finetuned,vir-en,S0071,Paki surat na sana su number mo para maapudan taka.,Please write down your number so I can call you.,Please write your number to forgive me.,43.41,0.7744
+finetuned,vir-en,S0078,Bagi ka nang nakababatang tugang ko.,You are like a younger brother to me.,You are very proud of my younger brother.,51.07,0.5882
+finetuned,vir-en,S0079,"Mayad na hapon, yahanap ko tabi si Kapitan.","Good afternoon, I am looking for the barangay captain.","Good afternoon, I will look for the captain.",57.2,0.8628
+finetuned,vir-en,S0090,"Aw ta mag dai, iyo makatuwang ako.","Of course, I can help.","If you don't mind, I can help you.",44.83,0.764
+finetuned,vir-en,S0096,Nanlalaba baga ako ning mga bado.,I am washing the clothes.,I was sweating clothes.,41.03,0.6308
+finetuned,vir-en,S0108,"Darian mo na, huri na kita.","Hurry up, we are late.","Come on, let's go.",7.99,0.5652
+finetuned,vir-en,S0116,Apudon mo si Anna ta makaon na.,Call Ana for dinner.,"Please help Anna, the food is ready.",14.44,0.7171
+finetuned,vir-en,S0137,"Dai na nin load an phone ko, pwede makisubri nin saimo?","My phone has no more load, can I borrow yours?","My phone is not loaded anymore, can I borrow your phone?",56.09,0.786
+finetuned,vir-en,S0148,Nagparatahol su ayam kang kataning mi bilog na banggi.,Our neighbor's dog kept barking the whole night.,The dog barked at my grandfather last night.,22.97,0.6413
+finetuned,vir-en,S0149,Mahallat ako saimo sa inutan nin simbahan.,I will wait for you in front of the church.,I love you at the church entrance.,29.79,0.7162
+finetuned,vir-en,S0151,Ngata ta dai mo sinimbag su text message ko?,Why did you not answer my text message?,Why did you not reply to my text message?,73.51,0.841
+finetuned,vir-en,S0156,Mara sabay ta magsiba abab-aban sa kantin.,Let us eat together at the canteen later.,Let us sit together at the canteen.,68.07,0.5759
+finetuned,vir-en,S0166,Pwedeng pakibantayan muna ang tindahan mi saglit?,Can you watch our store for a while?,Can you check out our store first?,42.24,0.631
+finetuned,vir-en,S0167,Ma text na sana ako saimo pag nakasampot na ako sa hallong.,I will text you when I get home.,I will text you when I get home.,100.0,0.7786
+finetuned,vir-en,S0172,Balita ko igwang pa bayle aban aban na banggi.,I heard that there will be a dance tonight.,I heard some noise last night.,25.3,0.5908
+finetuned,vir-en,S0174,Amayan mo dapat ang katulog mo ta baging pagall ka.,You should sleep early because you look tired.,Make sure you sleep well because you are tired.,42.01,0.5306
+finetuned,vir-en,S0175,Mapunta ako sa paguntingan ta mapagunting lamang.,I am going to the barber to get a haircut.,I will go to the market because it will be small.,19.86,0.6842
+finetuned,vir-en,S0185,Kaso bagong aga pa akong hanap kaso tsinelas ko.,I have been looking for my slippers all morning.,I am still looking for my snacks this morning.,46.93,0.6201
+finetuned,vir-en,S0187,"Kusog kusog kang ulan, kaya uya sana kami sa halong.","It is raining hard, so let us just stay home.","The rain was heavy, so we stayed here.",17.54,0.6888
+finetuned,vir-en,S0195,Namidbidan mo pa su tawong nagbuhat kaso mga bag tah sa port?,Do you remember the man who carried our bags at the port?,Did you call the man who made the bags at the port?,50.88,0.7453
+finetuned,vir-en,S0199,Magtipid na kita ning imo tah su fiesta sa masunod na semana na.,Let us save money because the fiesta is next week.,Let us share our food because the fiesta is next week.,73.05,0.6817
+finetuned,vir-en,S0213,Gaprito ako ning sira.,I am frying fish.,I am fetching fish.,59.49,0.7602
+finetuned,vir-en,S0214,Nagluto siya ning sira.,He fried fish.,She cooked fish.,44.29,0.8677
+finetuned,vir-en,S0215,Siya maluto ning sira.,She will fry fish.,He will cook the fish.,38.35,0.8126
+finetuned,vir-en,S0249,Gainom ako nin kape.,I am drinking coffee.,I am drinking coffee.,100.0,0.9518
+finetuned,vir-en,S0250,Nag-inom siya nin kape.,He drank coffee.,She drank coffee.,84.86,0.8873
+finetuned,vir-en,S0251,Mainom siya nin kape.,She will drink coffee.,She will drink coffee.,100.0,0.8335
+finetuned,vir-en,S0264,Gatanom siya ning paloy.,He is planting rice.,He is planting rice.,100.0,0.7284
+finetuned,vir-en,S0265,Nagtanom siya ning paroy.,She planted rice.,He planted rice.,81.53,0.7156
+finetuned,vir-en,S0266,Matanom sinda ning paroy.,They will plant rice.,They will plant rice.,100.0,0.7693
+finetuned,vir-en,S0291,Gahiling siya ning tv.,She is watching television.,She is watching TV.,56.45,0.8552
+finetuned,vir-en,S0292,Naghiling sinda ning tv.,They watched television.,They watched TV.,49.76,0.7836
+finetuned,vir-en,S0293,Mahiling ako ning tv.,I will watch television.,I will watch TV.,50.2,0.8988
+finetuned,vir-en,S0300,Gatabo siya ning tubig.,He is fetching water.,He is boiling water.,55.04,0.8764
+finetuned,vir-en,S0301,Gatabo siya ning tubig.,She fetched water.,He is boiling water.,28.94,0.8764
+finetuned,vir-en,S0302,Matabo sinda ning tubig.,They will fetch water.,They will boil water.,56.45,0.8179
+finetuned,vir-en,S0315,Nagibo siya nin listahan.,She is making a list.,He made a list.,33.43,0.8602
+finetuned,vir-en,S0316,Naggibo sinda nin listahan.,They made a list.,They made a list.,100.0,0.9634
+finetuned,vir-en,S0317,Magibo ako nin listahan.,I will make a list.,I will make a list.,100.0,0.9566
+finetuned,vir-en,S0318,Gatimpla sinda nin tsaa.,They are making tea.,They are pouring tea.,60.74,0.8195
+finetuned,vir-en,S0319,Nagtimpla ako nin tsaa.,I made tea.,I made tea.,100.0,0.8898
+finetuned,vir-en,S0320,Matimpla siya nin tsaa.,He will make tea.,He will make tea.,100.0,0.7628
+finetuned,vir-en,S0351,Ini si mama ko.,This is my mother.,This is my mother.,100.0,0.9796
+finetuned,vir-en,S0355,Nguhod ko syang lalaking tugang.,He is my younger brother.,I borrowed his older brother.,38.38,0.652
+finetuned,vir-en,S0357,Asain si papa mo?,Where is your father?,Where is your father?,100.0,0.9803
+finetuned,vir-en,S0360,Strikto ang magulang ko.,My parents are strict.,My parents are strict.,100.0,0.9594
+finetuned,vir-en,S0364,Nag agom ka na?,Are you married?,Are you angry now?,36.79,0.5591
+finetuned,vir-en,S0369,Ninong ko si Juan.,Juan is my godfather.,Juan is my grandfather.,71.79,0.9471
+finetuned,vir-en,S0400,Ang barkada ko bisto ko na an puon araki pa kami.,My best friend and I have known each other since childhood.,My friend is visiting me when we were still young.,17.42,0.7301
+finetuned,vir-en,S0405,Su mama ko ang nagtutulo sako mag tahi.,My mother taught me how to sew.,My mother taught me how to be polite.,79.29,0.7078
+finetuned,vir-en,S0407,Su tugang kong babayi an pinaka matua samuya.,My sister is the eldest among us.,My sister is the oldest of us.,60.17,0.7553
+finetuned,vir-en,S0417,Kapandok ning ama mo su tugang mo na lalaki.,Your brother looks just like your father.,Your father is very close to your brother.,47.73,0.7011
+finetuned,vir-en,S0422,"Su ama ko nagtrabaho sa abroad, kaya su ina ko pinadakura ako ning solo sana.","My father worked abroad, so my mother raised us alone.","My father works abroad, so my mother left me alone.",66.27,0.862
+finetuned,vir-en,S0437,Nagparibod su ama ninda hari ning manila na may regalo para sa gabos.,Their father came home from Manila with gifts for everyone.,Their grandfather came to Manila with gifts for everyone.,70.63,0.812
+finetuned,vir-en,S0439,Su agom ko ang gabantay sa mga aki habang gatinda ako ning sila sa saod.,My husband watches the children while I sell fish at the market.,My grandmother cared for the children while I sold them at the market.,55.38,0.8206
+finetuned,vir-en,S0442,"Ga gurang na ang mga magurang ko, kaya i alagaan ko sinda.","My parents are getting old, so I will take care of them.","My parents are old, so I take care of them.",69.0,0.8492
+finetuned,vir-en,S0458,Kusugan mo pagbasahi.,Read the book aloud.,Please read this.,17.99,0.7515
+finetuned,vir-en,S0461,Ang paborito ko na Asignatura ay Ingles.,English is my favorite subject.,My favorite teacher is English.,44.7,0.7354
+finetuned,vir-en,S0474,Sarado su library.,The library is closed.,The library is closed.,100.0,0.9918
+finetuned,vir-en,S0480,Kaginabat ning bag ko.,My bag is too heavy.,My bag is very heavy.,60.03,0.723
+finetuned,vir-en,S0481,Naka perfect score si Ana.,Ana got perfect scores.,Ana scored perfectly.,38.95,0.8488
+finetuned,vir-en,S0482,Malibok su mga studyante.,The students are noisy.,The students are angry.,67.82,0.7802
+finetuned,vir-en,S0483,Linya kamo sa luwas mga aki.,"Line up outside, children.","Line up outside, children.",100.0,0.702
+finetuned,vir-en,S0485,Late permi si Juan.,Juan is always late.,Juan is always late.,100.0,0.8364
+finetuned,vir-en,S0499,Nag praktis kami ning sayaw para sa programa sa eskwelahan.,We practiced our dance for the school program.,We practiced dancing for the school program.,74.79,0.903
+finetuned,vir-en,S0502,Gusto ko maging maestra pag abot ning panahon.,I want to become a teacher someday.,I want to be a teacher next season.,53.61,0.762
+finetuned,vir-en,S0507,Dae tabi mag dalagan sa laog kan klase.,Please do not run inside the classroom.,Do not run outside during class.,31.74,0.6953
+finetuned,vir-en,S0523,Sa canteen gatinda ning maluto buda ulam.,The school canteen sells rice and viand.,The canteen sells rice and rice.,59.65,0.9035
+finetuned,vir-en,S0527,Matula si Pedro sa programa.,Pedro will recite a poem during the program.,Pedro will attend the program.,49.19,0.8502
+finetuned,vir-en,S0530,Ga adal kami painano igamit ang kompyuter.,We are learning how to use the computer.,We are learning how to use the computer.,100.0,0.9185
+finetuned,vir-en,S0549,Dai ka magsayang ning pagkaon.,Do not waste food.,Do not eat food.,48.32,0.7658
+finetuned,vir-en,S0554,Maghugas ka muna nin kamot.,Wash your hands first.,Wash your hands first.,100.0,0.9795
+finetuned,vir-en,S0563,Naubos na so asukar.,We ran out of sugar.,The sugar is gone.,20.55,0.7905
+finetuned,vir-en,S0566,Ga kalat so mga dokumento.,The flies are everywhere.,The documents are sliced.,21.02,0.6263
+finetuned,vir-en,S0573,Limpyahan mo na so salog.,"Mop the floor, please.",Clean the floor.,40.47,0.8591
+finetuned,vir-en,S0578,Bakal ka ning sugok.,Buy some eggs.,You will get sick.,8.93,0.5296
+finetuned,vir-en,S0579,Dai na kami nin sobrang maluto.,We have no more rice.,We are not cooking too much.,17.38,0.7244
+finetuned,vir-en,S0590,Luto na su maluto?,Is the rice cooked?,Is the rice ready?,54.64,0.7872
+finetuned,vir-en,S0593,Magbakal ka ning duwang kilo na bagas sa tindahan.,Please buy two kilos of rice at the store.,Buy two kilos of bagas from the store.,54.47,0.8206
+finetuned,vir-en,S0609,Gagamit kami ning kahoy pag nauubusan kmi ning gasul.,We use firewood when we run out of gas.,We use wood when we run out of gas.,82.55,0.7339
+finetuned,vir-en,S0618,Ang mga kino tiga kalaon ang paloy sa sako.,The rats are eating the rice in the sack.,The fish eat the fish in my hands.,17.08,0.4639
+finetuned,vir-en,S0620,Paki palitan ang tubig sa pitsel.,Please change the water in the drinking jar.,Please change the water from the kettle.,55.09,0.8544
+finetuned,vir-en,S0635,Nag bakal ako ning mga sariwa na an-it sa maninila.,I bought fresh crabs from the fisherman.,I bought fresh fish in Manila.,39.91,0.6148
+finetuned,vir-en,S0640,Kasinaday ning kahangan para sa bagas na uni.,The pot is too small for all this rice.,The rice is ready for rice.,23.2,0.6178
+finetuned,vir-en,S0641,Gapatubo kami nin kamatis buda talong sa rikod namo.,We grow tomatoes and eggplants in our backyard.,We grow tomatoes and figs in our backyard.,76.12,0.8124
+finetuned,vir-en,S0646,Nakalaog nanaman ang mga tanga sa asukar.,The ants got into the sugar again.,The pigs fed the rice with sugar.,21.58,0.4764
+finetuned,vir-en,S0654,Diretso sana tabi.,Go straight ahead.,"Turn right, please.",15.93,0.5272
+finetuned,vir-en,S0655,"Uya na ako, tunong na tabi.","Stop here, please.","I am here, listen to me.",29.53,0.7562
+finetuned,vir-en,S0673,Nalaog kita.,We are lost.,We are together.,37.45,0.6177
+finetuned,vir-en,S0687,Igwa na tabi nin gatukaw uya?,Is this seat taken?,Who is waking up here?,10.89,0.6956
+finetuned,vir-en,S0691,Halawig an biyahe.,The trip was long.,The trip is long.,63.02,0.8668
+finetuned,vir-en,S0693,Patanogon an sungay.,Honk the horn.,Put down the rope.,17.22,0.421
+finetuned,vir-en,S0706,Kaso hapon nagguho so lupa sa tinampo kaso hapon.,There was a landslide on the road yesterday.,The ground was dry in the middle of the afternoon.,20.44,0.5487
+finetuned,vir-en,S0707,Su halong na kolor blue na halani sa tulay ang samong halong.,Our house is the blue one near the bridge.,The blue house near the bridge is ours.,56.83,0.8654
+finetuned,vir-en,S0711,Nalibong ako pag gasakay nin barko.,I get seasick whenever I ride a boat.,I was embarrassed to ride the boat.,25.01,0.668
+finetuned,vir-en,S0730,Apat sanang pasahero ang kayang isakay ning tricycle.,The tricycle can carry only four passengers.,Only four passengers can ride a tricycle.,55.71,0.8657
+finetuned,vir-en,S0734,Dapat maghari kitang amay nganing dae kita mamurhi.,We should leave early to avoid the traffic.,We should go home before we leave.,28.64,0.7457
+finetuned,vir-en,S0739,Nauyag su tulay ning bagyo.,The bridge was damaged by the typhoon.,The bridge was destroyed by the typhoon.,77.27,0.8402
+finetuned,vir-en,S0741,Kaipo nita i turak su motor sa tukadon.,We had to push the motorcycle up the hill.,We need to stop the motorcycle at the market.,42.16,0.7423
+finetuned,vir-en,S0743,Ma text ako saimo pag abot ko ning terminal.,I will text you when I arrive at the terminal.,I will text you when I arrive at the terminal.,100.0,0.9226
+finetuned,vir-en,S0748,Ma ulan yan.,It is going to rain.,It will rain.,26.66,0.9764
+finetuned,vir-en,S0756,Kalmado ang dagat.,The sea is calm.,The sea is calm.,100.0,0.9701
+finetuned,vir-en,S0758,Ang sapa gaapaw.,The river is overflowing.,The river is flowing.,67.66,0.8905
+finetuned,vir-en,S0762,Napaka maaringahot.,It is very humid.,It is very sad.,55.37,0.642
+finetuned,vir-en,S0764,Nahiling mo su kidlat?,Did you see the lightning?,Did you see the light?,76.63,0.81
+finetuned,vir-en,S0779,Abot tuhod mi su baha.,The flood reached our knees.,The flood did not stop us.,31.67,0.6319
+finetuned,vir-en,S0796,Su barangay mi ga limpya sa baybayon kada bulan.,Our barangay cleans the beach every month.,Our barangay cleans the coast every month.,78.53,0.9099
+finetuned,vir-en,S0797,Ang mga palayan baha ta sa makusog na ulan.,The rice fields were flooded after the heavy rain.,The rivers flooded because of the heavy rains.,42.57,0.6859
+finetuned,vir-en,S0802,And dagat ngunyan makusog.,The sea is too rough for swimming today.,The sea is very strong today.,43.36,0.6872
+finetuned,vir-en,S0809,Dakol nin lamok pag ga ulanon.,There are many mosquitoes during the rainy season.,There are many mosquitoes when it rains.,55.2,0.8951
+finetuned,vir-en,S0811,Yung mga aki nagkalawat sa uran ngunyan na hapon.,The children played in the rain this afternoon.,The children waved in the rain this afternoon.,82.95,0.7082
+finetuned,vir-en,S0818,Ang makusog na hangin tinumba so poste.,Strong winds knocked down the electric posts.,The strong wind knocked down the pole.,51.42,0.8482
+finetuned,vir-en,S0828,Piggakod ni Pedro ang sainyang bangka tanganing dai madala ning alon.,Pedro tied the boat so the waves would not take it.,Pedro tied his boat so there would be no waves.,47.61,0.6568
+finetuned,vir-en,S0834,Kalinturado ako.,I have a fever.,I am clean.,11.89,0.7685
+finetuned,vir-en,S0837,Mag apod ka nin doktor!,Call a doctor!,Call the doctor!,57.47,0.8454
+finetuned,vir-en,S0841,Saen an ospital?,Where is the hospital?,Where is the hospital?,100.0,0.9861
+finetuned,vir-en,S0847,Marinas na ba an pagmati mo?,Are you feeling better?,Are you feeling well now?,61.05,0.7343
+finetuned,vir-en,S0848,Marinas rinas naman an pagmati ko.,I feel much better now.,I feel very sad.,23.41,0.5653
+finetuned,vir-en,S0859,Di ako naka hangos.,I cannot breathe well.,I am not feeling well.,28.52,0.713
+finetuned,vir-en,S0866,Nakagat siya ning ayam.,He was bitten by a dog.,She is biting dogs.,16.03,0.6476
+finetuned,vir-en,S0872,Na tusok ako ning bubuyog.,I was stung by a bee.,I got sick.,8.19,0.506
+finetuned,vir-en,S0897,Naghali gabos ning gusali kang nag tanog ang fire alarm.,Everyone left the building when the fire alarm rang.,The whole building broke down when the fire alarm sounded.,49.88,0.7909
+finetuned,vir-en,S0900,Ang papa ko nag tungka na magsigarilyo tah dahil sainya baga.,My father stopped smoking because of his lungs.,My father stopped smoking because of his nausea.,84.37,0.6977
+finetuned,vir-en,S0910,Nabakunahan ako sa health center kagahapon.,I was vaccinated at the health center yesterday.,I was hospitalized at the health center yesterday.,75.54,0.8037
+finetuned,vir-en,S0912,Kanghan mo ning labong bimpo ang sainyang payo para mabawasan kalintura nya.,Put a wet towel on his forehead for the fever.,Ask the townspeople for their advice to reduce its population.,21.91,0.5685
+finetuned,vir-en,S0920,Pig-kagat ning halas su barkada ko sa bukid.,My friend was bitten by a snake in the field.,My friend bit a snake in the mountain.,49.42,0.8053
+finetuned,vir-en,S0921,Barato ang bulong sa halani sa saod.,The pharmacy near the market sells cheap medicine.,The bush near the market is very small.,36.8,0.7039
+finetuned,vir-en,S0930,Maayad ka na sa sunod na aldaw.,Your wound will heal in a few days.,Be prepared for the next day.,9.36,0.6328
+finetuned,vir-en,S0933,Karpentero sya.,He is a carpenter.,He is a carpenter.,100.0,0.9911
+finetuned,vir-en,S0943,Ung sakit kaso trabaho.,The work is hard.,I am sick at work.,18.07,0.7689
+finetuned,vir-en,S0944,Ga-tinda syang sila.,She sells fish.,They are playing games.,10.94,0.6011
+finetuned,vir-en,S0945,Tricycle driver sya.,He is a tricycle driver.,He is a tricyclist.,57.46,0.9277
+finetuned,vir-en,S0948,Tapos na ako ning gibuhon ko.,I finished my work.,I finished my chores.,64.8,0.7552
+finetuned,vir-en,S0958,Ga raket ako.,I work part-time.,I am racing.,11.67,0.948
+finetuned,vir-en,S0960,Gagunting siya ning buhok.,She cuts hair.,She is cutting her hair.,40.26,0.8319
+finetuned,vir-en,S0962,Mananahi si Rosa.,Rosa is a dressmaker.,Rosa is very happy.,30.87,0.6026
+finetuned,vir-en,S0966,Tapos na trabaho ko ngunyan na aldaw.,Work is finished for today.,I finished my work today.,44.92,0.8311
+finetuned,vir-en,S1004,Siya ang gaalaga ning mga aki kang ibang tawo bilang hanapbuhay.,She takes care of other people's children for a living.,She takes care of other people's children for a living.,100.0,0.7597
+finetuned,vir-en,S1006,Puno ning mga tawo ang opisina kang gobyerno ngunyan na aydaw.,The government office is full of people today.,The government office is full of people today.,100.0,0.9348
+finetuned,vir-en,S1017,Tinapos kaso mga mason Yung pader bago pa mag-ulan.,The masons finished the wall before it rained.,The mason finished the wall before it rained.,88.49,0.9103
+finetuned,vir-en,S1020,Tiga ipon niya Yung diit na parte ning sahod niya bulan bulan.,She saves part of her salary every month.,He collects small amounts of his salary every month.,48.32,0.7403
+finetuned,vir-en,S1026,Pedeng tuwangan mo ako pagbitbit kaini?,Can you help me carry this?,Can you help me fix this?,65.36,0.9197
+finetuned,vir-en,S1031,Atig pila ini?,How much is this?,How much is this?,100.0,0.8735
+finetuned,vir-en,S1035,Pedeng utrohon mo ito?,Can you repeat that?,Can you repeat this again?,72.4,0.8061
+finetuned,vir-en,S1040,Paabot daw ning asin.,Please pass the salt.,There will be salt.,28.36,0.7812
+finetuned,vir-en,S1041,Sain ang cr?,Where is the comfort room?,Where is the money?,46.02,0.7192
+finetuned,vir-en,S1050,Ipalsok mo po ang electric fan.,Please turn on the fan.,Turn on the electric fan.,47.31,0.7495
+finetuned,vir-en,S1054,Pwede mag hapot?,May I ask a question?,Can I borrow some?,9.58,0.6463
+finetuned,vir-en,S1059,Pwede mag subri ning imo?,Can you lend me money?,Can I borrow some?,13.16,0.8522
+finetuned,vir-en,S1060,Mag halat ka sa luwas sako.,Please wait for me outside.,Stay outside my house.,26.12,0.5581
+finetuned,vir-en,S1077,Pakitalam sa ama mo na yahanap ko siya.,Please tell your father that I am looking for him.,Let your father know that I am looking for him.,71.18,0.8893
+finetuned,vir-en,S1078,Ano oras mahari su huling bangka pa Tabaco?,What time does the last boat leave for Tabaco?,When will the last boat from Tabaco leave?,44.54,0.8307
+finetuned,vir-en,S1081,Pwede ko masubri su bike mo pilang oras sana?,May I borrow your bicycle for a few hours?,Can I borrow your bicycle for a few hours?,90.56,0.8979
+finetuned,vir-en,S1085,Pwede dai mo muna ini italam sa iba?,Please do not tell anyone about this yet.,Can you tell this to someone else first?,21.72,0.7394
+finetuned,vir-en,S1105,Sa hiling mo maulan ngunyan na udto?,Do you think it will rain this afternoon?,Do you think it will rain this afternoon?,100.0,0.9246
+finetuned,vir-en,S1113,"Ana, pwde mo tabi akong tuwangan pag tupi kang mga bado?","Ana, can you help me fold these clothes?","Ana, can you help me fix the clothes?",72.69,0.7855
+finetuned,vir-en,S1118,Pano mo naisihan na uya ako?,How did you know that I was here?,How did you know I was here?,76.62,0.9782
+finetuned,vir-en,S1154,Yapatawad taka na.,I forgive you.,I am sorry.,12.97,0.8801
+finetuned,vir-en,S1155,Mabalos sa tuwang mo.,Thank you for your help.,Give me your hand.,19.74,0.7671
+finetuned,vir-en,S1156,Excited ako para sa aga.,I am excited for tomorrow.,I am excited for tomorrow.,100.0,0.8843
+finetuned,vir-en,S1157,Dai mo ako alalahanon.,Do not worry about me.,Do not worry about me.,100.0,0.739
+finetuned,vir-en,S1161,Kaniribok ninda.,They are very noisy.,They are angry.,39.68,0.7734
+finetuned,vir-en,S1162,Kaginayon kaito!,That is beautiful!,This is nice!,13.94,0.5845
+finetuned,vir-en,S1172,Mapasalamat ako marhay.,I am so grateful.,I am thankful for your help.,24.5,0.7096
+finetuned,vir-en,S1176,Katinakot ko kasu nakaaging bagyo.,I was so scared during the typhoon last year.,I am scared of the last typhoon.,33.37,0.7288
+finetuned,vir-en,S1181,Proud kami ning grabi kang nakapasa siya sa board exam.,We were very proud when she passed the board exam.,We are proud of the fact that she passed the board exam.,59.29,0.7336
+finetuned,vir-en,S1184,Nanubod ako na an paghihigos pirming may bunga.,I believe that hard work always pays off.,I noticed that the juice is always fruitful.,22.7,0.5954
+finetuned,vir-en,S1195,Nauugma ako ta nahiling ko na gailibahan ang salong pamilya.,It makes me happy to see my family together.,I am happy to see the family moving together.,52.21,0.7108
+finetuned,vir-en,S1210,Nauugma so mga aki kang nagpoon mag-ulan.,The children were happy when it started to rain.,The children are happy that it started raining.,53.9,0.8061
+finetuned,vir-en,S1216,"Ngalo ako, pero maugma ako sa satuyang trabaho.","I am tired, but I am happy with our work.","I am tired, but I am happy at my job.",64.2,0.8651
+finetuned,vir-en,S1221,Nakatakot pag na ka tangog ako ning ibang tanog.,They were scared when they heard the strange noise.,I feel scared when I hear someone else's voice.,27.0,0.5456
+finetuned,vir-en,S1227,Mapunta kita sa simbahan.,Let us go to church.,Let us go to the church.,78.85,0.9051
+finetuned,vir-en,S1228,Ang simba ma simula sa ala sais.,The mass starts at six.,Sunday starts at six.,60.5,0.6861
+finetuned,vir-en,S1229,Ang band ga kawat.,The band is playing.,The band is playing.,100.0,0.7471
+finetuned,vir-en,S1236,Maligayang pasko lola!,"Merry Christmas, Lola!","Happy Christmas, Lola!",77.07,0.7533
+finetuned,vir-en,S1240,Ma punta kita sa sementeryo.,We will visit the cemetery.,Let us go to the cemetery.,47.77,0.9262
+finetuned,vir-en,S1241,Ang chapel luma na.,The chapel is very old.,The chapel is old.,66.09,0.9725
+finetuned,vir-en,S1249,Ngonyan na banggi ang lamay.,The wake is tonight.,The fireworks are tonight.,45.62,0.5469
+finetuned,vir-en,S1261,Magdala ka nin burak sa kamposanto.,Bring flowers to the cemetery.,Bring some rice to the pottery.,38.73,0.5538
+finetuned,vir-en,S1264,Nagtatao kami nin pagkaon sa gabos.,We share food with everyone.,We cooked food at home.,18.57,0.7268
+finetuned,vir-en,S1271,Gabisita kami sa puntod nin samong pamilya kung aldaw nin mga gadan.,We visit the graves of our relatives on All Saints' Day.,We visit our relatives on Christmas Eve.,41.84,0.7181
+finetuned,vir-en,S1299,Nag sayaw ning folk dance ang mga aki sa programa.,The young people perform a folk dance during the program.,The children danced folk dances at the program.,39.45,0.8462
+finetuned,vir-en,S1311,Puno nin mga tindahan nin mga pagkaon ang plaza ngunyan na banggi.,The town plaza is full of food stalls tonight.,The plaza is full of food stores tonight.,69.51,0.9326
+finetuned,vir-en,S1315,Magkakaigwa nin eleksyon sa maabot na bullan an barangay.,The barangay will hold an election next month.,The barangay elections will be held next month.,61.12,0.7712
+finetuned,vir-en,S1319,Iba an samong diyalekto na tigatallam kaysa sa Naga.,Our dialect is different from the one spoken in Naga.,Our dialect is different from that of the Naga.,66.64,0.8453
+finetuned,vir-en,S1324,Dai siya makapunta ngunyan na aldaw.,He cannot come today.,She will not come today.,63.09,0.8035
+finetuned,vir-en,S1327,Igwa ako nin duwang ayam.,I have two dogs.,I have two dogs.,100.0,0.9825
+finetuned,vir-en,S1341,Sakuya ini.,It is mine.,This is Sakuya.,12.85,0.7653
+finetuned,vir-en,S1342,Sainda an.,That is theirs.,They are.,11.83,0.755
+finetuned,vir-en,S1349,Mayabos akong mahullog.,I almost fell.,I feel very sad.,15.37,0.5661
+finetuned,vir-en,S1375,Nagparahalat ako uya ning sarong oras.,I have been waiting here for one hour.,I waited here for two hours.,30.27,0.8937
+finetuned,vir-en,S1378,I apudan taka pag naka abot ako ning halong.,I will call you as soon as I get home.,I kissed you when I got home.,25.62,0.663
+finetuned,vir-en,S1385,"Kung mas pirmi ka ga ensayo, mas lalo ka nagiging marhay.","The more you practice, the better you become.","If you rehearse more often, you will become more angry.",27.66,0.7617
+finetuned,vir-en,S1390,Pigtalman niya ako na mapunta siya saaga.,She told me that she would come tomorrow.,He promised me he would come tomorrow.,57.41,0.7879
+finetuned,vir-en,S1399,Dai ako nagpunta ta may hilang ako.,I did not go because I was sick.,I did not go because I was sick.,100.0,0.8472
+finetuned,vir-en,S1401,"Maski gaulan, nagkawat pa rin sila sa luwas.","Although it was raining, they still played outside.","Despite the rain, they still walk outside.",41.73,0.7835
+finetuned,vir-en,S1403,Kasing halangkaw ni carlo ang ama niya.,Carlo is as tall as his father.,Carlo's father is very rude.,29.8,0.712
+finetuned,vir-en,S1410,Sayang akong agap mag mata.,I am used to waking up early.,It is sad to wake up early.,45.33,0.7463
+finetuned,vir-en,S1412,Sa halabang dalan kami nag agi ta binaha yu kalsada.,"Because the road was flooded, we walked the long way.",We walked the long road because the road was broken.,58.98,0.6469
+finetuned,vir-en,S1419,"Gusto ning tugang ko na mag adal sa manila, pero dai nagtugot ang magulang mi.","My brother wants to study in Manila, but our parents disagree.","My older sister wants to study in Manila, but my parents won't let her.",61.44,0.8324
+finetuned,vir-en,S1421,"Sabi ning doctor, kaipuhan ni Lolo ning pahingalo tas iwasan ang asin.",The doctor said my grandfather needs to rest and avoid salt.,The doctor said Grandfather needs a bowl to avoid the salt.,57.84,0.7262
+finetuned,vir-en,S1425,"Sa sobrang excited ning mga bata, nagmata pati silang agap.",The children were so excited that they woke up early.,"With so much excitement, the children woke up early in the morning.",47.64,0.8063
+finetuned,vir-en,S1435,"Pag nahiling mo si Juan, italam mo na yahanap ko siya.","If you see Juan, tell him that I am looking for him.","When you see Juan, know that I am looking for him.",72.05,0.9286
+finetuned,vir-en,S1439,Nakatabang an bagong tulay sa mga parauma tanganing madara an saindang mga gulay sa banwaan.,The new bridge helps farmers bring their vegetables to town.,The new bridge helps the farmers bring their vegetables to the town.,88.41,0.8452
+finetuned,vir-en,S1440,Nalabo siya pagparibod tah dai siya dara na payong.,"Because he had no umbrella, he got wet on his way home.",He missed the trip because he did not bring an umbrella.,28.77,0.7972
+finetuned,vir-en,S1444,Nagtanom kami nin mga niyog sa gilid kan tinampo tanganing magkaigwa nin mas dakol na lindong.,We planted coconut trees along the road for more shade.,We planted coconuts on the edge of the lake to make bigger vines.,36.19,0.7344
+finetuned,vir-en,S1451,Kapinaspas mag abot ning bumbero kaya dai man ning nakulgan kang igwang sulo.,"The firefighters came quickly, so nobody was hurt in the fire.","The firefighter arrived quickly, so no one was injured by the fire.",55.26,0.7314
+finetuned,vir-en,S1461,Ang fiesta ay buhay na buhay ta dakol na tawo ang nagparibod haring ibang bansa.,The fiesta was lively because many people came home from abroad.,The fiesta is lively because many people come from other countries.,62.06,0.8523
+finetuned,vir-en,S1465,Ang mga gaani ay nagamo ta dai pa nag ulan ulan ngonyan na bulan.,The farmers are worried because it has not rained for months.,The harvesters are angry because it has not rained this month.,53.82,0.8003
+finetuned,vir-en,S1482,"Ang maestra ay mapasensiya, kaya gusto siya ning gabos na estudyante.","The new teacher is patient, so all the students like her.","The teacher is angry, so she likes every student.",36.37,0.7718
+finetuned,vir-en,S1494,"Pagkatapos nin dakol na taon sa abroad, nagparibod na man sa wakas an sakuyang tiyo para mag istar na digdi.","After many years abroad, my uncle finally came home for good.","After many years abroad, my uncle finally came home to stay.",83.32,0.8117
+finetuned,en-pan,S0006,"Good evening, everyone.","Madyag na gabi, sa gabos.",Madyag na gabi sa tanan.,55.17,0.8113
+finetuned,en-pan,S0010,Nice to meet you.,Madyag ta nabisto taka.,Maugma na makilala kita.,15.14,0.5609
+finetuned,en-pan,S0017,Thank you very much.,Salamat ning grabi.,Maraming salamat.,28.52,0.5531
+finetuned,en-pan,S0026,I am from Pandan.,Taga pandan ako.,Taga Pandan ako.,64.86,0.844
+finetuned,en-pan,S0037,I am a college student in Virac.,Estudyante ako sa Virac.,Studente ako sa Virac.,70.58,0.7011
+finetuned,en-pan,S0059,"Have you already met my husband, Juan?",Nabisto mo na ba yung akong asawa na si juan?,Nagkita ka na ba sa akong asawa Juan?,37.16,0.6335
+finetuned,en-pan,S0061,How many brothers and sisters do you have?,Pila kamong magpurugto?,Pila ang pugto mo?,27.95,0.7271
+finetuned,en-pan,S0063,Merry Christmas to you and your whole family!,Maugmang Pasko sa imo buda sa bilog mong pamilya!,Madyag na pasko sa iyo buda sa inyong pamilya!,45.45,0.7578
+finetuned,en-pan,S0066,"Good morning, everyone, I am Ana, your new teacher.","Madyag na aga sa inyo gabos, Ako si Ana ang bago ninyong maestra.","Madyag na aga, si Ana ako, yung bagong maestra ninyo.",50.99,0.7116
+finetuned,en-pan,S0071,Please write down your number so I can call you.,Pakisurat yung numero mo tanganing maburaan taka.,Paki sulat ang number mo para tawagan taka.,34.08,0.4544
+finetuned,en-pan,S0078,You are like a younger brother to me.,Ikaw yung pinakabunsong pugtong laraki sa ako.,Kaipuhan mo akong mas gurang na tugang na tugang.,14.05,0.5037
+finetuned,en-pan,S0079,"Good afternoon, I am looking for the barangay captain.","Madyag na hapon, Igahanap ko yung kapitan ning barangay.","Madyag na hapon, igahanap ko yung kapitan ning barangay.",90.48,0.7084
+finetuned,en-pan,S0090,"Of course, I can help.","Siyempre, pwede akong magtabang.",Siyempre pwede ako magtabangan.,56.51,0.588
+finetuned,en-pan,S0096,I am washing the clothes.,Naglalaba ako nin mga bado.,Gahugas akong bado.,25.31,0.7465
+finetuned,en-pan,S0108,"Hurry up, we are late.","Darian mo, tarde na kita.","Magdagdag ka na, late na kami.",18.14,0.5639
+finetuned,en-pan,S0116,Call Ana for dinner.,Buraan mo si Ana para sa pagkaon nin gabi.,Mag apod ka ni Ana para sa pangodtohan.,37.83,0.5956
+finetuned,en-pan,S0137,"My phone has no more load, can I borrow yours?","Nahuman na nin load akong cellphone, Pwede ko daw subrion yung sa imong cellphone?","Mai na karga ang selpon ko, pwede ko bang magsubri sa inyong selpon?",22.09,0.5826
+finetuned,en-pan,S0148,Our neighbor's dog kept barking the whole night.,Sigeng layat nin ayam ning kataning namong baray bilog na gabi.,Nag laog yung ayam ning among kataraning habang gabi.,36.71,0.4746
+finetuned,en-pan,S0149,I will wait for you in front of the church.,Huraton taka sa inotan ning simbahan.,Maghuhulat ako sa atubangan nin simbahan.,36.27,0.6535
+finetuned,en-pan,S0151,Why did you not answer my text message?,Tayun ta mai mo sinimbag yung text message ko?,Tayon ta dai mo nasagot yung text message ko?,56.24,0.7144
+finetuned,en-pan,S0156,Let us eat together at the canteen later.,Sarabay kita magkaon sa kantina aban aban.,Magkaon kita ning sama sa kantina.,38.65,0.5817
+finetuned,en-pan,S0166,Can you watch our store for a while?,Pwede mo bang bantayan yung tinadahan namo nin madari?,Pwede mo bang magbantay sa among tindahan?,43.96,0.5406
+finetuned,en-pan,S0167,I will text you when I get home.,Ite-text taka pag-abot ko sa baray.,Ma text ako saimo pag bago ako mag paribod.,19.42,0.6517
+finetuned,en-pan,S0172,I heard that there will be a dance tonight.,Nadungog ko na magkaikan nin sayawan aban aban na gabi.,Nadungog ko na ma dance sa banggi.,35.0,0.5303
+finetuned,en-pan,S0174,You should sleep early because you look tired.,Dapat magkaturog ka nin maaga ta halata kang pagar.,Dapat ka magkaturog nin aga ta baga ka na mapungaw.,40.05,0.4424
+finetuned,en-pan,S0175,I am going to the barber to get a haircut.,Mapunta ako sa barbero para magpagunting nin buhok.,Mapunta ako sa barber para mag cut hair.,49.92,0.7454
+finetuned,en-pan,S0185,I have been looking for my slippers all morning.,Igahanap ko yung akong tsinelas bilog nin aga pa.,Naghanap ako ning akong slippers kagabi.,25.68,0.484
+finetuned,en-pan,S0187,"It is raining hard, so let us just stay home.","Makusog ang uran, kaya dito kana muna sa baray.",Grabeng uran kaya mag stay kita sa baray.,36.35,0.6309
+finetuned,en-pan,S0195,Do you remember the man who carried our bags at the port?,Naalala mo pa ba yung laraki na nagdara nin mga bag nato sa pantalan?,Naalala mo ba yung tawo na nagdala ning mga bag namo sa port?,46.28,0.6227
+finetuned,en-pan,S0199,Let us save money because the fiesta is next week.,Magtipid kita nin imo ta sa sunod nin semana na ang pista.,Magtipig kita ning kwarta ta masunod na semana ang fiesta.,42.95,0.6383
+finetuned,en-pan,S0213,I am frying fish.,Ga prito akong isda.,Galuto ako ning isda.,49.66,0.5755
+finetuned,en-pan,S0214,He fried fish.,Nag prito syang isda.,Nagluto siya ning isda.,41.44,0.5426
+finetuned,en-pan,S0215,She will fry fish.,Ma prito syang isda.,Ma fries siya ning isda.,40.64,0.4655
+finetuned,en-pan,S0249,I am drinking coffee.,Ga inom akong kape.,Ga inom akong kape.,100.0,0.6521
+finetuned,en-pan,S0250,He drank coffee.,Nag inom syang kape.,Nag inom siya ning kape.,67.66,0.8762
+finetuned,en-pan,S0251,She will drink coffee.,Mainom siya ning kape.,Makainom siya ning kape.,89.46,0.6775
+finetuned,en-pan,S0264,He is planting rice.,Gatinaman siya ning paray.,Ga tanom siya ning humay.,40.08,0.7398
+finetuned,en-pan,S0265,She planted rice.,Nagtinaman siya ning paray.,Nagtinaman siya ning humay.,73.4,0.8186
+finetuned,en-pan,S0266,They will plant rice.,Matinaman sila ning paray.,Maptanom sila ning humay.,39.51,0.7055
+finetuned,en-pan,S0291,She is watching television.,Nanood siya sa tv.,Gabantay siya nin tv.,27.57,0.5295
+finetuned,en-pan,S0292,They watched television.,Nanood sila ning tv.,Nag tanaw sila ning tv.,64.59,0.504
+finetuned,en-pan,S0293,I will watch television.,Manood akong tv.,Mapanood ako nin tele.,44.7,0.6036
+finetuned,en-pan,S0300,He is fetching water.,Nagtabo siya ning tubig.,Ga kuha siyang tubig.,41.21,0.6337
+finetuned,en-pan,S0301,She fetched water.,Nag-ugob siya.,Nagdara siya nin tubig.,25.69,0.7005
+finetuned,en-pan,S0302,They will fetch water.,Maugob sila.,Maabot silang tubig.,23.16,0.6444
+finetuned,en-pan,S0315,She is making a list.,Gagibo siya ning listahan.,Ga list siya.,20.59,0.6954
+finetuned,en-pan,S0316,They made a list.,Nag-gibo sila ning listahan.,Naggibo silang lista.,43.86,0.6016
+finetuned,en-pan,S0317,I will make a list.,Magibo ako ning listahan.,Gaganapos ako ning lista.,51.46,0.5151
+finetuned,en-pan,S0318,They are making tea.,Gagibo sila ning tsaa.,Ga luto silang kape.,23.59,0.5446
+finetuned,en-pan,S0319,I made tea.,Nag-gibo ako ning tsaa.,Nagluto ako nin tsa.,33.76,0.5912
+finetuned,en-pan,S0320,He will make tea.,Magibo siya ning tsaa.,Mapuno siya nin kape.,33.12,0.4387
+finetuned,en-pan,S0351,This is my mother.,Hanto ang akong ina.,Ito yung ina ko.,24.96,0.5571
+finetuned,en-pan,S0355,He is my younger brother.,Siya ang pinakabunsong kung pugtong laraki.,Siya yung tugang kong tugang.,18.83,0.5942
+finetuned,en-pan,S0357,Where is your father?,Asiin si papa mo?,Siin yu ama mo?,24.87,0.7654
+finetuned,en-pan,S0360,My parents are strict.,Strikto ang magurang ko.,Makusog ang mga magurang ko.,55.28,0.5641
+finetuned,en-pan,S0364,Are you married?,Kasar ka na?,Ikan ka bang asawa?,23.8,0.5176
+finetuned,en-pan,S0369,Juan is my godfather.,Si Juan ang ninong ko.,Si Juan ang akong godfather.,48.92,0.6605
+finetuned,en-pan,S0400,My best friend and I have known each other since childhood.,Magkakikala na kami ning akong barkada simula pa nong kabataan.,Nagkilabaran kami ning akong best friend sa pagka bata.,38.44,0.5045
+finetuned,en-pan,S0405,My mother taught me how to sew.,Yu ina ko yu naghuno sa ako kung painano magtahi.,Tinuruan ako ning ina ko mag sugay.,23.02,0.5585
+finetuned,en-pan,S0407,My sister is the eldest among us.,Babaye ang kagurangi namo.,Ang pugto nin pugto ko sa among baray.,16.63,0.53
+finetuned,en-pan,S0417,Your brother looks just like your father.,Magkahawong yu pugto mo buda ama mo.,Sama sa ama mo yung pugto mo.,40.6,0.4634
+finetuned,en-pan,S0422,"My father worked abroad, so my mother raised us alone.",Nagtrabaho sa abroad yu ama ko kaya yu ina ko yu solo na nagpadakuro sa amo.,Nagtrabaho sa abroad yu akong ama kaya nagpadara kami nin akong ina.,49.91,0.638
+finetuned,en-pan,S0437,Their father came home from Manila with gifts for everyone.,Ikan darang regalo para sa gabos yu kilang ama na hari sa manila.,Nagbarik ang ama nila sa Manila gamit ang mga regalo para sa iban.,41.77,0.6025
+finetuned,en-pan,S0439,My husband watches the children while I sell fish at the market.,Pigabantayan nin akong asawa yu mga bata namo habang gatinda ako nin isda sa saod.,Gabantay ang akong asawa sa mga bata habang gabenta ako ning isda sa saod.,56.47,0.66
+finetuned,en-pan,S0442,"My parents are getting old, so I will take care of them.",Gagurang na yu akong mga magurang kaya aalagaan ko sila.,Maedad na ang mga magurang ko kaya ako ang maasikaso sa kanila.,41.25,0.5502
+finetuned,en-pan,S0458,Read the book aloud.,Basahon nin makusog ang libro.,Basahon mo nin malakas yung libro.,51.27,0.6272
+finetuned,en-pan,S0461,English is my favorite subject.,English ang paborito kong subject.,Ang English ang paborito kong subject.,97.52,0.7876
+finetuned,en-pan,S0474,The library is closed.,Sarado ang library.,Sarado ang library.,100.0,0.7303
+finetuned,en-pan,S0480,My bag is too heavy.,Kaginubat nin akong bag.,Mabug-at ang bag ko.,22.5,0.5538
+finetuned,en-pan,S0481,Ana got perfect scores.,Nakakuha nin perpek na score si Ana.,Perpekto ang score ni Ana.,29.89,0.7783
+finetuned,en-pan,S0482,The students are noisy.,Malibok ang mga estudyante.,Makusog ang mga estudyante.,72.43,0.6272
+finetuned,en-pan,S0483,"Line up outside, children.",Maglinya sa luwas mga bata.,"Maghibo sa luwas, mga bata.",57.04,0.6732
+finetuned,en-pan,S0485,Juan is always late.,Pirming murhi si Juan.,Pirmi na late si Juan.,48.81,0.7336
+finetuned,en-pan,S0499,We practiced our dance for the school program.,Nag praktis kami nin sayaw para sa programa nin eskwelahan.,Nagpraktis kami ning among mga pagsayaw para sa programa sa eskwelahan.,70.05,0.6903
+finetuned,en-pan,S0502,I want to become a teacher someday.,Gusto kong maging maestra sa maabot na panahon.,Gusto ko maging maestra kada sadong ardaw.,42.85,0.563
+finetuned,en-pan,S0507,Please do not run inside the classroom.,Mai lamang kamo mag paradaragan sa loog nin klasrum.,Mai kamo magtararay sa sulod nin klase.,31.32,0.4834
+finetuned,en-pan,S0523,The school canteen sells rice and viand.,Gapabakar nin humay buda isisida sa skul kantin.,Gapabakar ning humay buda viand ang kantina ning eskwelahan.,46.07,0.6991
+finetuned,en-pan,S0527,Pedro will recite a poem during the program.,Matula si Pedro pag program.,Ma recitar nin balak si Pedro sa programa.,40.1,0.6133
+finetuned,en-pan,S0530,We are learning how to use the computer.,Gasusod ako painano paggamit nin computer.,Ga adal kami kung paano mag-usar nin computer.,39.46,0.5835
+finetuned,en-pan,S0549,Do not waste food.,Mai magsayang nin pagkaon.,Mai magastos nin pagkaon.,60.93,0.5121
+finetuned,en-pan,S0554,Wash your hands first.,Maghugas ka muna ning kamot.,Maghugas muna nin mga kamot.,57.83,0.7209
+finetuned,en-pan,S0563,We ran out of sugar.,Mai na ning asukar.,Mai na kaming asukar.,68.76,0.5687
+finetuned,en-pan,S0566,The flies are everywhere.,Maski ahin yung mga langaw.,Kada lugar ang mga buruhan.,20.58,0.4387
+finetuned,en-pan,S0573,"Mop the floor, please.",Maglampaso ka ning sarog.,Paki limpyan yu salog.,13.81,0.5696
+finetuned,en-pan,S0578,Buy some eggs.,Magbakar kang sugok.,Magbakar ka nin mga itlog.,47.08,0.6508
+finetuned,en-pan,S0579,We have no more rice.,Mai na kitang bagas.,Mai na kaming humay.,33.11,0.8303
+finetuned,en-pan,S0590,Is the rice cooked?,Luto na yung tinugon?,Luto na ba yung humay?,40.87,0.6813
+finetuned,en-pan,S0593,Please buy two kilos of rice at the store.,Magbakar ka tabi ning dawhang kilong bagas sa tindahan.,Magbakar ka ning dalawang kilo ning humay sa tindahan.,56.03,0.6868
+finetuned,en-pan,S0609,We use firewood when we run out of gas.,Gagamit kami kahoy pag mai na ning gas.,Ga gamit kami ning kahoy pag mai kami nin gasolina.,60.18,0.4238
+finetuned,en-pan,S0618,The rats are eating the rice in the sack.,Tiga kaon ning ilaga yung bagas sa sako.,Gakaon yu mga banwa sa bag yung humay.,21.93,0.6231
+finetuned,en-pan,S0620,Please change the water in the drinking jar.,Banlihan mo na yung tubig sa container.,Paki balihan yu tubig sa tinuman.,29.5,0.4248
+finetuned,en-pan,S0635,I bought fresh crabs from the fisherman.,Nagbakar akong sariwang mga kinis sa parpangisda.,Nagbakar ako ning bago na mga karapa sa para sira.,37.05,0.4654
+finetuned,en-pan,S0640,The pot is too small for all this rice.,Kadigi ang kardero para sa bagas.,Kinakura ning pot para sa bagas na yan.,40.82,0.4428
+finetuned,en-pan,S0641,We grow tomatoes and eggplants in our backyard.,Nagtinaman kami kamatis buda tarong sa tinahang baray.,Nagtinaman kami ning mga tomato buda eggplants sa among harani.,39.93,0.6207
+finetuned,en-pan,S0646,The ants got into the sugar again.,Ikan na naman mga habon sa asukar.,Naglaog na naman sa asukar ang mga luma.,48.08,0.4033
+finetuned,en-pan,S0654,Go straight ahead.,Magderetso sana sa inutan.,Magtadong ka.,11.29,0.521
+finetuned,en-pan,S0655,"Stop here, please.",Pakitunong dito.,Mag halt ka dito.,30.59,0.4998
+finetuned,en-pan,S0673,We are lost.,Nawara kami.,Nawara kami.,100.0,0.5916
+finetuned,en-pan,S0687,Is this seat taken?,Ikan na dito gauntad?,Nakakuha na ba yan?,13.66,0.3788
+finetuned,en-pan,S0691,The trip was long.,Harawig yu biyahe.,Halayo ang biyahe.,39.33,0.6878
+finetuned,en-pan,S0693,Honk the horn.,Patunuga yu busina.,Magtulak sa trompeta.,11.16,0.3396
+finetuned,en-pan,S0706,There was a landslide on the road yesterday.,Ikan tilis kahapon sa kalsada.,Ikan landslide sa agihan kahapon.,33.55,0.5932
+finetuned,en-pan,S0707,Our house is the blue one near the bridge.,Kulay blue yu among baray harani sa tulay.,Ang blue na harani sa tulay ang among baray.,60.19,0.6351
+finetuned,en-pan,S0711,I get seasick whenever I ride a boat.,Nalaya ako pagasakay sa lantsa.,Gakaringog ako sa dagat kada magsakay ako nin bangka.,23.16,0.4646
+finetuned,en-pan,S0730,The tricycle can carry only four passengers.,Apat sanang pasahero ang kaya nin tricycle.,Kan apat lamang pasahero ang traysikel.,40.3,0.5524
+finetuned,en-pan,S0734,We should leave early to avoid the traffic.,Agap dapat kita maghari nganing makaiwas sa traffic.,Kaipuhan na maghari na kita upang mai mag trapiko.,28.48,0.53
+finetuned,en-pan,S0739,The bridge was damaged by the typhoon.,Nauyag yu tulay nin bagyo.,Na-damage yu tulay dahil sa bagyo.,44.58,0.639
+finetuned,en-pan,S0741,We had to push the motorcycle up the hill.,Kaipuhan na itulak nato yu motor sa taas nin burod.,Kaipuhan kaming mag-push nin motorsiklo sa burong.,30.23,0.4475
+finetuned,en-pan,S0743,I will text you when I arrive at the terminal.,I text taka pag abot ko sa terminal.,Ma text ako saimo pag abot ko sa terminal.,71.64,0.7415
+finetuned,en-pan,S0748,It is going to rain.,Mauran.,Mauran.,100.0,0.5961
+finetuned,en-pan,S0756,The sea is calm.,Kalmado ang dagat.,Kalma ang dagat.,67.56,0.706
+finetuned,en-pan,S0758,The river is overflowing.,Ga apaw yu sarog.,Nagdagos nin tubig yu sarog.,44.91,0.3524
+finetuned,en-pan,S0762,It is very humid.,Pagkaarinangahot.,Grabeng malumo.,12.01,0.4009
+finetuned,en-pan,S0764,Did you see the lightning?,Nakita mo yu kilat?,Nakita mo ba ang kilat?,61.91,0.6132
+finetuned,en-pan,S0779,The flood reached our knees.,Abot sa among tuhod yu baha.,Naabot ang baha sa among mga lutong.,34.6,0.5933
+finetuned,en-pan,S0796,Our barangay cleans the beach every month.,Galinig yu among barangay sa beach kada semana.,Ga limpyo ang among barangay sa baybayon kada buran.,45.84,0.6496
+finetuned,en-pan,S0797,The rice fields were flooded after the heavy rain.,Binaha yu mga uma pakatapos nin makusog na uranon.,Naubog ang mga uma nin humay pagkatapos nin grabeng uran.,36.85,0.5791
+finetuned,en-pan,S0802,The sea is too rough for swimming today.,Kakinusog nin dagat para sa paglangoy nintong ardaw.,Masiram yu dagat para maglangoy nintong ardaw.,58.62,0.6049
+finetuned,en-pan,S0809,There are many mosquitoes during the rainy season.,Dakor nin lamok pag mauranon.,Kadakor ning mga lamok kada mauranon na panahon.,44.97,0.5458
+finetuned,en-pan,S0811,The children played in the rain this afternoon.,Nagpaninyaw sa uranon yu mga bata nintong hapon.,Gaganapon ang mga bata sa ulan ninto hapon.,38.25,0.5861
+finetuned,en-pan,S0818,Strong winds knocked down the electric posts.,Natumba yu poste nin mga kuryente dahil sa makusog na hangin.,Nagbarog ang makusog na hangin sa mga poste nin kuryente.,54.33,0.6532
+finetuned,en-pan,S0828,Pedro tied the boat so the waves would not take it.,Pig gakod ni Pedro ang bangka nganing mai tangayon nin lungso.,Pinatipon ni Pedro ang bangka para mai itugot ning mga buran.,41.66,0.4403
+finetuned,en-pan,S0834,I have a fever.,Ikan ako kalintura.,Mainit ako.,16.51,0.6113
+finetuned,en-pan,S0837,Call a doctor!,Magbura ka nin doktor!,Mag apod nin doktor!,53.12,0.5957
+finetuned,en-pan,S0841,Where is the hospital?,Ahin ang hospital?,Siin ang ospital?,49.59,0.6899
+finetuned,en-pan,S0847,Are you feeling better?,Madyag na pagmati mo?,Maiba ka ba?,8.78,0.3748
+finetuned,en-pan,S0848,I feel much better now.,Madyag na pagbati ko ninto.,Mas maayos na ako ninto.,34.73,0.6189
+finetuned,en-pan,S0859,I cannot breathe well.,Mai ako nakaginhawa nin turtor.,Mai ako makahingaw.,28.35,0.4344
+finetuned,en-pan,S0866,He was bitten by a dog.,Nakagat siya nin ayam.,Tinugutan siya ning ayam.,42.74,0.4648
+finetuned,en-pan,S0872,I was stung by a bee.,Nasugod ako.,Nahigda ako nin haras.,22.85,0.3702
+finetuned,en-pan,S0897,Everyone left the building when the fire alarm rang.,Naghari yu gabos sa building pagtunong nin alarm sa sunog.,Naghari na ang gabos sa building pag nagkanog ang alarma.,49.04,0.4584
+finetuned,en-pan,S0900,My father stopped smoking because of his lungs.,Pig tunong nin akong ama yu pagsigarilyo dahil sa baga.,Nagbarik na ang ama ko sa pagsigari dahil sa lungog niya.,37.03,0.4952
+finetuned,en-pan,S0910,I was vaccinated at the health center yesterday.,Ig bakunahan ako sa clinic kahapon.,Nabakunahan ako kahapon sa health center.,46.18,0.7345
+finetuned,en-pan,S0912,Put a wet towel on his forehead for the fever.,Butangan ning towel yu angog para sa kalintura.,Ibutang mo yung humog na towel sa forehead nya para sa demensia.,28.24,0.5215
+finetuned,en-pan,S0920,My friend was bitten by a snake in the field.,Si tropa ko nakagat haras sa uma.,Naugasan nin sarong yung barkada ko sa uma.,30.32,0.5687
+finetuned,en-pan,S0921,The pharmacy near the market sells cheap medicine.,Ang botika harani sa saod gapabakar ning baratong burong.,Gapabakar ning mabaray na gamot ang apotek harani sa saod.,45.8,0.573
+finetuned,en-pan,S0930,Your wound will heal in a few days.,Yu imong nina mapila sana yan ning pilang ardaw.,Maparibo yung suog mo sa loob ning ilang ardaw.,30.7,0.4368
+finetuned,en-pan,S0933,He is a carpenter.,Karpintero yan siya.,Karpintero siya.,63.36,0.7598
+finetuned,en-pan,S0943,The work is hard.,Masakit yu trabaho.,Masakit ang trabaho.,63.2,0.6127
+finetuned,en-pan,S0944,She sells fish.,Gatinda siya nin isda.,Gapabakar siya ning isda.,42.74,0.582
+finetuned,en-pan,S0945,He is a tricycle driver.,Drayber siya nin tricycle.,Tricycle driver siya.,36.45,0.6525
+finetuned,en-pan,S0948,I finished my work.,Tapos na ang trabaho ko.,Natapos ko yu akong trabaho.,43.1,0.7687
+finetuned,en-pan,S0958,I work part-time.,Ga trabaho ako part time.,Part-time ako nagtrabaho.,36.57,0.6985
+finetuned,en-pan,S0960,She cuts hair.,Ga gunting siya nin buhok.,Ga cut siya ning buhok.,46.42,0.7108
+finetuned,en-pan,S0962,Rosa is a dressmaker.,Partahi si Rosa.,Ga dressmaker si Rosa.,45.35,0.4771
+finetuned,en-pan,S0966,Work is finished for today.,Tapos na ang trabaho nintong ardaw.,Natapos na yu trabaho nintong ardaw.,72.1,0.7804
+finetuned,en-pan,S1004,She takes care of other people's children for a living.,Igaalagaan niya ang mga bata nin ibang taho bilang trabaho niya.,Gaatiman siya ning mga bata ning ibang tao para sa pangarbahoan niya.,42.42,0.5462
+finetuned,en-pan,S1006,The government office is full of people today.,Puno nin taho sa opisina nin gobyerno ninto.,Puno nin mga tao sa opisina nin gobyerno ninto.,83.15,0.7278
+finetuned,en-pan,S1017,The masons finished the wall before it rained.,Natapos man ning mga mason ang pader bago nag uran.,Natapos ning mga mason ang pader bago mag uran.,77.17,0.6804
+finetuned,en-pan,S1020,She saves part of her salary every month.,Nagipon siya ning kiyang sahod kada buran.,Nagtipig siya ning baha sa iyang suweldo kada buran.,52.37,0.5393
+finetuned,en-pan,S1026,Can you help me carry this?,Pa tabang akong i alsa to?,Pwedeng tabangan mo ako magdala ninto?,29.08,0.6377
+finetuned,en-pan,S1031,How much is this?,Apila to?,Pila yan?,16.07,0.5814
+finetuned,en-pan,S1035,Can you repeat that?,Pa utro daw?,Pwede mo ulit?,11.55,0.5959
+finetuned,en-pan,S1040,Please pass the salt.,Paki abot ning asin.,Paki pasensyahan yung asin.,40.0,0.5142
+finetuned,en-pan,S1041,Where is the comfort room?,Ahin yu banyo?,Siin ang komfort room?,10.62,0.6046
+finetuned,en-pan,S1050,Please turn on the fan.,Paki abrihan yu electric fan.,Paki palutan yung fan.,27.13,0.4995
+finetuned,en-pan,S1054,May I ask a question?,Pwede mag hingunay?,Pwede ako magtanong?,27.1,0.6438
+finetuned,en-pan,S1059,Can you lend me money?,Ma utang daw ako kwarta?,Pwede mo ba ako magsubri nin pera?,13.89,0.4574
+finetuned,en-pan,S1060,Please wait for me outside.,Ihurat mo nalang ako sa luwas.,Maghulat ka sa luwas.,35.76,0.6893
+finetuned,en-pan,S1077,Please tell your father that I am looking for him.,Paki taram ki papa mo na tiga hanap ko sya.,Pakitaram sa ama mo na gahanap ako sa kanya.,41.88,0.5623
+finetuned,en-pan,S1078,What time does the last boat leave for Tabaco?,Anong oras ga larga yung barko papuntang Tabaco?,Anong oras maghari ang huling bangka papuntang tabaco?,43.96,0.6147
+finetuned,en-pan,S1081,May I borrow your bicycle for a few hours?,Maki subri ako ning bike mo ning pilang oras?,Pwede magsubri ning bike para sa mga oras?,33.62,0.5834
+finetuned,en-pan,S1085,Please do not tell anyone about this yet.,Nakimaherak ako na mai nguna ninyo itaram maski kino yung tungkol dito.,Mai mo pa nataram sa tao yan.,9.73,0.4423
+finetuned,en-pan,S1105,Do you think it will rain this afternoon?,Sa tingin mo ma uran nintong hapon?,Sa palagay mo mauran ninto hapon?,49.47,0.575
+finetuned,en-pan,S1113,"Ana, can you help me fold these clothes?","Ana, mapatabang daw ako mag tipig nintong mga bado?","Ana, pwede mo bang tabangan ako magpunta ning mga bado?",44.91,0.5409
+finetuned,en-pan,S1118,How did you know that I was here?,Painano mo naaraman na uya ako?,Paano mo naaram na uya ako?,65.73,0.5764
+finetuned,en-pan,S1154,I forgive you.,Pinapatawad takana.,Gapasaylo ako saimo.,13.18,0.5771
+finetuned,en-pan,S1155,Thank you for your help.,Salamat sa pagtabang.,Salamat sa inyong tulong.,46.8,0.611
+finetuned,en-pan,S1156,I am excited for tomorrow.,Excited ako para sa aga.,Maugma ako sa aga.,34.53,0.6328
+finetuned,en-pan,S1157,Do not worry about me.,Mai ka magalala sa ako.,Mai ka mag-alala sa ako.,79.87,0.7008
+finetuned,en-pan,S1161,They are very noisy.,Pagkanilibok nila.,Grabeng makusog sila.,16.6,0.4985
+finetuned,en-pan,S1162,That is beautiful!,Kaginayon niya!,Magayon yan!,21.96,0.6674
+finetuned,en-pan,S1172,I am so grateful.,Grabi kung pasasalamat.,Grabeng takos ako.,16.07,0.5107
+finetuned,en-pan,S1176,I was so scared during the typhoon last year.,Grabi kung takot ninyong bagyo na nakaaging taon.,Grabeng natatakot ako kada bagyo sa nakaaging taon.,46.32,0.632
+finetuned,en-pan,S1181,We were very proud when she passed the board exam.,Proud na proud kami na nakapasa siya sa board exam.,Ma proud kami pag nagpasa siya sa eksamin sa board.,50.86,0.5622
+finetuned,en-pan,S1184,I believe that hard work always pays off.,Naniwara ako na perming magayon ang resulta sa pagtrabaho.,"Sa pagtapod ko, pirming gabos ang pagtrabaho.",30.72,0.5511
+finetuned,en-pan,S1195,It makes me happy to see my family together.,Maugma ako kapag nakikita ko na magkairibahan ang pamilya ko.,Maugma akong makita ang pamilya ko magkayon.,43.56,0.6087
+finetuned,en-pan,S1210,The children were happy when it started to rain.,Maugma ang mga bata ta nagpuno na maguran.,Maugma ang mga bata pag nag uran.,57.97,0.6977
+finetuned,en-pan,S1216,"I am tired, but I am happy with our work.",Pagar ako pero maugma ako sa ginibo natong trabaho.,Makapoy ako pero maugma ako sa among trabaho.,62.6,0.6337
+finetuned,en-pan,S1221,They were scared when they heard the strange noise.,Natakot sila nang madungog nila ang kakaibang tunog.,Natatakot silang nadangog ning kakabahan na rirog.,37.36,0.5099
+finetuned,en-pan,S1227,Let us go to church.,Mapunta kita sa simbahan.,Madara kita sa simbahan.,73.41,0.6452
+finetuned,en-pan,S1228,The mass starts at six.,Gapuno ning misa mga alas-sais.,Gahari ang misa sa alas ses.,27.22,0.6046
+finetuned,en-pan,S1229,The band is playing.,Gatugtog na ang banda.,Gaganaog ang grupo.,18.97,0.5785
+finetuned,en-pan,S1236,"Merry Christmas, Lola!",Maugmang pasko lola!,Madyag na pasko Lola!,28.89,0.8828
+finetuned,en-pan,S1240,We will visit the cemetery.,Mabisita kami sa sementeryo.,Mabisita kami sa lubid.,56.77,0.7421
+finetuned,en-pan,S1241,The chapel is very old.,Napakaluma na ning kapilya.,Kadinak na yung kapilya.,43.19,0.4746
+finetuned,en-pan,S1249,The wake is tonight.,Gaganapon sa gabi ang lamay.,Gaganapon nin banggi nintong gabi.,36.21,0.5614
+finetuned,en-pan,S1261,Bring flowers to the cemetery.,Magdara ning mga burak sa sementeryo.,Magdara ning mga bulak sa lubid.,53.1,0.7574
+finetuned,en-pan,S1264,We share food with everyone.,Igatawan kami ning pagkaon sa gabos.,Nag-abangan kami ning pagkaon sa gabos.,80.68,0.5691
+finetuned,en-pan,S1271,We visit the graves of our relatives on All Saints' Day.,Binibisita namo ang mga puntod ang among kamag anak pag All Saints' Day.,Nagbisita kami sa mga lubid ning among mga paryente sa Alsaint's Day.,30.29,0.6541
+finetuned,en-pan,S1299,The young people perform a folk dance during the program.,Nagsayaw ning folk dance ang mga kabataan habang igaganap ang programa.,Nag perform ang mga kabataan ning mga folk dance kada programa.,50.14,0.4832
+finetuned,en-pan,S1311,The town plaza is full of food stalls tonight.,Puno ning mga pwesto ning pagkaon sa plaza ning banwa nintong gabi.,Puno nin mga food stalls sa plaza nintong gabi.,44.27,0.7121
+finetuned,en-pan,S1315,The barangay will hold an election next month.,Magkakaikan ning eleksyon ang barangay sa sunod na buran.,Mapuno nin eleksyon sa barangay sa masunod na buran.,54.7,0.7221
+finetuned,en-pan,S1319,Our dialect is different from the one spoken in Naga.,Iba ang among tataramon sa tataramon na igagamit ning Naga.,Diba ang among dialekto sa tinagan sa Naga.,31.8,0.4332
+finetuned,en-pan,S1324,He cannot come today.,Mai siya makakapunta ninto.,Mai siya makaabot ninto.,59.7,0.7604
+finetuned,en-pan,S1327,I have two dogs.,Ikan akong dawhang ayam.,Ikan akong dalawang ayam.,72.82,0.676
+finetuned,en-pan,S1341,It is mine.,Ako yan.,Ako yun.,35.51,0.4749
+finetuned,en-pan,S1342,That is theirs.,Sakila yan.,Sa kanila yan.,62.38,0.5904
+finetuned,en-pan,S1349,I almost fell.,Muntik na akong matumba.,Halos ako natumba.,29.24,0.5313
+finetuned,en-pan,S1375,I have been waiting here for one hour.,Sadong oras na akong gaparhurat uya.,Asa isa na oras na akong gahulat dito.,43.49,0.4611
+finetuned,en-pan,S1378,I will call you as soon as I get home.,Tatawagan taka pagabot ko sa baray.,Pag apod na sana ako mag apod sa baray.,34.04,0.4863
+finetuned,en-pan,S1385,"The more you practice, the better you become.",Habang nagsasanay ka mas lalo kang maurag.,"Kung mag-practice ka pa, mas maayo ka.",17.98,0.4548
+finetuned,en-pan,S1390,She told me that she would come tomorrow.,Tinaram niya sa ako na mapunta siya sa aga.,Tinarman niya ako na makaabot siya sa aga.,55.34,0.7012
+finetuned,en-pan,S1399,I did not go because I was sick.,Mai ako nakapunta ta ikan akong sakit.,Mai ako nagpunta ta masakit ako.,44.14,0.7695
+finetuned,en-pan,S1401,"Although it was raining, they still played outside.",Maski nag uran nagkawat pa man syempre sila sa luwas.,"Maski nag uran, galaro pa nila sa luwas.",50.1,0.5551
+finetuned,en-pan,S1403,Carlo is as tall as his father.,Parehas silang harangkaw ni Carlo buda yung kiyang ama.,Mas taas si Carlo tulad sa ama niya.,20.13,0.4273
+finetuned,en-pan,S1410,I am used to waking up early.,Sanay akong magmata ning maaga.,Gabo ako magmata ning aga.,44.13,0.5172
+finetuned,en-pan,S1412,"Because the road was flooded, we walked the long way.",Dahil baha yung daran nagpanaw kami sa mas harayong daran.,"Dahil nagdagos ang kalsada, halayo kaming naglakat.",20.01,0.4428
+finetuned,en-pan,S1419,"My brother wants to study in Manila, but our parents disagree.",Gusto ning pugto kung laraki na mag-adar sa Manila mai gusto ning among magurang.,Gusto ning pugto ko na mag adar sa Manila pero di gayon ang mga magurang namo.,49.49,0.6389
+finetuned,en-pan,S1421,The doctor said my grandfather needs to rest and avoid salt.,Sabi ning doktor kaipuhan magpahingaro ang lolo ko buda iwasan magkaon ning ma asgad.,Tinarman ning doktor na kaipuhan mag pahuway yu akong lolo buda mai mag asin.,40.69,0.6429
+finetuned,en-pan,S1425,The children were so excited that they woke up early.,Sobrang excited ang mga bata kaya maaga sila nagmata.,Grabeng kaguro ang mga bata kaya aga na silang mata.,49.72,0.5264
+finetuned,en-pan,S1435,"If you see Juan, tell him that I am looking for him.",Kung makita mo si Juan taraman mo sakiya na igahanap ko siya.,Kung makita mo si Juan sabihin mo sa kanya na igahanap ko sa kanya.,67.06,0.6237
+finetuned,en-pan,S1439,The new bridge helps farmers bring their vegetables to town.,Nakatabang ang bagong tulay para sa parauma ta mas madari nang madara ang mga gulay sa kilang lugar.,Tinabangan ning bagong tulay ang mga parauma magdala ning mga gulay sa banwa.,43.68,0.7212
+finetuned,en-pan,S1440,"Because he had no umbrella, he got wet on his way home.",Dahil mai siyang payong nalabo siya habang gaparibod siya sakila.,Tunay siyang payong kaya nagdagos siya pag paparibod.,34.5,0.4901
+finetuned,en-pan,S1444,We planted coconut trees along the road for more shade.,Nagtinaman kami ning mga puno ning lubi sa kataning ning tinampo para magkadakor ning lilom.,Nagtanom kami ning mga puno ning mga manok sa gilid ning kalsada para sa mas madagdag na shade.,40.14,0.534
+finetuned,en-pan,S1451,"The firefighters came quickly, so nobody was hurt in the fire.",Madaring nakaabot ang mga bumbero kaya maing nahapdosan sa sunog.,Madari ang mga firefighter kaya mai ning nasaktan sa apoy.,34.96,0.5055
+finetuned,en-pan,S1461,The fiesta was lively because many people came home from abroad.,Makusog ang selebrasyon ning pista ta kadakor taho ang maparibod hari sa ibang bansa.,Magayon ang pista ta kadakor na tao ang nagbarik sa baray hari sa ibang bansa.,52.29,0.5458
+finetuned,en-pan,S1465,The farmers are worried because it has not rained for months.,Gaalala ang mga parauma ta pilang buran nang mai gauran.,Naalala ang mga parauma ta mai nag uran nin mga bulan.,53.47,0.5623
+finetuned,en-pan,S1482,"The new teacher is patient, so all the students like her.",Matiyaga ang bagong maestro kaya gusto siya ning gabos na mga estudyante.,Ma patience yung bagong maestra kaya gusto siya ning mga estudyante.,63.34,0.6285
+finetuned,en-pan,S1494,"After many years abroad, my uncle finally came home for good.",Pagkatapos ning dakor na taon sa ibang bansa sa wakas nakaparibod na ang tiyo ko nang tuluyan.,Pagkatapos ning mga taon sa abroad ang tiyo ko ay naghari para sa tanan.,40.24,0.5568
+finetuned,pan-en,S0006,"Madyag na gabi, sa gabos.","Good evening, everyone.","Good night, everyone.",55.81,0.7746
+finetuned,pan-en,S0010,Madyag ta nabisto taka.,Nice to meet you.,It is easy because you are bored.,15.23,0.5625
+finetuned,pan-en,S0017,Salamat ning grabi.,Thank you very much.,Thank you very much.,100.0,0.8074
+finetuned,pan-en,S0026,Taga pandan ako.,I am from Pandan.,I am from pandan.,66.18,0.8958
+finetuned,pan-en,S0037,Estudyante ako sa Virac.,I am a college student in Virac.,I am a student in Virac.,68.03,0.93
+finetuned,pan-en,S0059,Nabisto mo na ba yung akong asawa na si juan?,"Have you already met my husband, Juan?",Do you know my wife Juan?,18.86,0.8139
+finetuned,pan-en,S0061,Pila kamong magpurugto?,How many brothers and sisters do you have?,How many brothers do you have?,72.36,0.9164
+finetuned,pan-en,S0063,Maugmang Pasko sa imo buda sa bilog mong pamilya!,Merry Christmas to you and your whole family!,Happy Christmas to you and your family!,69.89,0.8935
+finetuned,pan-en,S0066,"Madyag na aga sa inyo gabos, Ako si Ana ang bago ninyong maestra.","Good morning, everyone, I am Ana, your new teacher.","Good morning everyone, I am Ana, your new teacher.",91.03,0.8807
+finetuned,pan-en,S0071,Pakisurat yung numero mo tanganing maburaan taka.,Please write down your number so I can call you.,Write your number so you can borrow money.,38.85,0.7011
+finetuned,pan-en,S0078,Ikaw yung pinakabunsong pugtong laraki sa ako.,You are like a younger brother to me.,You are my youngest brother.,40.95,0.8143
+finetuned,pan-en,S0079,"Madyag na hapon, Igahanap ko yung kapitan ning barangay.","Good afternoon, I am looking for the barangay captain.","Good afternoon, I am looking for the barangay captain.",100.0,0.9706
+finetuned,pan-en,S0090,"Siyempre, pwede akong magtabang.","Of course, I can help.","Of course, I can help you.",90.37,0.8581
+finetuned,pan-en,S0096,Naglalaba ako nin mga bado.,I am washing the clothes.,I washed clothes.,41.36,0.8204
+finetuned,pan-en,S0108,"Darian mo, tarde na kita.","Hurry up, we are late.","Come home, it is already late.",22.92,0.7632
+finetuned,pan-en,S0116,Buraan mo si Ana para sa pagkaon nin gabi.,Call Ana for dinner.,Call Ana for dinner.,100.0,0.8071
+finetuned,pan-en,S0137,"Nahuman na nin load akong cellphone, Pwede ko daw subrion yung sa imong cellphone?","My phone has no more load, can I borrow yours?","My cell phone is loaded, can I borrow it from your phone?",45.7,0.8197
+finetuned,pan-en,S0148,Sigeng layat nin ayam ning kataning namong baray bilog na gabi.,Our neighbor's dog kept barking the whole night.,The dog sneezes at our house last night.,21.04,0.715
+finetuned,pan-en,S0149,Huraton taka sa inotan ning simbahan.,I will wait for you in front of the church.,The church will honor you.,30.87,0.6306
+finetuned,pan-en,S0151,Tayun ta mai mo sinimbag yung text message ko?,Why did you not answer my text message?,Why did you not reply to my text message?,73.51,0.8609
+finetuned,pan-en,S0156,Sarabay kita magkaon sa kantina aban aban.,Let us eat together at the canteen later.,Let us eat at the canteen together.,68.81,0.8891
+finetuned,pan-en,S0166,Pwede mo bang bantayan yung tinadahan namo nin madari?,Can you watch our store for a while?,Can you watch our yard?,48.92,0.5494
+finetuned,pan-en,S0167,Ite-text taka pag-abot ko sa baray.,I will text you when I get home.,Please text me when I get home.,55.44,0.8549
+finetuned,pan-en,S0172,Nadungog ko na magkaikan nin sayawan aban aban na gabi.,I heard that there will be a dance tonight.,I heard people dancing last night.,28.64,0.7454
+finetuned,pan-en,S0174,Dapat magkaturog ka nin maaga ta halata kang pagar.,You should sleep early because you look tired.,You should sleep early because you need rest.,74.52,0.6976
+finetuned,pan-en,S0175,Mapunta ako sa barbero para magpagunting nin buhok.,I am going to the barber to get a haircut.,I am going to the barber to cut my hair.,69.3,0.8791
+finetuned,pan-en,S0185,Igahanap ko yung akong tsinelas bilog nin aga pa.,I have been looking for my slippers all morning.,I am looking for my snacks every morning.,48.28,0.621
+finetuned,pan-en,S0187,"Makusog ang uran, kaya dito kana muna sa baray.","It is raining hard, so let us just stay home.","The rain is heavy, so stay home first.",33.06,0.7428
+finetuned,pan-en,S0195,Naalala mo pa ba yung laraki na nagdara nin mga bag nato sa pantalan?,Do you remember the man who carried our bags at the port?,Do you remember the man who brought our bags to the port?,70.05,0.9361
+finetuned,pan-en,S0199,Magtipid kita nin imo ta sa sunod nin semana na ang pista.,Let us save money because the fiesta is next week.,"Let us share our food, because the fiesta is next week.",72.44,0.7494
+finetuned,pan-en,S0213,Ga prito akong isda.,I am frying fish.,I am boiling fish.,56.2,0.824
+finetuned,pan-en,S0214,Nag prito syang isda.,He fried fish.,He boiled fish.,51.23,0.6113
+finetuned,pan-en,S0215,Ma prito syang isda.,She will fry fish.,He will sell fish.,40.16,0.7002
+finetuned,pan-en,S0249,Ga inom akong kape.,I am drinking coffee.,I am drinking coffee.,100.0,0.9349
+finetuned,pan-en,S0250,Nag inom syang kape.,He drank coffee.,She drank coffee.,84.86,0.9258
+finetuned,pan-en,S0251,Mainom siya ning kape.,She will drink coffee.,She will drink coffee.,100.0,0.8203
+finetuned,pan-en,S0264,Gatinaman siya ning paray.,He is planting rice.,He is planting trees.,66.54,0.7655
+finetuned,pan-en,S0265,Nagtinaman siya ning paray.,She planted rice.,He planted a tree.,41.58,0.7891
+finetuned,pan-en,S0266,Matinaman sila ning paray.,They will plant rice.,They will plant trees.,68.9,0.8583
+finetuned,pan-en,S0291,Nanood siya sa tv.,She is watching television.,She watched TV.,19.19,0.7311
+finetuned,pan-en,S0292,Nanood sila ning tv.,They watched television.,They watch television.,71.72,0.7608
+finetuned,pan-en,S0293,Manood akong tv.,I will watch television.,I am watching TV.,17.96,0.8352
+finetuned,pan-en,S0300,Nagtabo siya ning tubig.,He is fetching water.,He boiled water.,31.85,0.7825
+finetuned,pan-en,S0301,Nag-ugob siya.,She fetched water.,She cried.,17.23,0.5003
+finetuned,pan-en,S0302,Maugob sila.,They will fetch water.,They will be angry.,38.75,0.6265
+finetuned,pan-en,S0315,Gagibo siya ning listahan.,She is making a list.,He is making a list.,85.85,0.8534
+finetuned,pan-en,S0316,Nag-gibo sila ning listahan.,They made a list.,They made a list.,100.0,0.9729
+finetuned,pan-en,S0317,Magibo ako ning listahan.,I will make a list.,I will make a list.,100.0,0.9547
+finetuned,pan-en,S0318,Gagibo sila ning tsaa.,They are making tea.,They are making tea.,100.0,0.976
+finetuned,pan-en,S0319,Nag-gibo ako ning tsaa.,I made tea.,I made tea.,100.0,0.9796
+finetuned,pan-en,S0320,Magibo siya ning tsaa.,He will make tea.,He will make tea.,100.0,0.8458
+finetuned,pan-en,S0351,Hanto ang akong ina.,This is my mother.,Here is my mother.,69.91,0.8909
+finetuned,pan-en,S0355,Siya ang pinakabunsong kung pugtong laraki.,He is my younger brother.,He is the youngest brother.,54.26,0.8326
+finetuned,pan-en,S0357,Asiin si papa mo?,Where is your father?,Where is your father?,100.0,0.9752
+finetuned,pan-en,S0360,Strikto ang magurang ko.,My parents are strict.,My parents are strict.,100.0,0.9682
+finetuned,pan-en,S0364,Kasar ka na?,Are you married?,Are you married now?,85.47,0.9474
+finetuned,pan-en,S0369,Si Juan ang ninong ko.,Juan is my godfather.,Juan is my grandfather.,71.79,0.8732
+finetuned,pan-en,S0400,Magkakikala na kami ning akong barkada simula pa nong kabataan.,My best friend and I have known each other since childhood.,My best friend and I have been friends since we were young.,48.85,0.7553
+finetuned,pan-en,S0405,Yu ina ko yu naghuno sa ako kung painano magtahi.,My mother taught me how to sew.,My mother taught me how to sing.,84.73,0.8329
+finetuned,pan-en,S0407,Babaye ang kagurangi namo.,My sister is the eldest among us.,My older sister is a nurse.,33.29,0.7412
+finetuned,pan-en,S0417,Magkahawong yu pugto mo buda ama mo.,Your brother looks just like your father.,Your brother and your father are very happy.,47.97,0.6412
+finetuned,pan-en,S0422,Nagtrabaho sa abroad yu ama ko kaya yu ina ko yu solo na nagpadakuro sa amo.,"My father worked abroad, so my mother raised us alone.","My father worked abroad, so my mother raised us alone.",100.0,0.9125
+finetuned,pan-en,S0437,Ikan darang regalo para sa gabos yu kilang ama na hari sa manila.,Their father came home from Manila with gifts for everyone.,This is a great gift for everyone who lives in Manila.,32.23,0.8026
+finetuned,pan-en,S0439,Pigabantayan nin akong asawa yu mga bata namo habang gatinda ako nin isda sa saod.,My husband watches the children while I sell fish at the market.,My wife watches over our children while I sell fish at the market.,72.94,0.8193
+finetuned,pan-en,S0442,Gagurang na yu akong mga magurang kaya aalagaan ko sila.,"My parents are getting old, so I will take care of them.","My parents are getting older, so I take care of them.",79.38,0.8412
+finetuned,pan-en,S0458,Basahon nin makusog ang libro.,Read the book aloud.,Read the book hard.,63.42,0.8182
+finetuned,pan-en,S0461,English ang paborito kong subject.,English is my favorite subject.,English is my favorite subject.,100.0,0.9684
+finetuned,pan-en,S0474,Sarado ang library.,The library is closed.,The library is closed.,100.0,0.9909
+finetuned,pan-en,S0480,Kaginubat nin akong bag.,My bag is too heavy.,My bag is broken.,41.14,0.8731
+finetuned,pan-en,S0481,Nakakuha nin perpek na score si Ana.,Ana got perfect scores.,Ana got a perfect score.,68.08,0.8524
+finetuned,pan-en,S0482,Malibok ang mga estudyante.,The students are noisy.,The students are confused.,66.14,0.8907
+finetuned,pan-en,S0483,Maglinya sa luwas mga bata.,"Line up outside, children.",The children are sweating outside.,42.45,0.6888
+finetuned,pan-en,S0485,Pirming murhi si Juan.,Juan is always late.,Juan is always angry.,65.82,0.6531
+finetuned,pan-en,S0499,Nag praktis kami nin sayaw para sa programa nin eskwelahan.,We practiced our dance for the school program.,We practiced dancing for the school program.,74.79,0.8734
+finetuned,pan-en,S0502,Gusto kong maging maestra sa maabot na panahon.,I want to become a teacher someday.,I want to be a teacher next year.,53.36,0.8744
+finetuned,pan-en,S0507,Mai lamang kamo mag paradaragan sa loog nin klasrum.,Please do not run inside the classroom.,Do not just run around in the classroom.,46.51,0.6301
+finetuned,pan-en,S0523,Gapabakar nin humay buda isisida sa skul kantin.,The school canteen sells rice and viand.,The rice is fed and fed at school.,27.96,0.5916
+finetuned,pan-en,S0527,Matula si Pedro pag program.,Pedro will recite a poem during the program.,Pedro will play at the program.,47.8,0.7735
+finetuned,pan-en,S0530,Gasusod ako painano paggamit nin computer.,We are learning how to use the computer.,I am tired of using the computer.,37.59,0.6724
+finetuned,pan-en,S0549,Mai magsayang nin pagkaon.,Do not waste food.,Do not forget the food.,48.24,0.6954
+finetuned,pan-en,S0554,Maghugas ka muna ning kamot.,Wash your hands first.,Wash your hands first.,100.0,0.9819
+finetuned,pan-en,S0563,Mai na ning asukar.,We ran out of sugar.,There is no sugar left.,23.43,0.8828
+finetuned,pan-en,S0566,Maski ahin yung mga langaw.,The flies are everywhere.,No matter where the birds are.,24.97,0.6999
+finetuned,pan-en,S0573,Maglampaso ka ning sarog.,"Mop the floor, please.",Light the floor.,36.14,0.6586
+finetuned,pan-en,S0578,Magbakar kang sugok.,Buy some eggs.,Give me a break.,8.2,0.3787
+finetuned,pan-en,S0579,Mai na kitang bagas.,We have no more rice.,We will not have rice.,39.38,0.5479
+finetuned,pan-en,S0590,Luto na yung tinugon?,Is the rice cooked?,Is the fish already cooked?,51.51,0.6879
+finetuned,pan-en,S0593,Magbakar ka tabi ning dawhang kilong bagas sa tindahan.,Please buy two kilos of rice at the store.,Buy two small bags at the store.,40.78,0.5816
+finetuned,pan-en,S0609,Gagamit kami kahoy pag mai na ning gas.,We use firewood when we run out of gas.,We use wood when there is no more gas.,41.12,0.8156
+finetuned,pan-en,S0618,Tiga kaon ning ilaga yung bagas sa sako.,The rats are eating the rice in the sack.,Eat the rice in your mouth.,28.59,0.5237
+finetuned,pan-en,S0620,Banlihan mo na yung tubig sa container.,Please change the water in the drinking jar.,Wash the water in the container.,41.7,0.7531
+finetuned,pan-en,S0635,Nagbakar akong sariwang mga kinis sa parpangisda.,I bought fresh crabs from the fisherman.,I borrowed fresh fish from the fisherman.,57.97,0.7278
+finetuned,pan-en,S0640,Kadigi ang kardero para sa bagas.,The pot is too small for all this rice.,Keep the cardboard for the rice.,19.56,0.4702
+finetuned,pan-en,S0641,Nagtinaman kami kamatis buda tarong sa tinahang baray.,We grow tomatoes and eggplants in our backyard.,We plant tomatoes and vegetables in every house.,36.4,0.8004
+finetuned,pan-en,S0646,Ikan na naman mga habon sa asukar.,The ants got into the sugar again.,There are rice puddings in the sugar again.,49.89,0.6557
+finetuned,pan-en,S0654,Magderetso sana sa inutan.,Go straight ahead.,Turn right at noon.,19.0,0.6047
+finetuned,pan-en,S0655,Pakitunong dito.,"Stop here, please.",Stop right here.,26.68,0.5857
+finetuned,pan-en,S0673,Nawara kami.,We are lost.,We lost.,52.81,0.7793
+finetuned,pan-en,S0687,Ikan na dito gauntad?,Is this seat taken?,Is it late?,13.95,0.5257
+finetuned,pan-en,S0691,Harawig yu biyahe.,The trip was long.,The trip is long.,63.02,0.8874
+finetuned,pan-en,S0693,Patunuga yu busina.,Honk the horn.,Turn off the fire.,17.31,0.6184
+finetuned,pan-en,S0706,Ikan tilis kahapon sa kalsada.,There was a landslide on the road yesterday.,There are fishes on the road yesterday.,58.67,0.6667
+finetuned,pan-en,S0707,Kulay blue yu among baray harani sa tulay.,Our house is the blue one near the bridge.,Our house near the bridge is blue.,62.8,0.9688
+finetuned,pan-en,S0711,Nalaya ako pagasakay sa lantsa.,I get seasick whenever I ride a boat.,I am free to ride the lantern.,16.19,0.8844
+finetuned,pan-en,S0730,Apat sanang pasahero ang kaya nin tricycle.,The tricycle can carry only four passengers.,The tricycle carry four passengers.,72.05,0.7739
+finetuned,pan-en,S0734,Agap dapat kita maghari nganing makaiwas sa traffic.,We should leave early to avoid the traffic.,We have to go home first to avoid traffic.,40.51,0.6548
+finetuned,pan-en,S0739,Nauyag yu tulay nin bagyo.,The bridge was damaged by the typhoon.,The bridge was damaged by a typhoon.,81.43,0.7517
+finetuned,pan-en,S0741,Kaipuhan na itulak nato yu motor sa taas nin burod.,We had to push the motorcycle up the hill.,We need to leave the motorbike on the hill.,40.76,0.6974
+finetuned,pan-en,S0743,I text taka pag abot ko sa terminal.,I will text you when I arrive at the terminal.,I will text you when I arrive at the terminal.,100.0,0.9415
+finetuned,pan-en,S0748,Mauran.,It is going to rain.,It is raining.,33.13,0.9684
+finetuned,pan-en,S0756,Kalmado ang dagat.,The sea is calm.,The sea is calm.,100.0,0.9645
+finetuned,pan-en,S0758,Ga apaw yu sarog.,The river is overflowing.,The floor is sweeping.,26.86,0.7467
+finetuned,pan-en,S0762,Pagkaarinangahot.,It is very humid.,It is very sad.,55.37,0.6132
+finetuned,pan-en,S0764,Nakita mo yu kilat?,Did you see the lightning?,Did you see the lightning?,100.0,0.8628
+finetuned,pan-en,S0779,Abot sa among tuhod yu baha.,The flood reached our knees.,The flood is at our knees.,60.36,0.6289
+finetuned,pan-en,S0796,Galinig yu among barangay sa beach kada semana.,Our barangay cleans the beach every month.,Our barangay washes up on the beach every week.,59.74,0.7453
+finetuned,pan-en,S0797,Binaha yu mga uma pakatapos nin makusog na uranon.,The rice fields were flooded after the heavy rain.,The fields are closed after the heavy rains.,55.2,0.6358
+finetuned,pan-en,S0802,Kakinusog nin dagat para sa paglangoy nintong ardaw.,The sea is too rough for swimming today.,The sea is warm for swimming today.,68.52,0.7536
+finetuned,pan-en,S0809,Dakor nin lamok pag mauranon.,There are many mosquitoes during the rainy season.,There are mosquitoes when it rains.,40.28,0.818
+finetuned,pan-en,S0811,Nagpaninyaw sa uranon yu mga bata nintong hapon.,The children played in the rain this afternoon.,The children are swimming in the rain this afternoon.,76.94,0.8172
+finetuned,pan-en,S0818,Natumba yu poste nin mga kuryente dahil sa makusog na hangin.,Strong winds knocked down the electric posts.,The pole of the electricity collapsed because of the strong wind.,35.42,0.7395
+finetuned,pan-en,S0828,Pig gakod ni Pedro ang bangka nganing mai tangayon nin lungso.,Pedro tied the boat so the waves would not take it.,Pedro pulled the boat because the wind was not blowing.,34.04,0.5791
+finetuned,pan-en,S0834,Ikan ako kalintura.,I have a fever.,I am bald.,9.68,0.5852
+finetuned,pan-en,S0837,Magbura ka nin doktor!,Call a doctor!,Call a doctor!,100.0,0.7597
+finetuned,pan-en,S0841,Ahin ang hospital?,Where is the hospital?,Where is the hospital?,100.0,0.9887
+finetuned,pan-en,S0847,Madyag na pagmati mo?,Are you feeling better?,Are you feeling well?,63.31,0.666
+finetuned,pan-en,S0848,Madyag na pagbati ko ninto.,I feel much better now.,I feel good now.,32.81,0.7667
+finetuned,pan-en,S0859,Mai ako nakaginhawa nin turtor.,I cannot breathe well.,I cannot breathe the torrent.,65.32,0.7267
+finetuned,pan-en,S0866,Nakagat siya nin ayam.,He was bitten by a dog.,She bit the dog.,23.18,0.7263
+finetuned,pan-en,S0872,Nasugod ako.,I was stung by a bee.,I am tired.,8.19,0.5846
+finetuned,pan-en,S0897,Naghari yu gabos sa building pagtunong nin alarm sa sunog.,Everyone left the building when the fire alarm rang.,Everyone inside the building stopped the alarm because of the fire.,50.53,0.7158
+finetuned,pan-en,S0900,Pig tunong nin akong ama yu pagsigarilyo dahil sa baga.,My father stopped smoking because of his lungs.,My father stopped smoking because of the fever.,75.12,0.7476
+finetuned,pan-en,S0910,Ig bakunahan ako sa clinic kahapon.,I was vaccinated at the health center yesterday.,I was vaccinated at the clinic yesterday.,66.95,0.9336
+finetuned,pan-en,S0912,Butangan ning towel yu angog para sa kalintura.,Put a wet towel on his forehead for the fever.,Add a towel to the coconut for cleaning.,20.72,0.672
+finetuned,pan-en,S0920,Si tropa ko nakagat haras sa uma.,My friend was bitten by a snake in the field.,My soldiers are catching rice in the fields.,31.08,0.5825
+finetuned,pan-en,S0921,Ang botika harani sa saod gapabakar ning baratong burong.,The pharmacy near the market sells cheap medicine.,The pharmacy near the market produces black rice.,58.34,0.7671
+finetuned,pan-en,S0930,Yu imong nina mapila sana yan ning pilang ardaw.,Your wound will heal in a few days.,Your grandmother will take this for five days.,27.74,0.6165
+finetuned,pan-en,S0933,Karpintero yan siya.,He is a carpenter.,He is a carpenter.,100.0,0.992
+finetuned,pan-en,S0943,Masakit yu trabaho.,The work is hard.,The work is painful.,57.65,0.7605
+finetuned,pan-en,S0944,Gatinda siya nin isda.,She sells fish.,He sells fish.,79.25,0.8835
+finetuned,pan-en,S0945,Drayber siya nin tricycle.,He is a tricycle driver.,He drives a tricycle.,60.39,0.9193
+finetuned,pan-en,S0948,Tapos na ang trabaho ko.,I finished my work.,My work is done.,24.21,0.8431
+finetuned,pan-en,S0958,Ga trabaho ako part time.,I work part-time.,I work part-time.,100.0,0.9276
+finetuned,pan-en,S0960,Ga gunting siya nin buhok.,She cuts hair.,She is cutting her hair.,40.26,0.8247
+finetuned,pan-en,S0962,Partahi si Rosa.,Rosa is a dressmaker.,Rosa is pregnant.,31.59,0.4986
+finetuned,pan-en,S0966,Tapos na ang trabaho nintong ardaw.,Work is finished for today.,The work is finished today.,63.86,0.7715
+finetuned,pan-en,S1004,Igaalagaan niya ang mga bata nin ibang taho bilang trabaho niya.,She takes care of other people's children for a living.,She takes care of other people's children as her job.,74.22,0.8543
+finetuned,pan-en,S1006,Puno nin taho sa opisina nin gobyerno ninto.,The government office is full of people today.,The government office is crowded today.,62.22,0.82
+finetuned,pan-en,S1017,Natapos man ning mga mason ang pader bago nag uran.,The masons finished the wall before it rained.,The masons finished the wall before it rained.,100.0,0.858
+finetuned,pan-en,S1020,Nagipon siya ning kiyang sahod kada buran.,She saves part of her salary every month.,He keeps his salary every month.,49.44,0.781
+finetuned,pan-en,S1026,Pa tabang akong i alsa to?,Can you help me carry this?,Can you help me with this?,64.87,0.8245
+finetuned,pan-en,S1031,Apila to?,How much is this?,How much is that?,72.13,0.8321
+finetuned,pan-en,S1035,Pa utro daw?,Can you repeat that?,Is it again?,6.63,0.7287
+finetuned,pan-en,S1040,Paki abot ning asin.,Please pass the salt.,Please bring salt.,39.35,0.7692
+finetuned,pan-en,S1041,Ahin yu banyo?,Where is the comfort room?,Where is the bathroom?,53.19,0.8926
+finetuned,pan-en,S1050,Paki abrihan yu electric fan.,Please turn on the fan.,Please turn off the electric fan.,59.59,0.8502
+finetuned,pan-en,S1054,Pwede mag hingunay?,May I ask a question?,Can I ask you a question?,63.03,0.688
+finetuned,pan-en,S1059,Ma utang daw ako kwarta?,Can you lend me money?,Can I borrow some money?,39.05,0.8787
+finetuned,pan-en,S1060,Ihurat mo nalang ako sa luwas.,Please wait for me outside.,Please call me outside.,55.04,0.6462
+finetuned,pan-en,S1077,Paki taram ki papa mo na tiga hanap ko sya.,Please tell your father that I am looking for him.,Please tell your father that I am looking for him.,100.0,0.8455
+finetuned,pan-en,S1078,Anong oras ga larga yung barko papuntang Tabaco?,What time does the last boat leave for Tabaco?,What time does the boat leave for Tabaco?,83.89,0.9074
+finetuned,pan-en,S1081,Maki subri ako ning bike mo ning pilang oras?,May I borrow your bicycle for a few hours?,Can I borrow your bicycle for a few hours?,90.56,0.8415
+finetuned,pan-en,S1085,Nakimaherak ako na mai nguna ninyo itaram maski kino yung tungkol dito.,Please do not tell anyone about this yet.,I am surprised that you did not tell us first about this.,37.75,0.6783
+finetuned,pan-en,S1105,Sa tingin mo ma uran nintong hapon?,Do you think it will rain this afternoon?,Do you think it will rain this afternoon?,100.0,0.9699
+finetuned,pan-en,S1113,"Ana, mapatabang daw ako mag tipig nintong mga bado?","Ana, can you help me fold these clothes?","Ana, can you help me keep these clothes?",79.7,0.8079
+finetuned,pan-en,S1118,Painano mo naaraman na uya ako?,How did you know that I was here?,How did you know I was here?,76.62,0.8483
+finetuned,pan-en,S1154,Pinapatawad takana.,I forgive you.,We are sorry.,9.58,0.8705
+finetuned,pan-en,S1155,Salamat sa pagtabang.,Thank you for your help.,Thank you for your help.,100.0,0.8082
+finetuned,pan-en,S1156,Excited ako para sa aga.,I am excited for tomorrow.,I am excited for tomorrow.,100.0,0.8788
+finetuned,pan-en,S1157,Mai ka magalala sa ako.,Do not worry about me.,Do not worry about me.,100.0,0.9266
+finetuned,pan-en,S1161,Pagkanilibok nila.,They are very noisy.,They are confused.,37.71,0.9391
+finetuned,pan-en,S1162,Kaginayon niya!,That is beautiful!,He is angry!,11.47,0.7719
+finetuned,pan-en,S1172,Grabi kung pasasalamat.,I am so grateful.,Thank you very much.,8.5,0.769
+finetuned,pan-en,S1176,Grabi kung takot ninyong bagyo na nakaaging taon.,I was so scared during the typhoon last year.,Many people are afraid of the typhoon last year.,51.0,0.7194
+finetuned,pan-en,S1181,Proud na proud kami na nakapasa siya sa board exam.,We were very proud when she passed the board exam.,We are proud that he passed the board exam.,57.42,0.8761
+finetuned,pan-en,S1184,Naniwara ako na perming magayon ang resulta sa pagtrabaho.,I believe that hard work always pays off.,I forget that work results are always good.,27.58,0.6651
+finetuned,pan-en,S1195,Maugma ako kapag nakikita ko na magkairibahan ang pamilya ko.,It makes me happy to see my family together.,I am happy to see my family together.,75.38,0.7915
+finetuned,pan-en,S1210,Maugma ang mga bata ta nagpuno na maguran.,The children were happy when it started to rain.,The children are happy because it rained so much.,40.81,0.7297
+finetuned,pan-en,S1216,Pagar ako pero maugma ako sa ginibo natong trabaho.,"I am tired, but I am happy with our work.","I am tired, but I am happy with the work we do.",77.71,0.808
+finetuned,pan-en,S1221,Natakot sila nang madungog nila ang kakaibang tunog.,They were scared when they heard the strange noise.,They panic when they hear strange sounds.,40.84,0.8578
+finetuned,pan-en,S1227,Mapunta kita sa simbahan.,Let us go to church.,We will go to the church.,45.17,0.8557
+finetuned,pan-en,S1228,Gapuno ning misa mga alas-sais.,The mass starts at six.,The mass starts at six o'clock.,87.3,0.7776
+finetuned,pan-en,S1229,Gatugtog na ang banda.,The band is playing.,The band is playing now.,88.61,0.8797
+finetuned,pan-en,S1236,Maugmang pasko lola!,"Merry Christmas, Lola!","Happy Christmas, Grandma!",47.98,0.7325
+finetuned,pan-en,S1240,Mabisita kami sa sementeryo.,We will visit the cemetery.,We will visit the cemetery.,100.0,0.9877
+finetuned,pan-en,S1241,Napakaluma na ning kapilya.,The chapel is very old.,The chapel is already broken.,53.49,0.7397
+finetuned,pan-en,S1249,Gaganapon sa gabi ang lamay.,The wake is tonight.,The plants grow late at night.,28.49,0.6225
+finetuned,pan-en,S1261,Magdara ning mga burak sa sementeryo.,Bring flowers to the cemetery.,Bring the flowers to the cemetery.,86.64,0.7365
+finetuned,pan-en,S1264,Igatawan kami ning pagkaon sa gabos.,We share food with everyone.,We buy food everywhere.,27.27,0.6686
+finetuned,pan-en,S1271,Binibisita namo ang mga puntod ang among kamag anak pag All Saints' Day.,We visit the graves of our relatives on All Saints' Day.,We visit our relatives on All Saints' Day.,73.17,0.8173
+finetuned,pan-en,S1299,Nagsayaw ning folk dance ang mga kabataan habang igaganap ang programa.,The young people perform a folk dance during the program.,The children danced folk dances while the program was held.,35.69,0.8079
+finetuned,pan-en,S1311,Puno ning mga pwesto ning pagkaon sa plaza ning banwa nintong gabi.,The town plaza is full of food stalls tonight.,The town plaza is full of food polls tonight.,84.51,0.8087
+finetuned,pan-en,S1315,Magkakaikan ning eleksyon ang barangay sa sunod na buran.,The barangay will hold an election next month.,The barangay elections will be held next month.,61.12,0.8711
+finetuned,pan-en,S1319,Iba ang among tataramon sa tataramon na igagamit ning Naga.,Our dialect is different from the one spoken in Naga.,Our dish is different from that used by the Naga.,49.36,0.7176
+finetuned,pan-en,S1324,Mai siya makakapunta ninto.,He cannot come today.,She cannot go today.,49.14,0.691
+finetuned,pan-en,S1327,Ikan akong dawhang ayam.,I have two dogs.,I have two dogs.,100.0,0.9425
+finetuned,pan-en,S1341,Ako yan.,It is mine.,That is me.,26.49,0.8407
+finetuned,pan-en,S1342,Sakila yan.,That is theirs.,That is funny.,38.59,0.5644
+finetuned,pan-en,S1349,Muntik na akong matumba.,I almost fell.,I almost fell down.,82.28,0.628
+finetuned,pan-en,S1375,Sadong oras na akong gaparhurat uya.,I have been waiting here for one hour.,I have been waiting here for an hour.,81.52,0.8128
+finetuned,pan-en,S1378,Tatawagan taka pagabot ko sa baray.,I will call you as soon as I get home.,I will call you when I get home.,63.93,0.9397
+finetuned,pan-en,S1385,Habang nagsasanay ka mas lalo kang maurag.,"The more you practice, the better you become.","While you are training, you will feel more comfortable.",22.78,0.5053
+finetuned,pan-en,S1390,Tinaram niya sa ako na mapunta siya sa aga.,She told me that she would come tomorrow.,He told me he would go tomorrow.,48.99,0.7574
+finetuned,pan-en,S1399,Mai ako nakapunta ta ikan akong sakit.,I did not go because I was sick.,I couldn't go because I was sick.,74.46,0.8492
+finetuned,pan-en,S1401,Maski nag uran nagkawat pa man syempre sila sa luwas.,"Although it was raining, they still played outside.","Despite the rain, they are still outside.",34.7,0.7365
+finetuned,pan-en,S1403,Parehas silang harangkaw ni Carlo buda yung kiyang ama.,Carlo is as tall as his father.,Carlo and his father are washing their hands together.,40.67,0.7074
+finetuned,pan-en,S1410,Sanay akong magmata ning maaga.,I am used to waking up early.,I wake up early tomorrow.,32.78,0.7609
+finetuned,pan-en,S1412,Dahil baha yung daran nagpanaw kami sa mas harayong daran.,"Because the road was flooded, we walked the long way.","Because the road was flooded, we went to the nearest road.",64.74,0.7853
+finetuned,pan-en,S1419,Gusto ning pugto kung laraki na mag-adar sa Manila mai gusto ning among magurang.,"My brother wants to study in Manila, but our parents disagree.",The older brother who works in Manila does not like our parents.,38.41,0.692
+finetuned,pan-en,S1421,Sabi ning doktor kaipuhan magpahingaro ang lolo ko buda iwasan magkaon ning ma asgad.,The doctor said my grandfather needs to rest and avoid salt.,The doctor told me that my grandfather needs medicine to avoid food.,52.31,0.6069
+finetuned,pan-en,S1425,Sobrang excited ang mga bata kaya maaga sila nagmata.,The children were so excited that they woke up early.,The children were so excited that they woke up early.,100.0,0.9133
+finetuned,pan-en,S1435,Kung makita mo si Juan taraman mo sakiya na igahanap ko siya.,"If you see Juan, tell him that I am looking for him.","If you see Juan, you should know that I am looking for him.",75.25,0.8758
+finetuned,pan-en,S1439,Nakatabang ang bagong tulay para sa parauma ta mas madari nang madara ang mga gulay sa kilang lugar.,The new bridge helps farmers bring their vegetables to town.,The new bridge helps the farmers because the vegetables come home faster.,54.83,0.7317
+finetuned,pan-en,S1440,Dahil mai siyang payong nalabo siya habang gaparibod siya sakila.,"Because he had no umbrella, he got wet on his way home.","Because he does not have an umbrella, he walks around the house.",41.78,0.6149
+finetuned,pan-en,S1444,Nagtinaman kami ning mga puno ning lubi sa kataning ning tinampo para magkadakor ning lilom.,We planted coconut trees along the road for more shade.,We planted coconut trees near the vineyard to grow flowers.,48.82,0.7282
+finetuned,pan-en,S1451,Madaring nakaabot ang mga bumbero kaya maing nahapdosan sa sunog.,"The firefighters came quickly, so nobody was hurt in the fire.","The firefighters arrived early, so we got caught in the fire.",51.32,0.7817
+finetuned,pan-en,S1461,Makusog ang selebrasyon ning pista ta kadakor taho ang maparibod hari sa ibang bansa.,The fiesta was lively because many people came home from abroad.,The festive celebration is intense because many people come from abroad.,56.26,0.7069
+finetuned,pan-en,S1465,Gaalala ang mga parauma ta pilang buran nang mai gauran.,The farmers are worried because it has not rained for months.,The farmers are worried because it has not rained for several months.,92.51,0.7598
+finetuned,pan-en,S1482,Matiyaga ang bagong maestro kaya gusto siya ning gabos na mga estudyante.,"The new teacher is patient, so all the students like her.","The new teacher is so tough, she likes all the students.",60.71,0.6675
+finetuned,pan-en,S1494,Pagkatapos ning dakor na taon sa ibang bansa sa wakas nakaparibod na ang tiyo ko nang tuluyan.,"After many years abroad, my uncle finally came home for good.","After many years abroad, my uncle finally came home.",85.34,0.8549
+finetuned,vir-pan,S0006,Mayad na banggi saindo gabos.,"Madyag na gabi, sa gabos.",Mayad na gabi sa gabos.,56.88,0.6519
+finetuned,vir-pan,S0010,Maugma akong mamidbidan taka.,Madyag ta nabisto taka.,Maugma akong mabisita saimo.,17.8,0.5664
+finetuned,vir-pan,S0017,Mabalos ning grabi.,Salamat ning grabi.,Mabalos nin graby.,22.04,0.4372
+finetuned,vir-pan,S0026,Taga Pandan ako.,Taga pandan ako.,Taga Pandan ako.,64.86,0.8394
+finetuned,vir-pan,S0037,Estudyante ako ning kolehiyo sa Virac.,Estudyante ako sa Virac.,Studyante ako sa kolehiyo sa Virac.,77.14,0.7182
+finetuned,vir-pan,S0059,"Namidbidan mo na su agom ko, juan?",Nabisto mo na ba yung akong asawa na si juan?,"Nahubon mo na ang akong lolo, Juan?",27.07,0.4714
+finetuned,vir-pan,S0061,Pila ang tugang mo?,Pila kamong magpurugto?,Pila ang pugto mo?,27.95,0.8721
+finetuned,vir-pan,S0063,Maligayang pasko saimo buda saindong pamilya!,Maugmang Pasko sa imo buda sa bilog mong pamilya!,Madyag na pasko sa iyo buda sa inyong pamilya!,45.45,0.7132
+finetuned,vir-pan,S0066,"Marhay na aldaw sa saindong gabos, Ako si Ana, bag'o nindo na guro.","Madyag na aga sa inyo gabos, Ako si Ana ang bago ninyong maestra.","Madyag na ardaw sa among baray, si Ana na bag-ong maestra.",42.7,0.6067
+finetuned,vir-pan,S0071,Paki surat na sana su number mo para maapudan taka.,Pakisurat yung numero mo tanganing maburaan taka.,Paki sulat yung number mo para magpatawad sa imo.,30.05,0.4834
+finetuned,vir-pan,S0078,Bagi ka nang nakababatang tugang ko.,Ikaw yung pinakabunsong pugtong laraki sa ako.,Maugma ka na sa pugto ko.,16.11,0.3884
+finetuned,vir-pan,S0079,"Mayad na hapon, yahanap ko tabi si Kapitan.","Madyag na hapon, Igahanap ko yung kapitan ning barangay.","Madyag na hapon, maghanap ako nin kapitan.",46.48,0.6027
+finetuned,vir-pan,S0090,"Aw ta mag dai, iyo makatuwang ako.","Siyempre, pwede akong magtabang.","Mai, pwede mong tabangan ako.",38.14,0.4602
+finetuned,vir-pan,S0096,Nanlalaba baga ako ning mga bado.,Naglalaba ako nin mga bado.,Naglalaba ako nin mga bado.,100.0,0.5297
+finetuned,vir-pan,S0108,"Darian mo na, huri na kita.","Darian mo, tarde na kita.",Magdagdag na tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi tabi,2.71,0.7887
+finetuned,vir-pan,S0116,Apudon mo si Anna ta makaon na.,Buraan mo si Ana para sa pagkaon nin gabi.,Paki apod-apod si Ana ta nagkaon na.,27.36,0.5352
+finetuned,vir-pan,S0137,"Dai na nin load an phone ko, pwede makisubri nin saimo?","Nahuman na nin load akong cellphone, Pwede ko daw subrion yung sa imong cellphone?","Mai na nin load yung selpon ko, pwede ka bang magsubri sa amo?",30.78,0.5557
+finetuned,vir-pan,S0148,Nagparatahol su ayam kang kataning mi bilog na banggi.,Sigeng layat nin ayam ning kataning namong baray bilog na gabi.,Nagparatahol ang ayam ning kataning ko nintong gabi.,41.11,0.5499
+finetuned,vir-pan,S0149,Mahallat ako saimo sa inutan nin simbahan.,Huraton taka sa inotan ning simbahan.,Maugma ako sa imo sa simbahan.,31.66,0.55
+finetuned,vir-pan,S0151,Ngata ta dai mo sinimbag su text message ko?,Tayun ta mai mo sinimbag yung text message ko?,Tayon ta dai mo binasa ang text message ko?,50.11,0.6031
+finetuned,vir-pan,S0156,Mara sabay ta magsiba abab-aban sa kantin.,Sarabay kita magkaon sa kantina aban aban.,Mai man kita magkita sa kantin.,33.25,0.3897
+finetuned,vir-pan,S0166,Pwedeng pakibantayan muna ang tindahan mi saglit?,Pwede mo bang bantayan yung tinadahan namo nin madari?,Pwede mo bang bisitahan muna yung tindahan namo?,50.56,0.4363
+finetuned,vir-pan,S0167,Ma text na sana ako saimo pag nakasampot na ako sa hallong.,Ite-text taka pag-abot ko sa baray.,Ma text ako sa imo pag nakaabot na ako sa hall.,22.44,0.6571
+finetuned,vir-pan,S0172,Balita ko igwang pa bayle aban aban na banggi.,Nadungog ko na magkaikan nin sayawan aban aban na gabi.,Nabalita ko pa aban aban aban aban na gabi.,42.93,0.5119
+finetuned,vir-pan,S0174,Amayan mo dapat ang katulog mo ta baging pagall ka.,Dapat magkaturog ka nin maaga ta halata kang pagar.,Kaipuhan mo na magkaturog nin katurog ta madagma ka.,31.07,0.3375
+finetuned,vir-pan,S0175,Mapunta ako sa paguntingan ta mapagunting lamang.,Mapunta ako sa barbero para magpagunting nin buhok.,Mapunta ako sa pagunting ta kadapat lamang ang pagunting.,43.33,0.3802
+finetuned,vir-pan,S0185,Kaso bagong aga pa akong hanap kaso tsinelas ko.,Igahanap ko yung akong tsinelas bilog nin aga pa.,Bagong aga na sana ako maghanap nin tsinelas ko.,32.84,0.5038
+finetuned,vir-pan,S0187,"Kusog kusog kang ulan, kaya uya sana kami sa halong.","Makusog ang uran, kaya dito kana muna sa baray.",Grabeng uran kaya maghari kami sa baray.,34.1,0.5203
+finetuned,vir-pan,S0195,Namidbidan mo pa su tawong nagbuhat kaso mga bag tah sa port?,Naalala mo pa ba yung laraki na nagdara nin mga bag nato sa pantalan?,Naviddan mo pa ba yung tao na nagbuhat nin bag sa port?,33.71,0.4627
+finetuned,vir-pan,S0199,Magtipid na kita ning imo tah su fiesta sa masunod na semana na.,Magtipid kita nin imo ta sa sunod nin semana na ang pista.,Magtipig na kita ta masunod na semana ang pista.,50.48,0.6162
+finetuned,vir-pan,S0213,Gaprito ako ning sira.,Ga prito akong isda.,Gaparito ako nin sila.,37.68,0.6107
+finetuned,vir-pan,S0214,Nagluto siya ning sira.,Nag prito syang isda.,Nagluto siya ning isda.,41.44,0.7313
+finetuned,vir-pan,S0215,Siya maluto ning sira.,Ma prito syang isda.,Ma luto siyang isda.,51.25,0.6653
+finetuned,vir-pan,S0249,Gainom ako nin kape.,Ga inom akong kape.,Gainom akong kape.,89.51,0.7178
+finetuned,vir-pan,S0250,Nag-inom siya nin kape.,Nag inom syang kape.,Nag inom siya ning kape.,67.66,0.8528
+finetuned,vir-pan,S0251,Mainom siya nin kape.,Mainom siya ning kape.,Makainom siya ning kape.,89.46,0.6904
+finetuned,vir-pan,S0264,Gatanom siya ning paloy.,Gatinaman siya ning paray.,Ga tinaman siyang kahoy.,48.55,0.5472
+finetuned,vir-pan,S0265,Nagtanom siya ning paroy.,Nagtinaman siya ning paray.,Nagtinaman siyang paroy.,58.98,0.7299
+finetuned,vir-pan,S0266,Matanom sinda ning paroy.,Matinaman sila ning paray.,Ma tinaman silang paroy.,55.16,0.6171
+finetuned,vir-pan,S0291,Gahiling siya ning tv.,Nanood siya sa tv.,Gabuya siya ning tv.,29.58,0.5692
+finetuned,vir-pan,S0292,Naghiling sinda ning tv.,Nanood sila ning tv.,Nagkita sila ning tv.,64.54,0.5587
+finetuned,vir-pan,S0293,Mahiling ako ning tv.,Manood akong tv.,Mapanood ako nin tv.,56.62,0.7105
+finetuned,vir-pan,S0300,Gatabo siya ning tubig.,Nagtabo siya ning tubig.,Gahago siyang tubig.,47.05,0.5032
+finetuned,vir-pan,S0301,Gatabo siya ning tubig.,Nag-ugob siya.,Gahago siyang tubig.,21.76,0.5032
+finetuned,vir-pan,S0302,Matabo sinda ning tubig.,Maugob sila.,Maabunan silang tubig.,21.59,0.5456
+finetuned,vir-pan,S0315,Nagibo siya nin listahan.,Gagibo siya ning listahan.,Naggibo siya ning listahan.,87.46,0.6593
+finetuned,vir-pan,S0316,Naggibo sinda nin listahan.,Nag-gibo sila ning listahan.,Naggibo silang listahan.,61.93,0.6404
+finetuned,vir-pan,S0317,Magibo ako nin listahan.,Magibo ako ning listahan.,Gaganapon ako ning list.,48.54,0.5653
+finetuned,vir-pan,S0318,Gatimpla sinda nin tsaa.,Gagibo sila ning tsaa.,Gaparuma sila ning tsa.,52.39,0.3214
+finetuned,vir-pan,S0319,Nagtimpla ako nin tsaa.,Nag-gibo ako ning tsaa.,Nag timpla akong tsa.,26.15,0.4835
+finetuned,vir-pan,S0320,Matimpla siya nin tsaa.,Magibo siya ning tsaa.,Ma limpyo siya ning chai.,42.47,0.4632
+finetuned,vir-pan,S0351,Ini si mama ko.,Hanto ang akong ina.,Ito yung ina ko.,24.96,0.5992
+finetuned,vir-pan,S0355,Nguhod ko syang lalaking tugang.,Siya ang pinakabunsong kung pugtong laraki.,Naghubod ako sa pugto ko.,11.87,0.5665
+finetuned,vir-pan,S0357,Asain si papa mo?,Asiin si papa mo?,Siin yung ama mo?,24.34,0.6943
+finetuned,vir-pan,S0360,Strikto ang magulang ko.,Strikto ang magurang ko.,Strikto ang mga magurang ko.,86.46,0.5828
+finetuned,vir-pan,S0364,Nag agom ka na?,Kasar ka na?,Nag lomog ka na ba?,29.51,0.4462
+finetuned,vir-pan,S0369,Ninong ko si Juan.,Si Juan ang ninong ko.,Si Juan yung lolo ko.,37.0,0.7929
+finetuned,vir-pan,S0400,Ang barkada ko bisto ko na an puon araki pa kami.,Magkakikala na kami ning akong barkada simula pa nong kabataan.,Ang barkada ko bisto ang mga barkada ko habang lagaki pa kami.,28.86,0.4376
+finetuned,vir-pan,S0405,Su mama ko ang nagtutulo sako mag tahi.,Yu ina ko yu naghuno sa ako kung painano magtahi.,Tinuruan ako nin akong ina na magtahi.,31.16,0.4789
+finetuned,vir-pan,S0407,Su tugang kong babayi an pinaka matua samuya.,Babaye ang kagurangi namo.,Ang pugto kong babaye ang pinakamarida namo.,41.14,0.5356
+finetuned,vir-pan,S0417,Kapandok ning ama mo su tugang mo na lalaki.,Magkahawong yu pugto mo buda ama mo.,Kapundok nin ama mo yung pugto mo.,38.01,0.6446
+finetuned,vir-pan,S0422,"Su ama ko nagtrabaho sa abroad, kaya su ina ko pinadakura ako ning solo sana.",Nagtrabaho sa abroad yu ama ko kaya yu ina ko yu solo na nagpadakuro sa amo.,Gatrabaho ang ama ko sa ibang bansa kaya ginpadara ako nin ina ko ning solo.,31.9,0.5864
+finetuned,vir-pan,S0437,Nagparibod su ama ninda hari ning manila na may regalo para sa gabos.,Ikan darang regalo para sa gabos yu kilang ama na hari sa manila.,Nagparibod sa Manila yung ama nila na may regalo para sa gabos.,49.96,0.5926
+finetuned,vir-pan,S0439,Su agom ko ang gabantay sa mga aki habang gatinda ako ning sila sa saod.,Pigabantayan nin akong asawa yu mga bata namo habang gatinda ako nin isda sa saod.,Gaabot ang akong lola sa mga bata habang gatinda ako ning mga sila sa saod.,50.07,0.6123
+finetuned,vir-pan,S0442,"Ga gurang na ang mga magurang ko, kaya i alagaan ko sinda.",Gagurang na yu akong mga magurang kaya aalagaan ko sila.,Ga gurang na ang mga magurang ko kaya ako ang gaatiman sa kanila.,50.85,0.5553
+finetuned,vir-pan,S0458,Kusugan mo pagbasahi.,Basahon nin makusog ang libro.,Makusog ka sa pagbasa.,18.83,0.4244
+finetuned,vir-pan,S0461,Ang paborito ko na Asignatura ay Ingles.,English ang paborito kong subject.,Ang paborito kong Asignatura ang Ingles.,47.12,0.7285
+finetuned,vir-pan,S0474,Sarado su library.,Sarado ang library.,Sarado ang library.,100.0,0.7729
+finetuned,vir-pan,S0480,Kaginabat ning bag ko.,Kaginubat nin akong bag.,Kaginabat yung bag ko.,33.31,0.5696
+finetuned,vir-pan,S0481,Naka perfect score si Ana.,Nakakuha nin perpek na score si Ana.,Perpekto ang score ni Ana.,29.89,0.8216
+finetuned,vir-pan,S0482,Malibok su mga studyante.,Malibok ang mga estudyante.,Malibok ang mga estudyante.,100.0,0.7771
+finetuned,vir-pan,S0483,Linya kamo sa luwas mga aki.,Maglinya sa luwas mga bata.,"Ikan linya sa luwas, mga bata.",70.53,0.6057
+finetuned,vir-pan,S0485,Late permi si Juan.,Pirming murhi si Juan.,Pirmi late si Juan.,45.45,0.6105
+finetuned,vir-pan,S0499,Nag praktis kami ning sayaw para sa programa sa eskwelahan.,Nag praktis kami nin sayaw para sa programa nin eskwelahan.,Nag-practice kami ning mga pagsayaw para sa programa sa eskwelahan.,59.37,0.7664
+finetuned,vir-pan,S0502,Gusto ko maging maestra pag abot ning panahon.,Gusto kong maging maestra sa maabot na panahon.,Gusto ko maging maestra sa panahon.,62.57,0.6366
+finetuned,vir-pan,S0507,Dae tabi mag dalagan sa laog kan klase.,Mai lamang kamo mag paradaragan sa loog nin klasrum.,Mai ka magdalagan sa klase.,22.2,0.5755
+finetuned,vir-pan,S0523,Sa canteen gatinda ning maluto buda ulam.,Gapabakar nin humay buda isisida sa skul kantin.,Ga gatinda ning humay buda ulam sa kantin.,39.26,0.6889
+finetuned,vir-pan,S0527,Matula si Pedro sa programa.,Matula si Pedro pag program.,Matula sa programa si Pedro.,59.76,0.57
+finetuned,vir-pan,S0530,Ga adal kami painano igamit ang kompyuter.,Gasusod ako painano paggamit nin computer.,Ga adar kami pag gamit ning computer.,42.55,0.6713
+finetuned,vir-pan,S0549,Dai ka magsayang ning pagkaon.,Mai magsayang nin pagkaon.,Mai magdagdag nin pagkaon.,64.18,0.5364
+finetuned,vir-pan,S0554,Maghugas ka muna nin kamot.,Maghugas ka muna ning kamot.,Maghugas muna nin mga kamot.,57.83,0.6915
+finetuned,vir-pan,S0563,Naubos na so asukar.,Mai na ning asukar.,Naubos na ang asukar.,49.02,0.8018
+finetuned,vir-pan,S0566,Ga kalat so mga dokumento.,Maski ahin yung mga langaw.,Ga taraman yung mga dokumento.,32.21,0.5015
+finetuned,vir-pan,S0573,Limpyahan mo na so salog.,Maglampaso ka ning sarog.,Maglinig na sa salog.,20.16,0.5526
+finetuned,vir-pan,S0578,Bakal ka ning sugok.,Magbakar kang sugok.,Ma sugok ka.,24.46,0.3669
+finetuned,vir-pan,S0579,Dai na kami nin sobrang maluto.,Mai na kitang bagas.,Mai na kaming sobra na maluto.,33.57,0.6557
+finetuned,vir-pan,S0590,Luto na su maluto?,Luto na yung tinugon?,Luto na ba yung humay?,40.87,0.7729
+finetuned,vir-pan,S0593,Magbakal ka ning duwang kilo na bagas sa tindahan.,Magbakar ka tabi ning dawhang kilong bagas sa tindahan.,Magbakar ka ning dalawang kilo nin bagas sa tindahan.,66.31,0.71
+finetuned,vir-pan,S0609,Gagamit kami ning kahoy pag nauubusan kmi ning gasul.,Gagamit kami kahoy pag mai na ning gas.,Gagamiton kami ning mga kahoy pag nagubusan kami ning gas.,54.23,0.5224
+finetuned,vir-pan,S0618,Ang mga kino tiga kalaon ang paloy sa sako.,Tiga kaon ning ilaga yung bagas sa sako.,Pigakaon ning mga manok yung mga pallay sa akong ulo.,36.25,0.3449
+finetuned,vir-pan,S0620,Paki palitan ang tubig sa pitsel.,Banlihan mo na yung tubig sa container.,Paki bali ang tubig sa pitsel.,27.73,0.6197
+finetuned,vir-pan,S0635,Nag bakal ako ning mga sariwa na an-it sa maninila.,Nagbakar akong sariwang mga kinis sa parpangisda.,Nag bakar akong mga sariwa sa maninila.,41.77,0.538
+finetuned,vir-pan,S0640,Kasinaday ning kahangan para sa bagas na uni.,Kadigi ang kardero para sa bagas.,Gaganapon ang mga igwa para sa bagas uni.,42.09,0.43
+finetuned,vir-pan,S0641,Gapatubo kami nin kamatis buda talong sa rikod namo.,Nagtinaman kami kamatis buda tarong sa tinahang baray.,Ga taraman kami ning mga tomato buda mga tinaman sa among likod.,34.82,0.4574
+finetuned,vir-pan,S0646,Nakalaog nanaman ang mga tanga sa asukar.,Ikan na naman mga habon sa asukar.,Nagtinaman ang mga tinaman sa asukar.,45.31,0.5274
+finetuned,vir-pan,S0654,Diretso sana tabi.,Magderetso sana sa inutan.,Magtadong ka.,11.29,0.4411
+finetuned,vir-pan,S0655,"Uya na ako, tunong na tabi.",Pakitunong dito.,"Uya na ako, tanaw tabi.",11.43,0.4689
+finetuned,vir-pan,S0673,Nalaog kita.,Nawara kami.,Nahigayon kita.,12.92,0.3777
+finetuned,vir-pan,S0687,Igwa na tabi nin gatukaw uya?,Ikan na dito gauntad?,Igwa na ba nagmata dito?,27.3,0.3661
+finetuned,vir-pan,S0691,Halawig an biyahe.,Harawig yu biyahe.,Halayo ang biyahe.,39.33,0.817
+finetuned,vir-pan,S0693,Patanogon an sungay.,Patunuga yu busina.,Ipanong mo yung baray.,12.45,0.36
+finetuned,vir-pan,S0706,Kaso hapon nagguho so lupa sa tinampo kaso hapon.,Ikan tilis kahapon sa kalsada.,Nahubon ang lupa sa tinampo sa hapon.,21.79,0.4734
+finetuned,vir-pan,S0707,Su halong na kolor blue na halani sa tulay ang samong halong.,Kulay blue yu among baray harani sa tulay.,Ang halong nin blue harani sa tulay ang among baray.,58.34,0.6079
+finetuned,vir-pan,S0711,Nalibong ako pag gasakay nin barko.,Nalaya ako pagasakay sa lantsa.,Nalibong ako habang ga sakay sa barko.,32.92,0.6307
+finetuned,vir-pan,S0730,Apat sanang pasahero ang kayang isakay ning tricycle.,Apat sanang pasahero ang kaya nin tricycle.,Ikan apat na pasahero ang makapunta sa tricycle.,48.21,0.5563
+finetuned,vir-pan,S0734,Dapat maghari kitang amay nganing dae kita mamurhi.,Agap dapat kita maghari nganing makaiwas sa traffic.,Kaipuhan kitang maghari bago kita maghari.,29.64,0.6634
+finetuned,vir-pan,S0739,Nauyag su tulay ning bagyo.,Nauyag yu tulay nin bagyo.,Nahugas ang tulay dahil sa bagyo.,33.65,0.5679
+finetuned,vir-pan,S0741,Kaipo nita i turak su motor sa tukadon.,Kaipuhan na itulak nato yu motor sa taas nin burod.,Kaipuhan ko na ayuhon yung motor sa tukadon.,34.51,0.5162
+finetuned,vir-pan,S0743,Ma text ako saimo pag abot ko ning terminal.,I text taka pag abot ko sa terminal.,Ma text ako sa imo pag abot ko sa terminal.,71.25,0.7742
+finetuned,vir-pan,S0748,Ma ulan yan.,Mauran.,Mai mag uran yan.,31.92,0.6648
+finetuned,vir-pan,S0756,Kalmado ang dagat.,Kalmado ang dagat.,Kalmado ang dagat.,100.0,0.7555
+finetuned,vir-pan,S0758,Ang sapa gaapaw.,Ga apaw yu sarog.,Gahari ang sapa.,17.4,0.3918
+finetuned,vir-pan,S0762,Napaka maaringahot.,Pagkaarinangahot.,Grabeng makusog.,13.42,0.3796
+finetuned,vir-pan,S0764,Nahiling mo su kidlat?,Nakita mo yu kilat?,Nakita mo ba yung ilaw?,46.54,0.6768
+finetuned,vir-pan,S0779,Abot tuhod mi su baha.,Abot sa among tuhod yu baha.,Mai namot nin baha.,21.24,0.4072
+finetuned,vir-pan,S0796,Su barangay mi ga limpya sa baybayon kada bulan.,Galinig yu among barangay sa beach kada semana.,Naglinig ang among barangay sa baybayon kada buwan.,47.09,0.7498
+finetuned,vir-pan,S0797,Ang mga palayan baha ta sa makusog na ulan.,Binaha yu mga uma pakatapos nin makusog na uranon.,Nagbaha ang mga banwa dahil sa makusog na uran.,33.24,0.5569
+finetuned,vir-pan,S0802,And dagat ngunyan makusog.,Kakinusog nin dagat para sa paglangoy nintong ardaw.,Makusog nin dagat ninto.,31.2,0.5903
+finetuned,vir-pan,S0809,Dakol nin lamok pag ga ulanon.,Dakor nin lamok pag mauranon.,Kadakor ning mga salamangka kapag ga ulan.,27.05,0.4947
+finetuned,vir-pan,S0811,Yung mga aki nagkalawat sa uran ngunyan na hapon.,Nagpaninyaw sa uranon yu mga bata nintong hapon.,Nagkalawat ang mga bata dahil sa uran ngunyan na hapon.,39.55,0.6377
+finetuned,vir-pan,S0818,Ang makusog na hangin tinumba so poste.,Natumba yu poste nin mga kuryente dahil sa makusog na hangin.,Nahubon nin makusog na hangin ang poste.,39.23,0.6136
+finetuned,vir-pan,S0828,Piggakod ni Pedro ang sainyang bangka tanganing dai madala ning alon.,Pig gakod ni Pedro ang bangka nganing mai tangayon nin lungso.,Pigdara ni Pedro yu iyang bangka para mai magdara nin bangka.,33.24,0.458
+finetuned,vir-pan,S0834,Kalinturado ako.,Ikan ako kalintura.,Kalintura ako.,41.59,0.8744
+finetuned,vir-pan,S0837,Mag apod ka nin doktor!,Magbura ka nin doktor!,Mag apod ning doktor!,37.18,0.6679
+finetuned,vir-pan,S0841,Saen an ospital?,Ahin ang hospital?,Siin ang ospital?,49.59,0.6937
+finetuned,vir-pan,S0847,Marinas na ba an pagmati mo?,Madyag na pagmati mo?,Marinas na ba ang pagbati mo?,34.21,0.4934
+finetuned,vir-pan,S0848,Marinas rinas naman an pagmati ko.,Madyag na pagbati ko ninto.,Marinas na rinas ang pagbati ko.,40.46,0.3882
+finetuned,vir-pan,S0859,Di ako naka hangos.,Mai ako nakaginhawa nin turtor.,Mai ako naros.,29.97,0.3761
+finetuned,vir-pan,S0866,Nakagat siya ning ayam.,Nakagat siya nin ayam.,Nakagat siya ning ayam.,78.2,0.7782
+finetuned,vir-pan,S0872,Na tusok ako ning bubuyog.,Nasugod ako.,Nakasentro ako nin bulog.,22.09,0.3516
+finetuned,vir-pan,S0897,Naghali gabos ning gusali kang nag tanog ang fire alarm.,Naghari yu gabos sa building pagtunong nin alarm sa sunog.,"Nagdagdag ang alarma nin sunog, nagdagdag ang lahat nin building.",28.65,0.3662
+finetuned,vir-pan,S0900,Ang papa ko nag tungka na magsigarilyo tah dahil sainya baga.,Pig tunong nin akong ama yu pagsigarilyo dahil sa baga.,Nag taring ning sigarilyo yu akong ama dahil sa kabahin niya.,47.3,0.3719
+finetuned,vir-pan,S0910,Nabakunahan ako sa health center kagahapon.,Ig bakunahan ako sa clinic kahapon.,Naabot ako sa health center kahapon.,36.22,0.6579
+finetuned,vir-pan,S0912,Kanghan mo ning labong bimpo ang sainyang payo para mabawasan kalintura nya.,Butangan ning towel yu angog para sa kalintura.,Kaipohan mo yung advice niya sa mga banwa para mabawasan ang kalintura.,32.37,0.3926
+finetuned,vir-pan,S0920,Pig-kagat ning halas su barkada ko sa bukid.,Si tropa ko nakagat haras sa uma.,Gakagat ning halas ang barkada ko sa bukid.,23.98,0.5773
+finetuned,vir-pan,S0921,Barato ang bulong sa halani sa saod.,Ang botika harani sa saod gapabakar ning baratong burong.,Marato ang bulong harani sa saod.,34.51,0.6273
+finetuned,vir-pan,S0930,Maayad ka na sa sunod na aldaw.,Yu imong nina mapila sana yan ning pilang ardaw.,Mag handa ka sa sunod na ardaw.,17.66,0.5405
+finetuned,vir-pan,S0933,Karpentero sya.,Karpintero yan siya.,Karpinterya siya.,56.6,0.8138
+finetuned,vir-pan,S0943,Ung sakit kaso trabaho.,Masakit yu trabaho.,Sakit ako sa trabaho.,47.29,0.4926
+finetuned,vir-pan,S0944,Ga-tinda syang sila.,Gatinda siya nin isda.,Nagtitinda sila.,27.06,0.4937
+finetuned,vir-pan,S0945,Tricycle driver sya.,Drayber siya nin tricycle.,Siya ang driver ning tricycle.,40.32,0.6822
+finetuned,vir-pan,S0948,Tapos na ako ning gibuhon ko.,Tapos na ang trabaho ko.,Natapos na akong trabaho.,54.8,0.6765
+finetuned,vir-pan,S0958,Ga raket ako.,Ga trabaho ako part time.,Ga racket ako.,17.38,0.8194
+finetuned,vir-pan,S0960,Gagunting siya ning buhok.,Ga gunting siya nin buhok.,Ga cut siya ning buhok.,46.42,0.5976
+finetuned,vir-pan,S0962,Mananahi si Rosa.,Partahi si Rosa.,Mahali si Rosa.,57.01,0.5345
+finetuned,vir-pan,S0966,Tapos na trabaho ko ngunyan na aldaw.,Tapos na ang trabaho nintong ardaw.,Natapos na akong trabaho nintong ardaw.,78.51,0.756
+finetuned,vir-pan,S1004,Siya ang gaalaga ning mga aki kang ibang tawo bilang hanapbuhay.,Igaalagaan niya ang mga bata nin ibang taho bilang trabaho niya.,Gaatiman siya ning mga bata ning ibang tao para sa pangarbaho.,36.08,0.494
+finetuned,vir-pan,S1006,Puno ning mga tawo ang opisina kang gobyerno ngunyan na aydaw.,Puno nin taho sa opisina nin gobyerno ninto.,Puno nin mga tawo ang opisina nin gobyerno nintong ardaw.,65.25,0.7596
+finetuned,vir-pan,S1017,Tinapos kaso mga mason Yung pader bago pa mag-ulan.,Natapos man ning mga mason ang pader bago nag uran.,Tinapos nin mga mason ang pader bago mag uran.,63.1,0.6765
+finetuned,vir-pan,S1020,Tiga ipon niya Yung diit na parte ning sahod niya bulan bulan.,Nagipon siya ning kiyang sahod kada buran.,Nagtipon siya ning maliit na porsyento ning kanyang sahod kada buwan.,59.42,0.5575
+finetuned,vir-pan,S1026,Pedeng tuwangan mo ako pagbitbit kaini?,Pa tabang akong i alsa to?,Pwedeng tabangan mo ako magbitbitbit ninto?,26.4,0.6845
+finetuned,vir-pan,S1031,Atig pila ini?,Apila to?,Pila yan?,16.07,0.486
+finetuned,vir-pan,S1035,Pedeng utrohon mo ito?,Pa utro daw?,Pwede mo ulit ulit?,10.81,0.5404
+finetuned,vir-pan,S1040,Paabot daw ning asin.,Paki abot ning asin.,Maabot na yung asin.,43.45,0.5912
+finetuned,vir-pan,S1041,Sain ang cr?,Ahin yu banyo?,Siin yung cr?,16.93,0.7303
+finetuned,vir-pan,S1050,Ipalsok mo po ang electric fan.,Paki abrihan yu electric fan.,Paki plug yung electric fan.,52.33,0.5671
+finetuned,vir-pan,S1054,Pwede mag hapot?,Pwede mag hingunay?,Pwede mag hapot?,49.6,0.796
+finetuned,vir-pan,S1059,Pwede mag subri ning imo?,Ma utang daw ako kwarta?,Pwede mag subri sa imo?,7.77,0.6142
+finetuned,vir-pan,S1060,Mag halat ka sa luwas sako.,Ihurat mo nalang ako sa luwas.,Maghalat ka sa luwas nin baray.,31.02,0.6073
+finetuned,vir-pan,S1077,Pakitalam sa ama mo na yahanap ko siya.,Paki taram ki papa mo na tiga hanap ko sya.,Ipaaram sa ama mo na ikaghanap ako sa kanya.,28.73,0.5397
+finetuned,vir-pan,S1078,Ano oras mahari su huling bangka pa Tabaco?,Anong oras ga larga yung barko papuntang Tabaco?,Anong oras ang maari nin huling bangka papuntang Tabaco?,54.74,0.6147
+finetuned,vir-pan,S1081,Pwede ko masubri su bike mo pilang oras sana?,Maki subri ako ning bike mo ning pilang oras?,Pwede magsubri ning bike mo nin ilang oras?,55.7,0.6957
+finetuned,vir-pan,S1085,Pwede dai mo muna ini italam sa iba?,Nakimaherak ako na mai nguna ninyo itaram maski kino yung tungkol dito.,Mai mo ipadara sa iba muna?,6.98,0.4792
+finetuned,vir-pan,S1105,Sa hiling mo maulan ngunyan na udto?,Sa tingin mo ma uran nintong hapon?,Sa tingin mo mai mag ulan ngunyan na hapon?,52.31,0.5032
+finetuned,vir-pan,S1113,"Ana, pwde mo tabi akong tuwangan pag tupi kang mga bado?","Ana, mapatabang daw ako mag tipig nintong mga bado?","Ana, pwede mo bang tabangan ako mag tupon ning mga bado?",48.0,0.6187
+finetuned,vir-pan,S1118,Pano mo naisihan na uya ako?,Painano mo naaraman na uya ako?,Paano mo nasayod kung uya ako?,42.57,0.5427
+finetuned,vir-pan,S1154,Yapatawad taka na.,Pinapatawad takana.,Pasensya na.,14.58,0.5455
+finetuned,vir-pan,S1155,Mabalos sa tuwang mo.,Salamat sa pagtabang.,Mabalos sa tuwang mo.,20.39,0.5197
+finetuned,vir-pan,S1156,Excited ako para sa aga.,Excited ako para sa aga.,Excited ako sa aga.,66.93,0.7563
+finetuned,vir-pan,S1157,Dai mo ako alalahanon.,Mai ka magalala sa ako.,Mai mo ako bayahan.,18.34,0.474
+finetuned,vir-pan,S1161,Kaniribok ninda.,Pagkanilibok nila.,Kiniribok nila.,51.46,0.3962
+finetuned,vir-pan,S1162,Kaginayon kaito!,Kaginayon niya!,Kaginayon yan!,55.33,0.4435
+finetuned,vir-pan,S1172,Mapasalamat ako marhay.,Grabi kung pasasalamat.,Mapasalamaton ako.,31.89,0.3737
+finetuned,vir-pan,S1176,Katinakot ko kasu nakaaging bagyo.,Grabi kung takot ninyong bagyo na nakaaging taon.,Natatakot ako sa nakaaging bagyo.,34.79,0.7735
+finetuned,vir-pan,S1181,Proud kami ning grabi kang nakapasa siya sa board exam.,Proud na proud kami na nakapasa siya sa board exam.,Proud kami sa grabi ta nakapasa siya sa board exam.,70.48,0.5973
+finetuned,vir-pan,S1184,Nanubod ako na an paghihigos pirming may bunga.,Naniwara ako na perming magayon ang resulta sa pagtrabaho.,Naisip ko na pirming bunga ang paghigos.,19.72,0.514
+finetuned,vir-pan,S1195,Nauugma ako ta nahiling ko na gailibahan ang salong pamilya.,Maugma ako kapag nakikita ko na magkairibahan ang pamilya ko.,Naugma ako ta nakita ko na gaugma ang pamilya ko.,51.4,0.5292
+finetuned,vir-pan,S1210,Nauugma so mga aki kang nagpoon mag-ulan.,Maugma ang mga bata ta nagpuno na maguran.,Maugma ang mga bata dahil sa pag-abot nin uran.,50.95,0.4784
+finetuned,vir-pan,S1216,"Ngalo ako, pero maugma ako sa satuyang trabaho.",Pagar ako pero maugma ako sa ginibo natong trabaho.,Nahuway ako pero magayon ako sa akong trabaho.,49.76,0.546
+finetuned,vir-pan,S1221,Nakatakot pag na ka tangog ako ning ibang tanog.,Natakot sila nang madungog nila ang kakaibang tunog.,Nakakatakot ako pag nakabati ako nin iba.,18.38,0.4085
+finetuned,vir-pan,S1227,Mapunta kita sa simbahan.,Mapunta kita sa simbahan.,Mapunta kita sa simbahan.,100.0,0.8454
+finetuned,vir-pan,S1228,Ang simba ma simula sa ala sais.,Gapuno ning misa mga alas-sais.,Maugma ang simba sa alas ses.,18.13,0.5552
+finetuned,vir-pan,S1229,Ang band ga kawat.,Gatugtog na ang banda.,Ga katagat ang banda.,48.55,0.5534
+finetuned,vir-pan,S1236,Maligayang pasko lola!,Maugmang pasko lola!,Madyag na pasko lola!,56.89,0.748
+finetuned,vir-pan,S1240,Ma punta kita sa sementeryo.,Mabisita kami sa sementeryo.,Mapunta kita sa funeral.,17.68,0.713
+finetuned,vir-pan,S1241,Ang chapel luma na.,Napakaluma na ning kapilya.,Gahari na yung chapel.,14.36,0.4707
+finetuned,vir-pan,S1249,Ngonyan na banggi ang lamay.,Gaganapon sa gabi ang lamay.,Gabi nin gabi yu amo.,16.73,0.3364
+finetuned,vir-pan,S1261,Magdala ka nin burak sa kamposanto.,Magdara ning mga burak sa sementeryo.,Magdara ka nin mga burak sa kamposanto.,49.39,0.5754
+finetuned,vir-pan,S1264,Nagtatao kami nin pagkaon sa gabos.,Igatawan kami ning pagkaon sa gabos.,Nagtao kami ning pagkaon sa gabos.,77.84,0.6867
+finetuned,vir-pan,S1271,Gabisita kami sa puntod nin samong pamilya kung aldaw nin mga gadan.,Binibisita namo ang mga puntod ang among kamag anak pag All Saints' Day.,Ga bisita kami sa puntod ning among pamilya kada gadaning ardaw.,28.5,0.6105
+finetuned,vir-pan,S1299,Nag sayaw ning folk dance ang mga aki sa programa.,Nagsayaw ning folk dance ang mga kabataan habang igaganap ang programa.,Nagtalaw ang mga bata sa programa nin mga folk dance.,38.22,0.6082
+finetuned,vir-pan,S1311,Puno nin mga tindahan nin mga pagkaon ang plaza ngunyan na banggi.,Puno ning mga pwesto ning pagkaon sa plaza ning banwa nintong gabi.,Puno yu plaza nin mga tindahan ning pagkaon nintong gabi.,50.51,0.7537
+finetuned,vir-pan,S1315,Magkakaigwa nin eleksyon sa maabot na bullan an barangay.,Magkakaikan ning eleksyon ang barangay sa sunod na buran.,Gaganapon ang mga eleksyon sa barangay pag abot ning bullan.,37.39,0.5124
+finetuned,vir-pan,S1319,Iba an samong diyalekto na tigatallam kaysa sa Naga.,Iba ang among tataramon sa tataramon na igagamit ning Naga.,Iba ang among dialek para sa mga tigatarlam kaysa sa naga.,34.28,0.5015
+finetuned,vir-pan,S1324,Dai siya makapunta ngunyan na aldaw.,Mai siya makakapunta ninto.,Mai siya mapunta ngunyan na ardaw.,47.33,0.7246
+finetuned,vir-pan,S1327,Igwa ako nin duwang ayam.,Ikan akong dawhang ayam.,Ikan akong dalawang ayam.,72.82,0.7575
+finetuned,vir-pan,S1341,Sakuya ini.,Ako yan.,Sakuya yan.,35.97,0.7462
+finetuned,vir-pan,S1342,Sainda an.,Sakila yan.,Ira na yan.,37.79,0.4914
+finetuned,vir-pan,S1349,Mayabos akong mahullog.,Muntik na akong matumba.,Maabos akong magtulog.,28.64,0.3278
+finetuned,vir-pan,S1375,Nagparahalat ako uya ning sarong oras.,Sadong oras na akong gaparhurat uya.,Nagpaharara ako dito nin sarong oras.,26.92,0.5731
+finetuned,vir-pan,S1378,I apudan taka pag naka abot ako ning halong.,Tatawagan taka pagabot ko sa baray.,I apudan mo ako pag nakabarik ako sa baray.,37.74,0.5403
+finetuned,vir-pan,S1385,"Kung mas pirmi ka ga ensayo, mas lalo ka nagiging marhay.",Habang nagsasanay ka mas lalo kang maurag.,"Kung pirmi ka ga ensay, mas madari ka.",15.72,0.43
+finetuned,vir-pan,S1390,Pigtalman niya ako na mapunta siya saaga.,Tinaram niya sa ako na mapunta siya sa aga.,Tinuman niya sa ako na mapunta siya sa aga.,84.06,0.6558
+finetuned,vir-pan,S1399,Dai ako nagpunta ta may hilang ako.,Mai ako nakapunta ta ikan akong sakit.,Mai ako nagpunta ta may problema ako.,37.19,0.6218
+finetuned,vir-pan,S1401,"Maski gaulan, nagkawat pa rin sila sa luwas.",Maski nag uran nagkawat pa man syempre sila sa luwas.,"Maski mag uran, gaabot pa sila sa luwas.",44.52,0.5428
+finetuned,vir-pan,S1403,Kasing halangkaw ni carlo ang ama niya.,Parehas silang harangkaw ni Carlo buda yung kiyang ama.,Kalangkaw ang ama ni Carlo.,30.46,0.5528
+finetuned,vir-pan,S1410,Sayang akong agap mag mata.,Sanay akong magmata ning maaga.,Sayang na magmata ako ning aga.,41.38,0.4883
+finetuned,vir-pan,S1412,Sa halabang dalan kami nag agi ta binaha yu kalsada.,Dahil baha yung daran nagpanaw kami sa mas harayong daran.,Nagkalakad kami sa halong na kalsada ta binarado ang kalsada.,21.83,0.5514
+finetuned,vir-pan,S1419,"Gusto ning tugang ko na mag adal sa manila, pero dai nagtugot ang magulang mi.",Gusto ning pugto kung laraki na mag-adar sa Manila mai gusto ning among magurang.,Gusto ning pugto ko na mag adar sa manila pero mai mag authorizing yung mga magurang ko.,45.22,0.6338
+finetuned,vir-pan,S1421,"Sabi ning doctor, kaipuhan ni Lolo ning pahingalo tas iwasan ang asin.",Sabi ning doktor kaipuhan magpahingaro ang lolo ko buda iwasan magkaon ning ma asgad.,Sabi ning doktor kaipuhan ning pahingalo si Lolo para mai mag asin.,44.19,0.6336
+finetuned,vir-pan,S1425,"Sa sobrang excited ning mga bata, nagmata pati silang agap.",Sobrang excited ang mga bata kaya maaga sila nagmata.,Grabeng kaguro ang mga bata kaya nagmata kada aga.,48.47,0.5642
+finetuned,vir-pan,S1435,"Pag nahiling mo si Juan, italam mo na yahanap ko siya.",Kung makita mo si Juan taraman mo sakiya na igahanap ko siya.,Kung makita mo si Juan alam mo na naghanap ako sa kanya.,50.31,0.6302
+finetuned,vir-pan,S1439,Nakatabang an bagong tulay sa mga parauma tanganing madara an saindang mga gulay sa banwaan.,Nakatabang ang bagong tulay para sa parauma ta mas madari nang madara ang mga gulay sa kilang lugar.,Nagtarabangan ang bagong tulay sa mga parauma na magdala ning mga gulay sa banwa.,45.73,0.6976
+finetuned,vir-pan,S1440,Nalabo siya pagparibod tah dai siya dara na payong.,Dahil mai siyang payong nalabo siya habang gaparibod siya sakila.,Naubos siya sa pagparibod ta mai siya nagdala nin payong.,36.47,0.5456
+finetuned,vir-pan,S1444,Nagtanom kami nin mga niyog sa gilid kan tinampo tanganing magkaigwa nin mas dakol na lindong.,Nagtinaman kami ning mga puno ning lubi sa kataning ning tinampo para magkadakor ning lilom.,Nagtinaman kami ning mga tinaman sa gilid ning tinaman para magkabo nin mas dakula.,47.32,0.5
+finetuned,vir-pan,S1451,Kapinaspas mag abot ning bumbero kaya dai man ning nakulgan kang igwang sulo.,Madaring nakaabot ang mga bumbero kaya maing nahapdosan sa sunog.,Haros na nag abot ang mga bomber kaya mai nin nagkulang nin mga igwa nin sunog.,40.07,0.3768
+finetuned,vir-pan,S1461,Ang fiesta ay buhay na buhay ta dakol na tawo ang nagparibod haring ibang bansa.,Makusog ang selebrasyon ning pista ta kadakor taho ang maparibod hari sa ibang bansa.,Mabuhay ang pista ta dakor na tao ang nagparibod sa ibang bansa.,44.27,0.577
+finetuned,vir-pan,S1465,Ang mga gaani ay nagamo ta dai pa nag ulan ulan ngonyan na bulan.,Gaalala ang mga parauma ta pilang buran nang mai gauran.,Namurhi ang mga tigani ta mai pa nakauran nin nakaaging buran.,36.61,0.5566
+finetuned,vir-pan,S1482,"Ang maestra ay mapasensiya, kaya gusto siya ning gabos na estudyante.",Matiyaga ang bagong maestro kaya gusto siya ning gabos na mga estudyante.,Nababa ang maestra kaya gusto niya ang gabos na estudyante.,51.4,0.5726
+finetuned,vir-pan,S1494,"Pagkatapos nin dakol na taon sa abroad, nagparibod na man sa wakas an sakuyang tiyo para mag istar na digdi.",Pagkatapos ning dakor na taon sa ibang bansa sa wakas nakaparibod na ang tiyo ko nang tuluyan.,"Pagkatapos nin dakor na taon sa abroad, nagparehod na ang sakuyang tiyo para mag istar dito.",44.75,0.5999
+finetuned,pan-vir,S0006,"Madyag na gabi, sa gabos.",Mayad na banggi saindo gabos.,Madyag na banggi sa gabos.,54.51,0.7093
+finetuned,pan-vir,S0010,Madyag ta nabisto taka.,Maugma akong mamidbidan taka.,Madyag ta nakabisti ka.,15.86,0.5553
+finetuned,pan-vir,S0017,Salamat ning grabi.,Mabalos ning grabi.,Mabalos kang grabi.,63.87,0.4378
+finetuned,pan-vir,S0026,Taga pandan ako.,Taga Pandan ako.,Taga pandan ako.,64.86,0.8924
+finetuned,pan-vir,S0037,Estudyante ako sa Virac.,Estudyante ako ning kolehiyo sa Virac.,Student ako sa Virac.,36.01,0.812
+finetuned,pan-vir,S0059,Nabisto mo na ba yung akong asawa na si juan?,"Namidbidan mo na su agom ko, juan?",Nabisita mo na so asawa ko na si Juan?,25.14,0.7482
+finetuned,pan-vir,S0061,Pila kamong magpurugto?,Pila ang tugang mo?,Pila ang mga tugang niyo?,57.95,0.5964
+finetuned,pan-vir,S0063,Maugmang Pasko sa imo buda sa bilog mong pamilya!,Maligayang pasko saimo buda saindong pamilya!,Madyag na Pasko saimo buda sa pamilya mo!,47.66,0.6365
+finetuned,pan-vir,S0066,"Madyag na aga sa inyo gabos, Ako si Ana ang bago ninyong maestra.","Marhay na aldaw sa saindong gabos, Ako si Ana, bag'o nindo na guro.","Madyag na aga sa tanan, ako si Ana na bag-ong maestra.",24.17,0.616
+finetuned,pan-vir,S0071,Pakisurat yung numero mo tanganing maburaan taka.,Paki surat na sana su number mo para maapudan taka.,Isurat mo ang number mo para mabura ka.,39.54,0.6816
+finetuned,pan-vir,S0078,Ikaw yung pinakabunsong pugtong laraki sa ako.,Bagi ka nang nakababatang tugang ko.,Ikaw ang pinakadakulang tugang ko.,43.57,0.5384
+finetuned,pan-vir,S0079,"Madyag na hapon, Igahanap ko yung kapitan ning barangay.","Mayad na hapon, yahanap ko tabi si Kapitan.","Madyag na hapon, naghanap ako nin kapitan kan barangay.",37.29,0.6294
+finetuned,pan-vir,S0090,"Siyempre, pwede akong magtabang.","Aw ta mag dai, iyo makatuwang ako.","Siyempre, pwede ako magtabangan.",20.47,0.6051
+finetuned,pan-vir,S0096,Naglalaba ako nin mga bado.,Nanlalaba baga ako ning mga bado.,Galubad ako nin mga bado.,41.94,0.5961
+finetuned,pan-vir,S0108,"Darian mo, tarde na kita.","Darian mo na, huri na kita.","Dagdagan mo na tabi tabi, banggi na.",31.74,0.3903
+finetuned,pan-vir,S0116,Buraan mo si Ana para sa pagkaon nin gabi.,Apudon mo si Anna ta makaon na.,Paki bulagan si Ana ning pamanggihan.,17.31,0.5566
+finetuned,pan-vir,S0137,"Nahuman na nin load akong cellphone, Pwede ko daw subrion yung sa imong cellphone?","Dai na nin load an phone ko, pwede makisubri nin saimo?","Natapos na ang pag-load ko sa selpon, pwede ko subriyan sa selpon mo?",26.99,0.6335
+finetuned,pan-vir,S0148,Sigeng layat nin ayam ning kataning namong baray bilog na gabi.,Nagparatahol su ayam kang kataning mi bilog na banggi.,Ga layat so ayam sa halong nimi kang banggi.,27.42,0.5281
+finetuned,pan-vir,S0149,Huraton taka sa inotan ning simbahan.,Mahallat ako saimo sa inutan nin simbahan.,Huraton taka sa simbahan.,28.82,0.5692
+finetuned,pan-vir,S0151,Tayun ta mai mo sinimbag yung text message ko?,Ngata ta dai mo sinimbag su text message ko?,Ngata ta dai mo biniagan su text message ko?,75.73,0.5565
+finetuned,pan-vir,S0156,Sarabay kita magkaon sa kantina aban aban.,Mara sabay ta magsiba abab-aban sa kantin.,Magkaon kita sa kantina aban aban aban.,29.95,0.6542
+finetuned,pan-vir,S0166,Pwede mo bang bantayan yung tinadahan namo nin madari?,Pwedeng pakibantayan muna ang tindahan mi saglit?,Pwede mo bantayan su tinadalan mi ning madari?,28.13,0.4895
+finetuned,pan-vir,S0167,Ite-text taka pag-abot ko sa baray.,Ma text na sana ako saimo pag nakasampot na ako sa hallong.,Mag text ka pag nakabarik ako sa halong.,32.49,0.5862
+finetuned,pan-vir,S0172,Nadungog ko na magkaikan nin sayawan aban aban na gabi.,Balita ko igwang pa bayle aban aban na banggi.,Nadangog ko na ga kanta nin mga pagsayaw aban aban na banggi.,48.39,0.4875
+finetuned,pan-vir,S0174,Dapat magkaturog ka nin maaga ta halata kang pagar.,Amayan mo dapat ang katulog mo ta baging pagall ka.,Dapat ka magkaturog ning aga ta hamot ka pag pagar.,24.73,0.4473
+finetuned,pan-vir,S0175,Mapunta ako sa barbero para magpagunting nin buhok.,Mapunta ako sa paguntingan ta mapagunting lamang.,Mapunta ako sa barber para mag haircut.,33.52,0.7045
+finetuned,pan-vir,S0185,Igahanap ko yung akong tsinelas bilog nin aga pa.,Kaso bagong aga pa akong hanap kaso tsinelas ko.,Gahiling ako ning tsinelas ko sa aga.,32.28,0.6166
+finetuned,pan-vir,S0187,"Makusog ang uran, kaya dito kana muna sa baray.","Kusog kusog kang ulan, kaya uya sana kami sa halong.","Kadinig ning uran, kaya maghari ka muna sa halong.",36.4,0.4141
+finetuned,pan-vir,S0195,Naalala mo pa ba yung laraki na nagdara nin mga bag nato sa pantalan?,Namidbidan mo pa su tawong nagbuhat kaso mga bag tah sa port?,Naalala mo na su lalaki na nagdara ning sako sa pantalan?,16.67,0.6234
+finetuned,pan-vir,S0199,Magtipid kita nin imo ta sa sunod nin semana na ang pista.,Magtipid na kita ning imo tah su fiesta sa masunod na semana na.,Magtipid na kita ta masunod na semana ang pista.,54.47,0.6349
+finetuned,pan-vir,S0213,Ga prito akong isda.,Gaprito ako ning sira.,Gapabalot ako nin sila.,29.42,0.4804
+finetuned,pan-vir,S0214,Nag prito syang isda.,Nagluto siya ning sira.,Nagplaplaya siya nin sila.,31.23,0.6283
+finetuned,pan-vir,S0215,Ma prito syang isda.,Siya maluto ning sira.,Mapabella siya nin sila.,15.75,0.6101
+finetuned,pan-vir,S0249,Ga inom akong kape.,Gainom ako nin kape.,Nag inom ako nin kape.,82.94,0.6859
+finetuned,pan-vir,S0250,Nag inom syang kape.,Nag-inom siya nin kape.,Nag inom siya nin kape.,80.99,0.8884
+finetuned,pan-vir,S0251,Mainom siya ning kape.,Mainom siya nin kape.,Makainom siya nin kape.,89.13,0.7708
+finetuned,pan-vir,S0264,Gatinaman siya ning paray.,Gatanom siya ning paloy.,Gatanom siya ning paray.,76.71,0.5909
+finetuned,pan-vir,S0265,Nagtinaman siya ning paray.,Nagtanom siya ning paroy.,Nagtinaman siya ning paray.,52.17,0.656
+finetuned,pan-vir,S0266,Matinaman sila ning paray.,Matanom sinda ning paroy.,Matinaman an mga paray.,17.89,0.4082
+finetuned,pan-vir,S0291,Nanood siya sa tv.,Gahiling siya ning tv.,Naghiling siya nin tv.,63.47,0.6294
+finetuned,pan-vir,S0292,Nanood sila ning tv.,Naghiling sinda ning tv.,Naghiling sinda nin tv.,79.28,0.7931
+finetuned,pan-vir,S0293,Manood akong tv.,Mahiling ako ning tv.,Gabantay ako nin tv.,32.84,0.6178
+finetuned,pan-vir,S0300,Nagtabo siya ning tubig.,Gatabo siya ning tubig.,Nagtabulan siya nin tubig.,48.37,0.5336
+finetuned,pan-vir,S0301,Nag-ugob siya.,Gatabo siya ning tubig.,Nagugob siya.,17.4,0.5979
+finetuned,pan-vir,S0302,Maugob sila.,Matabo sinda ning tubig.,Maugob sinda.,21.24,0.6936
+finetuned,pan-vir,S0315,Gagibo siya ning listahan.,Nagibo siya nin listahan.,Gagibo siya nin list.,65.25,0.5597
+finetuned,pan-vir,S0316,Nag-gibo sila ning listahan.,Naggibo sinda nin listahan.,Naggibo sinda nin lista.,79.55,0.7705
+finetuned,pan-vir,S0317,Magibo ako ning listahan.,Magibo ako nin listahan.,Makiabot ako nin list.,47.48,0.4594
+finetuned,pan-vir,S0318,Gagibo sila ning tsaa.,Gatimpla sinda nin tsaa.,Gagibo sinda nin kape.,37.24,0.5902
+finetuned,pan-vir,S0319,Nag-gibo ako ning tsaa.,Nagtimpla ako nin tsaa.,Galuto ako nin kape.,29.44,0.5185
+finetuned,pan-vir,S0320,Magibo siya ning tsaa.,Matimpla siya nin tsaa.,Gabakal siya nin tea.,38.75,0.501
+finetuned,pan-vir,S0351,Hanto ang akong ina.,Ini si mama ko.,Yan su ina ko.,24.05,0.6099
+finetuned,pan-vir,S0355,Siya ang pinakabunsong kung pugtong laraki.,Nguhod ko syang lalaking tugang.,Siya ang pinakamag-anak kong tugang na lalaki.,33.49,0.5481
+finetuned,pan-vir,S0357,Asiin si papa mo?,Asain si papa mo?,Sain si papa mo?,82.17,0.6476
+finetuned,pan-vir,S0360,Strikto ang magurang ko.,Strikto ang magulang ko.,Strikto ang mga magurang ko.,67.37,0.6113
+finetuned,pan-vir,S0364,Kasar ka na?,Nag agom ka na?,Kasal ka na?,35.12,0.6729
+finetuned,pan-vir,S0369,Si Juan ang ninong ko.,Ninong ko si Juan.,Si Juan ang lolo ko.,27.56,0.6467
+finetuned,pan-vir,S0400,Magkakikala na kami ning akong barkada simula pa nong kabataan.,Ang barkada ko bisto ko na an puon araki pa kami.,Nagkahibalak kami nin mga barkada ko sa pagkabata.,27.85,0.4508
+finetuned,pan-vir,S0405,Yu ina ko yu naghuno sa ako kung painano magtahi.,Su mama ko ang nagtutulo sako mag tahi.,Ang ina ko ang nag tuturuan ako magpainit.,42.55,0.3869
+finetuned,pan-vir,S0407,Babaye ang kagurangi namo.,Su tugang kong babayi an pinaka matua samuya.,Asa babayi su pinsan ko.,17.29,0.396
+finetuned,pan-vir,S0417,Magkahawong yu pugto mo buda ama mo.,Kapandok ning ama mo su tugang mo na lalaki.,Kahahaw-hahaw ang tugang mo buda ama mo.,32.17,0.545
+finetuned,pan-vir,S0422,Nagtrabaho sa abroad yu ama ko kaya yu ina ko yu solo na nagpadakuro sa amo.,"Su ama ko nagtrabaho sa abroad, kaya su ina ko pinadakura ako ning solo sana.","Ang ama ko nagtrabaho sa abroad, kaya ang ina ko ang nagpadako sa amo.",55.04,0.6173
+finetuned,pan-vir,S0437,Ikan darang regalo para sa gabos yu kilang ama na hari sa manila.,Nagparibod su ama ninda hari ning manila na may regalo para sa gabos.,Igwa nin daral para sa gabos na ama nimi na hari sa Manila.,39.12,0.5258
+finetuned,pan-vir,S0439,Pigabantayan nin akong asawa yu mga bata namo habang gatinda ako nin isda sa saod.,Su agom ko ang gabantay sa mga aki habang gatinda ako ning sila sa saod.,Su asawa ko gabantay sa sakuyang mga aki habang gabakal ako ning sila sa saod.,66.86,0.6421
+finetuned,pan-vir,S0442,Gagurang na yu akong mga magurang kaya aalagaan ko sila.,"Ga gurang na ang mga magurang ko, kaya i alagaan ko sinda.","Ang mga magurang ko ga edad na, kaya ako ang gaatiman sa mga ito.",43.22,0.5116
+finetuned,pan-vir,S0458,Basahon nin makusog ang libro.,Kusugan mo pagbasahi.,Magbasa ka ning makusog na libro.,23.21,0.5404
+finetuned,pan-vir,S0461,English ang paborito kong subject.,Ang paborito ko na Asignatura ay Ingles.,Ang English ang paborito kong subject.,36.93,0.7926
+finetuned,pan-vir,S0474,Sarado ang library.,Sarado su library.,Sarado ang library.,61.21,0.8109
+finetuned,pan-vir,S0480,Kaginubat nin akong bag.,Kaginabat ning bag ko.,Naabot ang bag ko.,43.7,0.5089
+finetuned,pan-vir,S0481,Nakakuha nin perpek na score si Ana.,Naka perfect score si Ana.,Nagkuha si Ana nin perpektor.,27.17,0.6861
+finetuned,pan-vir,S0482,Malibok ang mga estudyante.,Malibok su mga studyante.,Malibok an mga estudyante.,55.88,0.6651
+finetuned,pan-vir,S0483,Maglinya sa luwas mga bata.,Linya kamo sa luwas mga aki.,Maglinia sa luwas an mga aki.,49.7,0.6823
+finetuned,pan-vir,S0485,Pirming murhi si Juan.,Late permi si Juan.,Si Juan pirmi na ga ar-araman.,24.13,0.3373
+finetuned,pan-vir,S0499,Nag praktis kami nin sayaw para sa programa nin eskwelahan.,Nag praktis kami ning sayaw para sa programa sa eskwelahan.,Nagpraktis kami nin pagsayaw para sa programa kan eskwelahan.,74.0,0.7353
+finetuned,pan-vir,S0502,Gusto kong maging maestra sa maabot na panahon.,Gusto ko maging maestra pag abot ning panahon.,Gusto ko maging maestra sa masunod na panahon.,63.89,0.7174
+finetuned,pan-vir,S0507,Mai lamang kamo mag paradaragan sa loog nin klasrum.,Dae tabi mag dalagan sa laog kan klase.,Dai ka magpalagi sa luog ning klasrum.,21.23,0.4043
+finetuned,pan-vir,S0523,Gapabakar nin humay buda isisida sa skul kantin.,Sa canteen gatinda ning maluto buda ulam.,Nagpabakal an humay buda nag-isida sa eskwelahan.,16.3,0.5042
+finetuned,pan-vir,S0527,Matula si Pedro pag program.,Matula si Pedro sa programa.,Matula si Pedro sa programa.,100.0,0.6023
+finetuned,pan-vir,S0530,Gasusod ako painano paggamit nin computer.,Ga adal kami painano igamit ang kompyuter.,Ga susod ako pag ga gamit ako ning computer.,25.2,0.5329
+finetuned,pan-vir,S0549,Mai magsayang nin pagkaon.,Dai ka magsayang ning pagkaon.,Dai ka magluwas nin pagkaon.,52.42,0.4253
+finetuned,pan-vir,S0554,Maghugas ka muna ning kamot.,Maghugas ka muna nin kamot.,Maghugas muna ning kamot.,59.88,0.5795
+finetuned,pan-vir,S0563,Mai na ning asukar.,Naubos na so asukar.,Dai na ning asukar.,36.5,0.8105
+finetuned,pan-vir,S0566,Maski ahin yung mga langaw.,Ga kalat so mga dokumento.,Sain man an mga maluto.,16.12,0.4365
+finetuned,pan-vir,S0573,Maglampaso ka ning sarog.,Limpyahan mo na so salog.,Ipasiram mo na so salog.,62.04,0.414
+finetuned,pan-vir,S0578,Magbakar kang sugok.,Bakal ka ning sugok.,Magbakar ka nin sugok.,44.45,0.547
+finetuned,pan-vir,S0579,Mai na kitang bagas.,Dai na kami nin sobrang maluto.,Dai na kaming bagas.,37.18,0.6082
+finetuned,pan-vir,S0590,Luto na yung tinugon?,Luto na su maluto?,Luto na so ebat?,41.01,0.5809
+finetuned,pan-vir,S0593,Magbakar ka tabi ning dawhang kilong bagas sa tindahan.,Magbakal ka ning duwang kilo na bagas sa tindahan.,Magbakal ka ning dawhang kilong bagas sa tindahan.,75.86,0.6195
+finetuned,pan-vir,S0609,Gagamit kami kahoy pag mai na ning gas.,Gagamit kami ning kahoy pag nauubusan kmi ning gasul.,Ga gamit kami nin kahoy pag di na gas.,42.5,0.5131
+finetuned,pan-vir,S0618,Tiga kaon ning ilaga yung bagas sa sako.,Ang mga kino tiga kalaon ang paloy sa sako.,I kaon mo su bagas sa sako.,23.53,0.5979
+finetuned,pan-vir,S0620,Banlihan mo na yung tubig sa container.,Paki palitan ang tubig sa pitsel.,Banal mo na su tubig sa container.,27.89,0.6167
+finetuned,pan-vir,S0635,Nagbakar akong sariwang mga kinis sa parpangisda.,Nag bakal ako ning mga sariwa na an-it sa maninila.,Nagbakar ako nin sabon na kinis para sa mga parasila.,32.76,0.5406
+finetuned,pan-vir,S0640,Kadigi ang kardero para sa bagas.,Kasinaday ning kahangan para sa bagas na uni.,Digi ang kardero para sa bagas.,34.69,0.5295
+finetuned,pan-vir,S0641,Nagtinaman kami kamatis buda tarong sa tinahang baray.,Gapatubo kami nin kamatis buda talong sa rikod namo.,Nagtinaman kami nin kamatis buda mga tinaman sa kada halong.,47.71,0.5896
+finetuned,pan-vir,S0646,Ikan na naman mga habon sa asukar.,Nakalaog nanaman ang mga tanga sa asukar.,Igwa na naman ning mga hapon sa asukar.,43.78,0.4171
+finetuned,pan-vir,S0654,Magderetso sana sa inutan.,Diretso sana tabi.,Magdakop ka sa oras.,9.98,0.3007
+finetuned,pan-vir,S0655,Pakitunong dito.,"Uya na ako, tunong na tabi.",Ipakita mo tabi uya.,16.27,0.3783
+finetuned,pan-vir,S0673,Nawara kami.,Nalaog kita.,Nawara kami.,13.37,0.7767
+finetuned,pan-vir,S0687,Ikan na dito gauntad?,Igwa na tabi nin gatukaw uya?,Igwa ka na uya?,26.85,0.43
+finetuned,pan-vir,S0691,Harawig yu biyahe.,Halawig an biyahe.,Halayo ang biyahe.,46.14,0.752
+finetuned,pan-vir,S0693,Patunuga yu busina.,Patanogon an sungay.,Ilaog mo na so busina.,13.53,0.4767
+finetuned,pan-vir,S0706,Ikan tilis kahapon sa kalsada.,Kaso hapon nagguho so lupa sa tinampo kaso hapon.,Igwa ning tilis kahapon sa kalsada.,14.79,0.4431
+finetuned,pan-vir,S0707,Kulay blue yu among baray harani sa tulay.,Su halong na kolor blue na halani sa tulay ang samong halong.,Ang halong mi harani sa tulay su kulay na mabulog.,33.45,0.5818
+finetuned,pan-vir,S0711,Nalaya ako pagasakay sa lantsa.,Nalibong ako pag gasakay nin barko.,Libre ako magsakay sa lantsa.,19.2,0.6717
+finetuned,pan-vir,S0730,Apat sanang pasahero ang kaya nin tricycle.,Apat sanang pasahero ang kayang isakay ning tricycle.,Ang tricycle may apat na pasahero.,33.53,0.5698
+finetuned,pan-vir,S0734,Agap dapat kita maghari nganing makaiwas sa traffic.,Dapat maghari kitang amay nganing dae kita mamurhi.,Kaipuhan ta maghari para maiwasan ang trapiko.,22.74,0.7069
+finetuned,pan-vir,S0739,Nauyag yu tulay nin bagyo.,Nauyag su tulay ning bagyo.,Nauyog an tulay nin bagyo.,48.01,0.5295
+finetuned,pan-vir,S0741,Kaipuhan na itulak nato yu motor sa taas nin burod.,Kaipo nita i turak su motor sa tukadon.,Kaipuhan ta na ilaog ang motor sa ibabaw ning bukid.,26.34,0.5448
+finetuned,pan-vir,S0743,I text taka pag abot ko sa terminal.,Ma text ako saimo pag abot ko ning terminal.,Ma text ako saimo pag nakaabot ako sa terminal.,66.52,0.6793
+finetuned,pan-vir,S0748,Mauran.,Ma ulan yan.,Mauran.,20.82,0.7701
+finetuned,pan-vir,S0756,Kalmado ang dagat.,Kalmado ang dagat.,Kalma ang dagat.,67.56,0.7436
+finetuned,pan-vir,S0758,Ga apaw yu sarog.,Ang sapa gaapaw.,Ga apod ang salog.,20.71,0.458
+finetuned,pan-vir,S0762,Pagkaarinangahot.,Napaka maaringahot.,Kagugubat.,9.1,0.2519
+finetuned,pan-vir,S0764,Nakita mo yu kilat?,Nahiling mo su kidlat?,Nakita mo na so kilat?,20.68,0.623
+finetuned,pan-vir,S0779,Abot sa among tuhod yu baha.,Abot tuhod mi su baha.,Ang baha hari sa among mga lutong.,17.43,0.3586
+finetuned,pan-vir,S0796,Galinig yu among barangay sa beach kada semana.,Su barangay mi ga limpya sa baybayon kada bulan.,Galinig ang samong barangay sa baybayon kada semana.,48.04,0.6272
+finetuned,pan-vir,S0797,Binaha yu mga uma pakatapos nin makusog na uranon.,Ang mga palayan baha ta sa makusog na ulan.,Ang mga uma binilang matapos ang makusog na uran.,41.99,0.48
+finetuned,pan-vir,S0802,Kakinusog nin dagat para sa paglangoy nintong ardaw.,And dagat ngunyan makusog.,Makusog ang dagat para sa paglangoy ngunyan na aldaw.,38.34,0.595
+finetuned,pan-vir,S0809,Dakor nin lamok pag mauranon.,Dakol nin lamok pag ga ulanon.,Dakol ning mga lamok pag mauran.,49.62,0.4702
+finetuned,pan-vir,S0811,Nagpaninyaw sa uranon yu mga bata nintong hapon.,Yung mga aki nagkalawat sa uran ngunyan na hapon.,Nagpahulay ang mga aki sa ulan ngunyan na hapon.,57.89,0.6404
+finetuned,pan-vir,S0818,Natumba yu poste nin mga kuryente dahil sa makusog na hangin.,Ang makusog na hangin tinumba so poste.,Nahulog an poste nin kuryente dahil sa makusog na hangin.,48.03,0.7209
+finetuned,pan-vir,S0828,Pig gakod ni Pedro ang bangka nganing mai tangayon nin lungso.,Piggakod ni Pedro ang sainyang bangka tanganing dai madala ning alon.,Pigdakop ni Pedro su bangka pero dai nag-tanaw su lungso.,27.17,0.338
+finetuned,pan-vir,S0834,Ikan ako kalintura.,Kalinturado ako.,May kalintura ako.,54.16,0.6374
+finetuned,pan-vir,S0837,Magbura ka nin doktor!,Mag apod ka nin doktor!,Magburo ka sa doktor!,36.69,0.5393
+finetuned,pan-vir,S0841,Ahin ang hospital?,Saen an ospital?,Sain ang ospital?,53.07,0.6354
+finetuned,pan-vir,S0847,Madyag na pagmati mo?,Marinas na ba an pagmati mo?,Madyag ka na?,11.32,0.5378
+finetuned,pan-vir,S0848,Madyag na pagbati ko ninto.,Marinas rinas naman an pagmati ko.,Madyag na ako ninto.,11.41,0.4889
+finetuned,pan-vir,S0859,Mai ako nakaginhawa nin turtor.,Di ako naka hangos.,Dai ako nakaginhawa ning tortor.,37.27,0.4253
+finetuned,pan-vir,S0866,Nakagat siya nin ayam.,Nakagat siya ning ayam.,Nakagat siya ning ayam.,100.0,0.7087
+finetuned,pan-vir,S0872,Nasugod ako.,Na tusok ako ning bubuyog.,Nasugod ako.,13.64,0.4917
+finetuned,pan-vir,S0897,Naghari yu gabos sa building pagtunong nin alarm sa sunog.,Naghali gabos ning gusali kang nag tanog ang fire alarm.,Naghari an gabos sa building pag may alarma sa sunog.,23.2,0.5628
+finetuned,pan-vir,S0900,Pig tunong nin akong ama yu pagsigarilyo dahil sa baga.,Ang papa ko nag tungka na magsigarilyo tah dahil sainya baga.,Ang ama ko tinunong ang pagsigarilyo ta may baga.,36.63,0.3921
+finetuned,pan-vir,S0910,Ig bakunahan ako sa clinic kahapon.,Nabakunahan ako sa health center kagahapon.,Ivakunahan ako sa clinic kaso hapon.,40.03,0.526
+finetuned,pan-vir,S0912,Butangan ning towel yu angog para sa kalintura.,Kanghan mo ning labong bimpo ang sainyang payo para mabawasan kalintura nya.,Maghatag ka ning towel ning iog para sa kalintura.,23.29,0.5054
+finetuned,pan-vir,S0920,Si tropa ko nakagat haras sa uma.,Pig-kagat ning halas su barkada ko sa bukid.,Nagkatakalan ning haras an tropa ko sa uma.,27.81,0.5469
+finetuned,pan-vir,S0921,Ang botika harani sa saod gapabakar ning baratong burong.,Barato ang bulong sa halani sa saod.,Ang botika harani sa saod gabakal nin barong.,34.97,0.4602
+finetuned,pan-vir,S0930,Yu imong nina mapila sana yan ning pilang ardaw.,Maayad ka na sa sunod na aldaw.,Ang ina mo ang makukuha nin pilang ardaw.,13.42,0.3552
+finetuned,pan-vir,S0933,Karpintero yan siya.,Karpentero sya.,Karpinter siya.,30.05,0.9231
+finetuned,pan-vir,S0943,Masakit yu trabaho.,Ung sakit kaso trabaho.,Masakit ang trabaho.,45.7,0.579
+finetuned,pan-vir,S0944,Gatinda siya nin isda.,Ga-tinda syang sila.,Gatinda siya nin sila.,43.49,0.7192
+finetuned,pan-vir,S0945,Drayber siya nin tricycle.,Tricycle driver sya.,Siya su driver ning tricycle.,43.26,0.6266
+finetuned,pan-vir,S0948,Tapos na ang trabaho ko.,Tapos na ako ning gibuhon ko.,Natapos na ang trabaho ko.,30.31,0.7771
+finetuned,pan-vir,S0958,Ga trabaho ako part time.,Ga raket ako.,Part-time ako sa trabaho.,20.94,0.5997
+finetuned,pan-vir,S0960,Ga gunting siya nin buhok.,Gagunting siya ning buhok.,Gatwa siya ning buhok.,65.29,0.5552
+finetuned,pan-vir,S0962,Partahi si Rosa.,Mananahi si Rosa.,Paki parokya si Rosa.,44.86,0.4927
+finetuned,pan-vir,S0966,Tapos na ang trabaho nintong ardaw.,Tapos na trabaho ko ngunyan na aldaw.,Natapos na ang trabaho ngunyan na aldaw.,69.59,0.7902
+finetuned,pan-vir,S1004,Igaalagaan niya ang mga bata nin ibang taho bilang trabaho niya.,Siya ang gaalaga ning mga aki kang ibang tawo bilang hanapbuhay.,Gaatiman siya ning mga aki kang igwang tawo bilang trabaho niya.,51.55,0.5853
+finetuned,pan-vir,S1006,Puno nin taho sa opisina nin gobyerno ninto.,Puno ning mga tawo ang opisina kang gobyerno ngunyan na aydaw.,Puno nin tawo sa opisina nin gobyerno ngunyan.,46.82,0.664
+finetuned,pan-vir,S1017,Natapos man ning mga mason ang pader bago nag uran.,Tinapos kaso mga mason Yung pader bago pa mag-ulan.,Nagtapos ang mga mason nin pader bago mag ulan.,43.59,0.5965
+finetuned,pan-vir,S1020,Nagipon siya ning kiyang sahod kada buran.,Tiga ipon niya Yung diit na parte ning sahod niya bulan bulan.,Nagponpon siya ning sahod niya kada bulan.,38.18,0.6274
+finetuned,pan-vir,S1026,Pa tabang akong i alsa to?,Pedeng tuwangan mo ako pagbitbit kaini?,Pwedeng tabangan mo ako?,38.05,0.5211
+finetuned,pan-vir,S1031,Apila to?,Atig pila ini?,Inano yan?,6.58,0.4262
+finetuned,pan-vir,S1035,Pa utro daw?,Pedeng utrohon mo ito?,Again ka ba?,5.54,0.4258
+finetuned,pan-vir,S1040,Paki abot ning asin.,Paabot daw ning asin.,Paki abot ning asin.,54.69,0.6919
+finetuned,pan-vir,S1041,Ahin yu banyo?,Sain ang cr?,Sain an pampubano?,36.08,0.4045
+finetuned,pan-vir,S1050,Paki abrihan yu electric fan.,Ipalsok mo po ang electric fan.,Paki buksan ang fan.,18.57,0.457
+finetuned,pan-vir,S1054,Pwede mag hingunay?,Pwede mag hapot?,Pwede mag dumawat?,50.93,0.4874
+finetuned,pan-vir,S1059,Ma utang daw ako kwarta?,Pwede mag subri ning imo?,Pwede ako mag pautang?,23.68,0.5301
+finetuned,pan-vir,S1060,Ihurat mo nalang ako sa luwas.,Mag halat ka sa luwas sako.,Ibaray mo ako sa luwas.,30.43,0.664
+finetuned,pan-vir,S1077,Paki taram ki papa mo na tiga hanap ko sya.,Pakitalam sa ama mo na yahanap ko siya.,Paki taram so ama mo na gahanap ako saimo.,43.36,0.4563
+finetuned,pan-vir,S1078,Anong oras ga larga yung barko papuntang Tabaco?,Ano oras mahari su huling bangka pa Tabaco?,Anong oras gahari ang barko papuntang Tabaco?,34.23,0.6856
+finetuned,pan-vir,S1081,Maki subri ako ning bike mo ning pilang oras?,Pwede ko masubri su bike mo pilang oras sana?,Pwede ko subri ang bike mo ning pilang oras?,53.0,0.6834
+finetuned,pan-vir,S1085,Nakimaherak ako na mai nguna ninyo itaram maski kino yung tungkol dito.,Pwede dai mo muna ini italam sa iba?,Na surprised ako na dai ka na nagtalat ning istorya maski gagibo ka na.,15.48,0.2859
+finetuned,pan-vir,S1105,Sa tingin mo ma uran nintong hapon?,Sa hiling mo maulan ngunyan na udto?,Sa palagay mo mauran ngunyan na hapon?,43.28,0.6504
+finetuned,pan-vir,S1113,"Ana, mapatabang daw ako mag tipig nintong mga bado?","Ana, pwde mo tabi akong tuwangan pag tupi kang mga bado?","Ana, pwede ako tabangan mag tipig ning mga bado?",40.58,0.6573
+finetuned,pan-vir,S1118,Painano mo naaraman na uya ako?,Pano mo naisihan na uya ako?,Paano mo ako ginapot na uya?,36.71,0.337
+finetuned,pan-vir,S1154,Pinapatawad takana.,Yapatawad taka na.,Napatawad kami.,37.29,0.4881
+finetuned,pan-vir,S1155,Salamat sa pagtabang.,Mabalos sa tuwang mo.,Mabalos sa tuwang.,79.65,0.6858
+finetuned,pan-vir,S1156,Excited ako para sa aga.,Excited ako para sa aga.,Excited ako sa aga.,66.93,0.7722
+finetuned,pan-vir,S1157,Mai ka magalala sa ako.,Dai mo ako alalahanon.,Dai ka mag-alala sa ako.,27.83,0.5357
+finetuned,pan-vir,S1161,Pagkanilibok nila.,Kaniribok ninda.,Nagkalibok sinda.,27.48,0.571
+finetuned,pan-vir,S1162,Kaginayon niya!,Kaginayon kaito!,Kaginayon niya!,49.8,0.552
+finetuned,pan-vir,S1172,Grabi kung pasasalamat.,Mapasalamat ako marhay.,Dakol na salamat.,31.08,0.5002
+finetuned,pan-vir,S1176,Grabi kung takot ninyong bagyo na nakaaging taon.,Katinakot ko kasu nakaaging bagyo.,Ang mga bagyo kang nakaaging taon ga antad nin takot.,35.84,0.3743
+finetuned,pan-vir,S1181,Proud na proud kami na nakapasa siya sa board exam.,Proud kami ning grabi kang nakapasa siya sa board exam.,Proud kami na nagpasa siya sa eksamin ning board.,47.69,0.6309
+finetuned,pan-vir,S1184,Naniwara ako na perming magayon ang resulta sa pagtrabaho.,Nanubod ako na an paghihigos pirming may bunga.,Nawala ko na pirmi na magayon ang resulta sa trabaho.,22.16,0.524
+finetuned,pan-vir,S1195,Maugma ako kapag nakikita ko na magkairibahan ang pamilya ko.,Nauugma ako ta nahiling ko na gailibahan ang salong pamilya.,Maugma ako pag makita ang mga pamilya ko na ga-iribahan.,37.39,0.4175
+finetuned,pan-vir,S1210,Maugma ang mga bata ta nagpuno na maguran.,Nauugma so mga aki kang nagpoon mag-ulan.,Ang mga aki galak ta nagpuno ning ulan.,29.3,0.5243
+finetuned,pan-vir,S1216,Pagar ako pero maugma ako sa ginibo natong trabaho.,"Ngalo ako, pero maugma ako sa satuyang trabaho.","Pagkagulo ako, pero magayon ako sa ginbubuhat nimi ning trabaho.",53.34,0.4268
+finetuned,pan-vir,S1221,Natakot sila nang madungog nila ang kakaibang tunog.,Nakatakot pag na ka tangog ako ning ibang tanog.,Natatakot sinda kang nadangog ning kakaiba na tunog.,33.96,0.6109
+finetuned,pan-vir,S1227,Mapunta kita sa simbahan.,Mapunta kita sa simbahan.,Mapunta kita sa simbahan.,100.0,0.8171
+finetuned,pan-vir,S1228,Gapuno ning misa mga alas-sais.,Ang simba ma simula sa ala sais.,Ga punon ang misa pag alas otso.,13.84,0.5562
+finetuned,pan-vir,S1229,Gatugtog na ang banda.,Ang band ga kawat.,Ga istar na su banda.,16.0,0.5342
+finetuned,pan-vir,S1236,Maugmang pasko lola!,Maligayang pasko lola!,Magugmang na Pasko Lola!,23.02,0.5145
+finetuned,pan-vir,S1240,Mabisita kami sa sementeryo.,Ma punta kita sa sementeryo.,Mabisita kami sa funeral.,17.82,0.5785
+finetuned,pan-vir,S1241,Napakaluma na ning kapilya.,Ang chapel luma na.,Napaluma na so kapilya.,27.13,0.5771
+finetuned,pan-vir,S1249,Gaganapon sa gabi ang lamay.,Ngonyan na banggi ang lamay.,Gaganapon ang lamay pag banggi.,45.82,0.4682
+finetuned,pan-vir,S1261,Magdara ning mga burak sa sementeryo.,Magdala ka nin burak sa kamposanto.,Magdara ka nin mga bulong sa saod.,33.19,0.5546
+finetuned,pan-vir,S1264,Igatawan kami ning pagkaon sa gabos.,Nagtatao kami nin pagkaon sa gabos.,Gabakal kami nin pagkaon sa gabos.,75.88,0.6218
+finetuned,pan-vir,S1271,Binibisita namo ang mga puntod ang among kamag anak pag All Saints' Day.,Gabisita kami sa puntod nin samong pamilya kung aldaw nin mga gadan.,Nagbisita kami sa mga pinoong nimi para sa All Saints' Day.,28.77,0.5833
+finetuned,pan-vir,S1299,Nagsayaw ning folk dance ang mga kabataan habang igaganap ang programa.,Nag sayaw ning folk dance ang mga aki sa programa.,Nagtansa ang mga aki habang ga-play an programa.,42.03,0.5351
+finetuned,pan-vir,S1311,Puno ning mga pwesto ning pagkaon sa plaza ning banwa nintong gabi.,Puno nin mga tindahan nin mga pagkaon ang plaza ngunyan na banggi.,Puno nin mga pagkaon sa plaza kan banwaan ngunyan na banggi.,62.17,0.6556
+finetuned,pan-vir,S1315,Magkakaikan ning eleksyon ang barangay sa sunod na buran.,Magkakaigwa nin eleksyon sa maabot na bullan an barangay.,Igwa nin eleksyon an barangay sa masunod na bulan.,52.99,0.6219
+finetuned,pan-vir,S1319,Iba ang among tataramon sa tataramon na igagamit ning Naga.,Iba an samong diyalekto na tigatallam kaysa sa Naga.,Ang mga tataramon mi iba sa mga tataramon na ginagamit ning Naga.,23.74,0.5719
+finetuned,pan-vir,S1324,Mai siya makakapunta ninto.,Dai siya makapunta ngunyan na aldaw.,Dai siya makapunta ngunyan.,73.27,0.7286
+finetuned,pan-vir,S1327,Ikan akong dawhang ayam.,Igwa ako nin duwang ayam.,Ako nin dawhang ayam.,46.97,0.6834
+finetuned,pan-vir,S1341,Ako yan.,Sakuya ini.,Ako ini.,31.23,0.6708
+finetuned,pan-vir,S1342,Sakila yan.,Sainda an.,Sakila na yan.,20.33,0.4558
+finetuned,pan-vir,S1349,Muntik na akong matumba.,Mayabos akong mahullog.,Natumba ako ning matumba.,17.75,0.3612
+finetuned,pan-vir,S1375,Sadong oras na akong gaparhurat uya.,Nagparahalat ako uya ning sarong oras.,Sulog na oras na ako ga hapot uya.,22.53,0.5085
+finetuned,pan-vir,S1378,Tatawagan taka pagabot ko sa baray.,I apudan taka pag naka abot ako ning halong.,"Pag abot ko sa halong, ma apod ako saimo.",23.85,0.5276
+finetuned,pan-vir,S1385,Habang nagsasanay ka mas lalo kang maurag.,"Kung mas pirmi ka ga ensayo, mas lalo ka nagiging marhay.","Pag ga adal ka, mas malag.",16.08,0.4055
+finetuned,pan-vir,S1390,Tinaram niya sa ako na mapunta siya sa aga.,Pigtalman niya ako na mapunta siya saaga.,Tinaram niya sa ako na magpunta siya sa aga.,55.6,0.5879
+finetuned,pan-vir,S1399,Mai ako nakapunta ta ikan akong sakit.,Dai ako nagpunta ta may hilang ako.,Dai ako nakapunta ta masakit ako.,50.8,0.6733
+finetuned,pan-vir,S1401,Maski nag uran nagkawat pa man syempre sila sa luwas.,"Maski gaulan, nagkawat pa rin sila sa luwas.","Maski nag uran, gaabot pa sinda sa luwas.",39.97,0.5593
+finetuned,pan-vir,S1403,Parehas silang harangkaw ni Carlo buda yung kiyang ama.,Kasing halangkaw ni carlo ang ama niya.,Parehas si Carlo buda su ama niya su mga harangkaw.,32.27,0.5485
+finetuned,pan-vir,S1410,Sanay akong magmata ning maaga.,Sayang akong agap mag mata.,Saaga ako magmata.,32.34,0.5154
+finetuned,pan-vir,S1412,Dahil baha yung daran nagpanaw kami sa mas harayong daran.,Sa halabang dalan kami nag agi ta binaha yu kalsada.,"Tahing may baha ang agihan, nagpanaw kami sa mas haray na agihan.",19.56,0.5433
+finetuned,pan-vir,S1419,Gusto ning pugto kung laraki na mag-adar sa Manila mai gusto ning among magurang.,"Gusto ning tugang ko na mag adal sa manila, pero dai nagtugot ang magulang mi.","Ang mga magurang nimi gusto ning mga lalaki na ga trabaho sa Manila, dai gusto ning mga magurang nimi.",30.78,0.5315
+finetuned,pan-vir,S1421,Sabi ning doktor kaipuhan magpahingaro ang lolo ko buda iwasan magkaon ning ma asgad.,"Sabi ning doctor, kaipuhan ni Lolo ning pahingalo tas iwasan ang asin.","Sabi ning doktor, kaipuhan ning maghingaro an sakuyang lolo buda maiwasan na magkaon ning maluto.",44.51,0.5469
+finetuned,pan-vir,S1425,Sobrang excited ang mga bata kaya maaga sila nagmata.,"Sa sobrang excited ning mga bata, nagmata pati silang agap.",Ang mga aki sobra na excited kaya magmata pa sinda ning aga.,38.33,0.4538
+finetuned,pan-vir,S1435,Kung makita mo si Juan taraman mo sakiya na igahanap ko siya.,"Pag nahiling mo si Juan, italam mo na yahanap ko siya.","Pag makita mo si Juan, alam mo na naghanap ako saimo.",45.37,0.6106
+finetuned,pan-vir,S1439,Nakatabang ang bagong tulay para sa parauma ta mas madari nang madara ang mga gulay sa kilang lugar.,Nakatabang an bagong tulay sa mga parauma tanganing madara an saindang mga gulay sa banwaan.,Ang bag-ong tulay nagbulig sa mga parauma ta mas madari ang pagdara ning gulay sa nasabing lugar.,41.09,0.6703
+finetuned,pan-vir,S1440,Dahil mai siyang payong nalabo siya habang gaparibod siya sakila.,Nalabo siya pagparibod tah dai siya dara na payong.,Dai siya ning payong habang ga paribod siya.,33.98,0.5277
+finetuned,pan-vir,S1444,Nagtinaman kami ning mga puno ning lubi sa kataning ning tinampo para magkadakor ning lilom.,Nagtanom kami nin mga niyog sa gilid kan tinampo tanganing magkaigwa nin mas dakol na lindong.,Nagtinaman kami nin kalupon sa kataning ning tinampo para magdagdag nin silom.,29.14,0.5093
+finetuned,pan-vir,S1451,Madaring nakaabot ang mga bumbero kaya maing nahapdosan sa sunog.,Kapinaspas mag abot ning bumbero kaya dai man ning nakulgan kang igwang sulo.,Ang mga firefighter nag abot na sana kaya nag halong kami sa apoy.,20.27,0.4721
+finetuned,pan-vir,S1461,Makusog ang selebrasyon ning pista ta kadakor taho ang maparibod hari sa ibang bansa.,Ang fiesta ay buhay na buhay ta dakol na tawo ang nagparibod haring ibang bansa.,Ang selebrasyon kan pista makusog ta kadakor na tawo ang ma paribod hari sa abroad.,33.86,0.5523
+finetuned,pan-vir,S1465,Gaalala ang mga parauma ta pilang buran nang mai gauran.,Ang mga gaani ay nagamo ta dai pa nag ulan ulan ngonyan na bulan.,Ga worry ang mga parauma ta pilang bulan na di ga ulan.,26.93,0.5085
+finetuned,pan-vir,S1482,Matiyaga ang bagong maestro kaya gusto siya ning gabos na mga estudyante.,"Ang maestra ay mapasensiya, kaya gusto siya ning gabos na estudyante.",Matigas so bag-ong maestra kaya gusto niya ang gabos na estudyante.,55.55,0.6369
+finetuned,pan-vir,S1494,Pagkatapos ning dakor na taon sa ibang bansa sa wakas nakaparibod na ang tiyo ko nang tuluyan.,"Pagkatapos nin dakol na taon sa abroad, nagparibod na man sa wakas an sakuyang tiyo para mag istar na digdi.","Pagkatapos ning dakol na taon sa abroad, ang tiyo ko ang naghari na nin halong.",43.75,0.553

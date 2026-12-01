@@ -1,0 +1,1321 @@
+model,direction,sentence_id,source,reference,hypothesis,sentence_chrf,confidence
+baseline,en-vir,S0006,"Good evening, everyone.",Mayad na banggi saindo gabos.,"Magandang gabi, lahat.",16.59,0.6631
+baseline,en-vir,S0010,Nice to meet you.,Maugma akong mamidbidan taka.,Maligaya akong makilala ka.,31.07,0.5271
+baseline,en-vir,S0017,Thank you very much.,Mabalos ning grabi.,Maraming salamat.,16.29,0.6583
+baseline,en-vir,S0026,I am from Pandan.,Taga Pandan ako.,Ako'y mula sa Pandan.,36.74,0.694
+baseline,en-vir,S0037,I am a college student in Virac.,Estudyante ako ning kolehiyo sa Virac.,Ako'y isang estudyante sa kolehiyo sa Virac.,64.04,0.8099
+baseline,en-vir,S0059,"Have you already met my husband, Juan?","Namidbidan mo na su agom ko, juan?","Nakikilala mo na ba ang aking asawa, Juan?",22.65,0.6822
+baseline,en-vir,S0061,How many brothers and sisters do you have?,Pila ang tugang mo?,Ilang kapatid mo?,23.26,0.5466
+baseline,en-vir,S0063,Merry Christmas to you and your whole family!,Maligayang pasko saimo buda saindong pamilya!,Maligayang Pasko sa iyo at sa iyong buong pamilya!,50.87,0.7774
+baseline,en-vir,S0066,"Good morning, everyone, I am Ana, your new teacher.","Marhay na aldaw sa saindong gabos, Ako si Ana, bag'o nindo na guro.","Maligayang umaga, lahat, ako'y Ana, ang inyong bagong guro.",23.11,0.6707
+baseline,en-vir,S0071,Please write down your number so I can call you.,Paki surat na sana su number mo para maapudan taka.,Mangyaring isulat ang iyong numero para tawagan kita.,18.13,0.6896
+baseline,en-vir,S0078,You are like a younger brother to me.,Bagi ka nang nakababatang tugang ko.,"Para sa akin, ikaw ay tulad ng isang mas bata na kapatid.",20.39,0.5105
+baseline,en-vir,S0079,"Good afternoon, I am looking for the barangay captain.","Mayad na hapon, yahanap ko tabi si Kapitan.","Good afternoon, naghahanap ako ng barangay captain.",21.23,0.6219
+baseline,en-vir,S0090,"Of course, I can help.","Aw ta mag dai, iyo makatuwang ako.","Siyempre, makakatulong ako.",29.07,0.694
+baseline,en-vir,S0096,I am washing the clothes.,Nanlalaba baga ako ning mga bado.,Naghuhugas ako ng damit.,15.8,0.5441
+baseline,en-vir,S0108,"Hurry up, we are late.","Darian mo na, huri na kita.","Magmadali, late tayo.",10.45,0.5888
+baseline,en-vir,S0116,Call Ana for dinner.,Apudon mo si Anna ta makaon na.,Tawagin si Ana para sa hapunan.,15.4,0.6932
+baseline,en-vir,S0137,"My phone has no more load, can I borrow yours?","Dai na nin load an phone ko, pwede makisubri nin saimo?","Ang aking telepono ay hindi na load, maaari ba akong pahintulutan ang iyong?",19.54,0.502
+baseline,en-vir,S0148,Our neighbor's dog kept barking the whole night.,Nagparatahol su ayam kang kataning mi bilog na banggi.,Ang aso ng aming kapitbahay ay patuloy na nag-aag sa buong gabi.,20.5,0.4616
+baseline,en-vir,S0149,I will wait for you in front of the church.,Mahallat ako saimo sa inutan nin simbahan.,Hinihintay kita sa harap ng simbahan.,30.37,0.6738
+baseline,en-vir,S0151,Why did you not answer my text message?,Ngata ta dai mo sinimbag su text message ko?,Bakit hindi mo sinagot ang text message ko?,47.77,0.7643
+baseline,en-vir,S0156,Let us eat together at the canteen later.,Mara sabay ta magsiba abab-aban sa kantin.,Kumain tayo nang magkasama sa kantina pagkatapos.,25.3,0.393
+baseline,en-vir,S0166,Can you watch our store for a while?,Pwedeng pakibantayan muna ang tindahan mi saglit?,Maaari mo bang magbantay sa aming tindahan para sa isang sandali?,30.77,0.549
+baseline,en-vir,S0167,I will text you when I get home.,Ma text na sana ako saimo pag nakasampot na ako sa hallong.,I'll text you when I get home. I'll text you when I get home. I'll text you when I get home. I'll text you when I get home. Sa loob ng isang taon na ang nakalipas,14.92,0.6246
+baseline,en-vir,S0172,I heard that there will be a dance tonight.,Balita ko igwang pa bayle aban aban na banggi.,Narinig na magkakaroon ng sayaw ngayong gabi.,15.17,0.6485
+baseline,en-vir,S0174,You should sleep early because you look tired.,Amayan mo dapat ang katulog mo ta baging pagall ka.,Dapat kang matulog nang maaga dahil mukhang pagod ka.,28.27,0.6763
+baseline,en-vir,S0175,I am going to the barber to get a haircut.,Mapunta ako sa paguntingan ta mapagunting lamang.,Ako ay papunta sa barber upang makakuha ng isang haircut.,20.3,0.6413
+baseline,en-vir,S0185,I have been looking for my slippers all morning.,Kaso bagong aga pa akong hanap kaso tsinelas ko.,Naghahanap ako ng aking mga slippers buong umaga.,22.52,0.675
+baseline,en-vir,S0187,"It is raining hard, so let us just stay home.","Kusog kusog kang ulan, kaya uya sana kami sa halong.","Napakalakas na ulan, kaya manatili tayo sa bahay.",30.1,0.4898
+baseline,en-vir,S0195,Do you remember the man who carried our bags at the port?,Namidbidan mo pa su tawong nagbuhat kaso mga bag tah sa port?,Naalala mo ba ang lalaking nagdala ng aming mga bag sa port?,31.34,0.6044
+baseline,en-vir,S0199,Let us save money because the fiesta is next week.,Magtipid na kita ning imo tah su fiesta sa masunod na semana na.,I-save natin ang pera dahil ang fiesta ay susunod na linggo.,24.33,0.5666
+baseline,en-vir,S0213,I am frying fish.,Gaprito ako ning sira.,Nagluluto ako ng isda.,25.6,0.6072
+baseline,en-vir,S0214,He fried fish.,Nagluto siya ning sira.,Siya ang nagluluto ng isda.,23.27,0.4241
+baseline,en-vir,S0215,She will fry fish.,Siya maluto ning sira.,Magluluto siya ng isda.,20.06,0.4636
+baseline,en-vir,S0249,I am drinking coffee.,Gainom ako nin kape.,Uminom ako ng kape.,51.01,0.8007
+baseline,en-vir,S0250,He drank coffee.,Nag-inom siya nin kape.,Uminom siya ng kape.,50.11,0.828
+baseline,en-vir,S0251,She will drink coffee.,Mainom siya nin kape.,Uminom siya ng kape.,53.4,0.7217
+baseline,en-vir,S0264,He is planting rice.,Gatanom siya ning paloy.,Nagtanim siya ng arroz.,28.07,0.4987
+baseline,en-vir,S0265,She planted rice.,Nagtanom siya ning paroy.,Nagtanim siya ng arroz.,38.04,0.5335
+baseline,en-vir,S0266,They will plant rice.,Matanom sinda ning paroy.,Sila ay magtanim ng arroz.,15.76,0.4759
+baseline,en-vir,S0291,She is watching television.,Gahiling siya ning tv.,Nanonood siya ng telebisyon.,21.98,0.6349
+baseline,en-vir,S0292,They watched television.,Naghiling sinda ning tv.,Tinitingnan nila ang telebisyon.,17.24,0.6218
+baseline,en-vir,S0293,I will watch television.,Mahiling ako ning tv.,Makikita ko ang telebisyon.,17.22,0.5855
+baseline,en-vir,S0300,He is fetching water.,Gatabo siya ning tubig.,Kumuha siya ng tubig.,44.56,0.6141
+baseline,en-vir,S0301,She fetched water.,Gatabo siya ning tubig.,Nagdala siya ng tubig.,44.8,0.6785
+baseline,en-vir,S0302,They will fetch water.,Matabo sinda ning tubig.,Dadalhin nila ang tubig.,37.23,0.6105
+baseline,en-vir,S0315,She is making a list.,Nagibo siya nin listahan.,Gumawa siya ng listahan.,45.84,0.5953
+baseline,en-vir,S0316,They made a list.,Naggibo sinda nin listahan.,Gumawa sila ng listahan.,35.44,0.6519
+baseline,en-vir,S0317,I will make a list.,Magibo ako nin listahan.,Gagawin ko ang isang listahan.,40.49,0.724
+baseline,en-vir,S0318,They are making tea.,Gatimpla sinda nin tsaa.,Nagluluto sila ng tsaa.,23.9,0.6347
+baseline,en-vir,S0319,I made tea.,Nagtimpla ako nin tsaa.,Nagluto ako ng tsaa.,33.88,0.6877
+baseline,en-vir,S0320,He will make tea.,Matimpla siya nin tsaa.,Gagawin niya ang tsaa.,27.41,0.6077
+baseline,en-vir,S0351,This is my mother.,Ini si mama ko.,Ito ang aking ina.,12.52,0.5742
+baseline,en-vir,S0355,He is my younger brother.,Nguhod ko syang lalaking tugang.,Siya ang aking kapatid na lalaki.,23.12,0.5986
+baseline,en-vir,S0357,Where is your father?,Asain si papa mo?,Saan ang iyong ama?,10.38,0.6399
+baseline,en-vir,S0360,My parents are strict.,Strikto ang magulang ko.,Ang aking mga magulang ay mahigpit.,30.15,0.7704
+baseline,en-vir,S0364,Are you married?,Nag agom ka na?,Nagpakasal ka ba?,18.77,0.5937
+baseline,en-vir,S0369,Juan is my godfather.,Ninong ko si Juan.,Si Juan ang aking godfather.,23.89,0.6552
+baseline,en-vir,S0400,My best friend and I have known each other since childhood.,Ang barkada ko bisto ko na an puon araki pa kami.,Ang aking pinakamahusay na kaibigan at ako ay nakilala sa isa't isa mula sa pagkabata.,18.53,0.6369
+baseline,en-vir,S0405,My mother taught me how to sew.,Su mama ko ang nagtutulo sako mag tahi.,Itinuturo sa akin ng aking ina kung paano magsuot.,17.8,0.5251
+baseline,en-vir,S0407,My sister is the eldest among us.,Su tugang kong babayi an pinaka matua samuya.,Ang aking kapatid na babae ang pinakamatanda sa atin.,26.38,0.6524
+baseline,en-vir,S0417,Your brother looks just like your father.,Kapandok ning ama mo su tugang mo na lalaki.,Ang iyong kapatid ay mukhang katulad ng iyong ama.,19.61,0.6343
+baseline,en-vir,S0422,"My father worked abroad, so my mother raised us alone.","Su ama ko nagtrabaho sa abroad, kaya su ina ko pinadakura ako ning solo sana.","Nagtrabaho ang aking ama sa ibang bansa, kaya nag-iisa kami ng aking ina.",27.32,0.6088
+baseline,en-vir,S0437,Their father came home from Manila with gifts for everyone.,Nagparibod su ama ninda hari ning manila na may regalo para sa gabos.,Ang kanilang ama ay bumalik sa bahay mula sa Manila na may mga regalo para sa lahat.,39.09,0.6731
+baseline,en-vir,S0439,My husband watches the children while I sell fish at the market.,Su agom ko ang gabantay sa mga aki habang gatinda ako ning sila sa saod.,Tinitingnan ng aking asawa ang mga bata habang nagbebenta ako ng isda sa merkado.,29.13,0.6593
+baseline,en-vir,S0442,"My parents are getting old, so I will take care of them.","Ga gurang na ang mga magurang ko, kaya i alagaan ko sinda.","Nagtatanda na ang aking mga magulang, kaya't alagaan ko sila.",46.88,0.6192
+baseline,en-vir,S0458,Read the book aloud.,Kusugan mo pagbasahi.,Basahin ang aklat nang malakas.,18.75,0.8153
+baseline,en-vir,S0461,English is my favorite subject.,Ang paborito ko na Asignatura ay Ingles.,Ang Ingles ang aking paboritong paksa.,36.4,0.6966
+baseline,en-vir,S0474,The library is closed.,Sarado su library.,Nakatutupad ang librarya.,29.52,0.4697
+baseline,en-vir,S0480,My bag is too heavy.,Kaginabat ning bag ko.,Ang aking bag ay masyadong mabigat.,26.49,0.6848
+baseline,en-vir,S0481,Ana got perfect scores.,Naka perfect score si Ana.,Si Ana ay nakakuha ng perpektong mga puntos.,18.21,0.4831
+baseline,en-vir,S0482,The students are noisy.,Malibok su mga studyante.,Ang mga mag-aaral ay malakas.,13.81,0.5729
+baseline,en-vir,S0483,"Line up outside, children.",Linya kamo sa luwas mga aki.,"Umupo kayo sa labas, mga bata.",20.56,0.5096
+baseline,en-vir,S0485,Juan is always late.,Late permi si Juan.,Palaging huli si Juan.,43.14,0.5422
+baseline,en-vir,S0499,We practiced our dance for the school program.,Nag praktis kami ning sayaw para sa programa sa eskwelahan.,Nagpraktis kami sa aming sayaw para sa programa sa paaralan.,67.76,0.6309
+baseline,en-vir,S0502,I want to become a teacher someday.,Gusto ko maging maestra pag abot ning panahon.,Gusto kong maging isang guro isang araw.,28.54,0.7372
+baseline,en-vir,S0507,Please do not run inside the classroom.,Dae tabi mag dalagan sa laog kan klase.,Mangyaring huwag tumakbo sa loob ng silid-aralan.,16.21,0.7154
+baseline,en-vir,S0523,The school canteen sells rice and viand.,Sa canteen gatinda ning maluto buda ulam.,Ang kantina ng paaralan ay nagbebenta ng rice at viand.,15.04,0.6322
+baseline,en-vir,S0527,Pedro will recite a poem during the program.,Matula si Pedro sa programa.,Si Pedro ay magbasa ng isang balak sa panahon ng programa.,41.85,0.4778
+baseline,en-vir,S0530,We are learning how to use the computer.,Ga adal kami painano igamit ang kompyuter.,Natututunan namin kung paano gamitin ang computer.,26.38,0.6397
+baseline,en-vir,S0549,Do not waste food.,Dai ka magsayang ning pagkaon.,Huwag i-waste ang pagkain.,24.08,0.5356
+baseline,en-vir,S0554,Wash your hands first.,Maghugas ka muna nin kamot.,Hugasan muna ang iyong mga kamay.,22.85,0.6684
+baseline,en-vir,S0563,We ran out of sugar.,Naubos na so asukar.,Natapos na ang asukal namin.,25.85,0.4928
+baseline,en-vir,S0566,The flies are everywhere.,Ga kalat so mga dokumento.,Ang mga lalagyan ay nasa lahat ng dako.,16.02,0.5114
+baseline,en-vir,S0573,"Mop the floor, please.",Limpyahan mo na so salog.,"I-clean ang sahig, mangyaring.",13.52,0.4273
+baseline,en-vir,S0578,Buy some eggs.,Bakal ka ning sugok.,Magbili ng mga itlog.,11.41,0.6745
+baseline,en-vir,S0579,We have no more rice.,Dai na kami nin sobrang maluto.,Wala na kaming rice.,24.21,0.462
+baseline,en-vir,S0590,Is the rice cooked?,Luto na su maluto?,Nagluto na ba ang rice?,22.98,0.5475
+baseline,en-vir,S0593,Please buy two kilos of rice at the store.,Magbakal ka ning duwang kilo na bagas sa tindahan.,Mangyaring bumili ng dalawang kilo ng rice sa tindahan.,42.72,0.6123
+baseline,en-vir,S0609,We use firewood when we run out of gas.,Gagamit kami ning kahoy pag nauubusan kmi ning gasul.,Gumagamit kami ng kahoy kapag kulang na kami ng gasolina.,40.48,0.4773
+baseline,en-vir,S0618,The rats are eating the rice in the sack.,Ang mga kino tiga kalaon ang paloy sa sako.,Ang mga rat ay kumakain ng rice sa bag.,23.34,0.4751
+baseline,en-vir,S0620,Please change the water in the drinking jar.,Paki palitan ang tubig sa pitsel.,Mangyaring baguhin ang tubig sa kutsara ng pag-inom.,38.65,0.5592
+baseline,en-vir,S0635,I bought fresh crabs from the fisherman.,Nag bakal ako ning mga sariwa na an-it sa maninila.,Bumili ako ng sari-sari crabs mula sa mangingisda.,22.0,0.5596
+baseline,en-vir,S0640,The pot is too small for all this rice.,Kasinaday ning kahangan para sa bagas na uni.,Ang pot ay masyadong maliit para sa lahat ng rice na ito.,23.35,0.5656
+baseline,en-vir,S0641,We grow tomatoes and eggplants in our backyard.,Gapatubo kami nin kamatis buda talong sa rikod namo.,Nagtatutubo kami ng mga tomato at eggplant sa aming bayan.,25.13,0.5495
+baseline,en-vir,S0646,The ants got into the sugar again.,Nakalaog nanaman ang mga tanga sa asukar.,Nakapasok na naman ang mga agila sa asukal.,51.13,0.3703
+baseline,en-vir,S0654,Go straight ahead.,Diretso sana tabi.,Magpatuloy ka.,9.03,0.4217
+baseline,en-vir,S0655,"Stop here, please.","Uya na ako, tunong na tabi.","Tumigil ka dito, mangyaring.",13.42,0.506
+baseline,en-vir,S0673,We are lost.,Nalaog kita.,Kami ay nawala.,15.43,0.566
+baseline,en-vir,S0687,Is this seat taken?,Igwa na tabi nin gatukaw uya?,Nakakuha ba ang upuan na ito?,15.14,0.4678
+baseline,en-vir,S0691,The trip was long.,Halawig an biyahe.,Ang paglalakbay ay mahabang.,15.24,0.5874
+baseline,en-vir,S0693,Honk the horn.,Patanogon an sungay.,Ipasok ang tunog.,16.38,0.3384
+baseline,en-vir,S0706,There was a landslide on the road yesterday.,Kaso hapon nagguho so lupa sa tinampo kaso hapon.,May isang landslide sa kalsada kagabi.,9.99,0.6134
+baseline,en-vir,S0707,Our house is the blue one near the bridge.,Su halong na kolor blue na halani sa tulay ang samong halong.,Ang aming bahay ay ang asul na malapit sa tulay.,24.82,0.7527
+baseline,en-vir,S0711,I get seasick whenever I ride a boat.,Nalibong ako pag gasakay nin barko.,Ako'y nagkakasakit sa dagat tuwing nakasakay ako ng bangka.,22.52,0.5099
+baseline,en-vir,S0730,The tricycle can carry only four passengers.,Apat sanang pasahero ang kayang isakay ning tricycle.,Ang tricycle ay maaaring magdala lamang ng apat na pasahero.,34.58,0.7716
+baseline,en-vir,S0734,We should leave early to avoid the traffic.,Dapat maghari kitang amay nganing dae kita mamurhi.,Dapat tayong umalis nang maaga upang maiwasan ang trapiko.,19.26,0.7395
+baseline,en-vir,S0739,The bridge was damaged by the typhoon.,Nauyag su tulay ning bagyo.,Ang tulay ay nasira sa bagyo.,35.91,0.6474
+baseline,en-vir,S0741,We had to push the motorcycle up the hill.,Kaipo nita i turak su motor sa tukadon.,Kinakailangan naming i-push ang motorsiklo patungo sa bundok.,21.23,0.592
+baseline,en-vir,S0743,I will text you when I arrive at the terminal.,Ma text ako saimo pag abot ko ning terminal.,I'll text you when I arrive at the terminal. I'll text you when I arrive at the terminal. I'll text you when I arrive at the terminal. I'll text you when I arrive at the terminal. I'll text you when I arrive at the terminal.,15.84,0.6625
+baseline,en-vir,S0748,It is going to rain.,Ma ulan yan.,Uulan ang darating.,21.04,0.4047
+baseline,en-vir,S0756,The sea is calm.,Kalmado ang dagat.,Ang dagat ay kalmado.,48.99,0.6787
+baseline,en-vir,S0758,The river is overflowing.,Ang sapa gaapaw.,Ang ilog ay tumatakbo.,16.27,0.4761
+baseline,en-vir,S0762,It is very humid.,Napaka maaringahot.,Napakaramdam ng kahalumigmig.,27.48,0.4244
+baseline,en-vir,S0764,Did you see the lightning?,Nahiling mo su kidlat?,Nakita mo ba ang kilat?,21.19,0.6644
+baseline,en-vir,S0779,The flood reached our knees.,Abot tuhod mi su baha.,Ang baha ay umabot sa ating mga tuhod.,29.29,0.5568
+baseline,en-vir,S0796,Our barangay cleans the beach every month.,Su barangay mi ga limpya sa baybayon kada bulan.,Ang aming barangay ay naglilinis ng beach bawat buwan.,22.83,0.5874
+baseline,en-vir,S0797,The rice fields were flooded after the heavy rain.,Ang mga palayan baha ta sa makusog na ulan.,Ang mga bukid ng arroz ay nasira pagkatapos ng malakas na ulan.,37.45,0.4439
+baseline,en-vir,S0802,The sea is too rough for swimming today.,And dagat ngunyan makusog.,Ang dagat ay masyadong matigas para sa paglangoy ngayon.,20.23,0.5561
+baseline,en-vir,S0809,There are many mosquitoes during the rainy season.,Dakol nin lamok pag ga ulanon.,Maraming lalat sa panahon ng ulan.,17.62,0.4781
+baseline,en-vir,S0811,The children played in the rain this afternoon.,Yung mga aki nagkalawat sa uran ngunyan na hapon.,Naglaro ang mga bata sa ulan ngayong hapon.,28.38,0.7461
+baseline,en-vir,S0818,Strong winds knocked down the electric posts.,Ang makusog na hangin tinumba so poste.,Sinira ng malakas na hangin ang mga poste ng kuryente.,35.06,0.6292
+baseline,en-vir,S0828,Pedro tied the boat so the waves would not take it.,Piggakod ni Pedro ang sainyang bangka tanganing dai madala ning alon.,Pinatungo ni Pedro ang bangka upang hindi ito dalhin ng mga daluyan.,37.37,0.4738
+baseline,en-vir,S0834,I have a fever.,Kalinturado ako.,Ako ay may lamig.,12.39,0.4804
+baseline,en-vir,S0837,Call a doctor!,Mag apod ka nin doktor!,Tawagin ang isang doktor!,32.69,0.6633
+baseline,en-vir,S0841,Where is the hospital?,Saen an ospital?,Saan ang ospital?,53.07,0.7564
+baseline,en-vir,S0847,Are you feeling better?,Marinas na ba an pagmati mo?,Mas okay ka ba?,12.42,0.4277
+baseline,en-vir,S0848,I feel much better now.,Marinas rinas naman an pagmati ko.,Nakaramdam na ako ng mas mahusay ngayon.,14.38,0.4597
+baseline,en-vir,S0859,I cannot breathe well.,Di ako naka hangos.,Hindi ako makapaghinga ng maayos.,26.01,0.4878
+baseline,en-vir,S0866,He was bitten by a dog.,Nakagat siya ning ayam.,Siya ay sinaktan ng aso.,19.73,0.5013
+baseline,en-vir,S0872,I was stung by a bee.,Na tusok ako ning bubuyog.,Ako ay sinaktan ng isang alon.,13.21,0.448
+baseline,en-vir,S0897,Everyone left the building when the fire alarm rang.,Naghali gabos ning gusali kang nag tanog ang fire alarm.,Lahat ng tao ay umalis sa gusali nang tumunog ang alarma sa sunog.,27.61,0.6106
+baseline,en-vir,S0900,My father stopped smoking because of his lungs.,Ang papa ko nag tungka na magsigarilyo tah dahil sainya baga.,Tumigil ang aking ama sa paninigarilyo dahil sa kaniyang baga.,32.83,0.6595
+baseline,en-vir,S0910,I was vaccinated at the health center yesterday.,Nabakunahan ako sa health center kagahapon.,Ako ay nabakunahan sa health center kagabi.,61.98,0.6025
+baseline,en-vir,S0912,Put a wet towel on his forehead for the fever.,Kanghan mo ning labong bimpo ang sainyang payo para mabawasan kalintura nya.,Ibutang ang isang nasasalim na tuwalya sa kaniyang pantalon para sa demensia.,22.29,0.3964
+baseline,en-vir,S0920,My friend was bitten by a snake in the field.,Pig-kagat ning halas su barkada ko sa bukid.,Ang aking kaibigan ay sinaktan ng isang ahas sa bukid.,29.05,0.5315
+baseline,en-vir,S0921,The pharmacy near the market sells cheap medicine.,Barato ang bulong sa halani sa saod.,Ang apotekang malapit sa merkado ay nagbebenta ng mura na gamot.,16.3,0.7009
+baseline,en-vir,S0930,Your wound will heal in a few days.,Maayad ka na sa sunod na aldaw.,Magaling ang sugat mo sa loob ng ilang araw.,15.55,0.6057
+baseline,en-vir,S0933,He is a carpenter.,Karpentero sya.,Siya ay isang karpintero.,26.03,0.7095
+baseline,en-vir,S0943,The work is hard.,Ung sakit kaso trabaho.,Mahirap ang trabaho.,35.98,0.6906
+baseline,en-vir,S0944,She sells fish.,Ga-tinda syang sila.,Nagbebenta siya ng isda.,20.34,0.8285
+baseline,en-vir,S0945,He is a tricycle driver.,Tricycle driver sya.,Siya ay isang tricycle driver.,54.68,0.7632
+baseline,en-vir,S0948,I finished my work.,Tapos na ako ning gibuhon ko.,Natapos ko ang aking trabaho.,20.12,0.6378
+baseline,en-vir,S0958,I work part-time.,Ga raket ako.,Nagtatrabaho ako ng part-time.,20.1,0.7967
+baseline,en-vir,S0960,She cuts hair.,Gagunting siya ning buhok.,Siya ay nag-iipon ng buhok.,34.75,0.3802
+baseline,en-vir,S0962,Rosa is a dressmaker.,Mananahi si Rosa.,Si Rosa ay isang dresser.,24.67,0.5713
+baseline,en-vir,S0966,Work is finished for today.,Tapos na trabaho ko ngunyan na aldaw.,Natapos na ang trabaho para sa araw na ito.,32.78,0.6361
+baseline,en-vir,S1004,She takes care of other people's children for a living.,Siya ang gaalaga ning mga aki kang ibang tawo bilang hanapbuhay.,Nag-aalaga siya ng mga anak ng ibang tao para mabuhay.,34.09,0.6226
+baseline,en-vir,S1006,The government office is full of people today.,Puno ning mga tawo ang opisina kang gobyerno ngunyan na aydaw.,Ang opisina ng pamahalaan ay puno ng mga tao ngayon.,29.65,0.6452
+baseline,en-vir,S1017,The masons finished the wall before it rained.,Tinapos kaso mga mason Yung pader bago pa mag-ulan.,Natapos ng mga mason ang pader bago umuulan.,45.51,0.5689
+baseline,en-vir,S1020,She saves part of her salary every month.,Tiga ipon niya Yung diit na parte ning sahod niya bulan bulan.,Nagtipon siya ng bahagi ng kanyang suweldo bawat buwan.,15.86,0.6227
+baseline,en-vir,S1026,Can you help me carry this?,Pedeng tuwangan mo ako pagbitbit kaini?,Makakatulong ka ba sa akin na magdala ng ito?,14.43,0.5596
+baseline,en-vir,S1031,How much is this?,Atig pila ini?,Magkano ito?,9.66,0.5216
+baseline,en-vir,S1035,Can you repeat that?,Pedeng utrohon mo ito?,Maaari mo bang paulit-ulitin iyon?,14.41,0.5609
+baseline,en-vir,S1040,Please pass the salt.,Paabot daw ning asin.,Mangyaring ibigay ang asin.,33.19,0.5429
+baseline,en-vir,S1041,Where is the comfort room?,Sain ang cr?,Saan ang kwarto ng kaginhawahan?,22.74,0.6091
+baseline,en-vir,S1050,Please turn on the fan.,Ipalsok mo po ang electric fan.,Mangyaring i-turn on ang fan.,18.64,0.57
+baseline,en-vir,S1054,May I ask a question?,Pwede mag hapot?,Maaari ko bang magtanong?,11.24,0.5768
+baseline,en-vir,S1059,Can you lend me money?,Pwede mag subri ning imo?,Maaari mo bang magpautang sa akin ng pera?,15.84,0.5542
+baseline,en-vir,S1060,Please wait for me outside.,Mag halat ka sa luwas sako.,Mangyaring maghintay sa akin sa labas.,18.99,0.7306
+baseline,en-vir,S1077,Please tell your father that I am looking for him.,Pakitalam sa ama mo na yahanap ko siya.,Mangyaring sabihin sa iyong ama na hinahanap ko siya.,43.0,0.7446
+baseline,en-vir,S1078,What time does the last boat leave for Tabaco?,Ano oras mahari su huling bangka pa Tabaco?,Kailan umalis ang huling bangka patungo sa Tabaco?,48.68,0.6284
+baseline,en-vir,S1081,May I borrow your bicycle for a few hours?,Pwede ko masubri su bike mo pilang oras sana?,Maaari ba akong kumuha ng iyong bisikleta para sa ilang oras?,24.53,0.6239
+baseline,en-vir,S1085,Please do not tell anyone about this yet.,Pwede dai mo muna ini italam sa iba?,Mangyaring huwag magsabi sa sinuman tungkol dito pa.,11.58,0.5334
+baseline,en-vir,S1105,Do you think it will rain this afternoon?,Sa hiling mo maulan ngunyan na udto?,Sa palagay mo ba ay umuulan ngayong hapon?,22.06,0.5903
+baseline,en-vir,S1113,"Ana, can you help me fold these clothes?","Ana, pwde mo tabi akong tuwangan pag tupi kang mga bado?","Ana, makakatulong ka ba sa akin na i-fold ang mga damit na ito?",23.17,0.574
+baseline,en-vir,S1118,How did you know that I was here?,Pano mo naisihan na uya ako?,Paano mo alam na narito ako?,30.79,0.6552
+baseline,en-vir,S1154,I forgive you.,Yapatawad taka na.,Pinatawad ko kayo.,26.45,0.4797
+baseline,en-vir,S1155,Thank you for your help.,Mabalos sa tuwang mo.,Salamat sa inyong tulong.,18.55,0.7076
+baseline,en-vir,S1156,I am excited for tomorrow.,Excited ako para sa aga.,Natuwa ako para sa bukas.,43.56,0.5119
+baseline,en-vir,S1157,Do not worry about me.,Dai mo ako alalahanon.,Huwag kang mag-alala tungkol sa akin.,19.84,0.7533
+baseline,en-vir,S1161,They are very noisy.,Kaniribok ninda.,Sila'y napakalakas.,8.99,0.4035
+baseline,en-vir,S1162,That is beautiful!,Kaginayon kaito!,Napakahusay!,11.55,0.4211
+baseline,en-vir,S1172,I am so grateful.,Mapasalamat ako marhay.,Nagpapasalamat ako.,51.52,0.5098
+baseline,en-vir,S1176,I was so scared during the typhoon last year.,Katinakot ko kasu nakaaging bagyo.,Takot ako sa panahon ng bagyo noong nakaraang taon.,27.64,0.6263
+baseline,en-vir,S1181,We were very proud when she passed the board exam.,Proud kami ning grabi kang nakapasa siya sa board exam.,Nagmamalaki kami nang magpasa siya sa board exam.,52.01,0.5043
+baseline,en-vir,S1184,I believe that hard work always pays off.,Nanubod ako na an paghihigos pirming may bunga.,Naniniwala ako na ang mahihirap na trabaho ay laging nagbabayad.,27.88,0.5781
+baseline,en-vir,S1195,It makes me happy to see my family together.,Nauugma ako ta nahiling ko na gailibahan ang salong pamilya.,Masaya ako na makita ang aking pamilya na magkasama.,29.1,0.67
+baseline,en-vir,S1210,The children were happy when it started to rain.,Nauugma so mga aki kang nagpoon mag-ulan.,Masaya ang mga bata nang umuulan.,19.97,0.6026
+baseline,en-vir,S1216,"I am tired, but I am happy with our work.","Ngalo ako, pero maugma ako sa satuyang trabaho.","Pagod ako, ngunit masaya ako sa aming trabaho.",42.44,0.6659
+baseline,en-vir,S1221,They were scared when they heard the strange noise.,Nakatakot pag na ka tangog ako ning ibang tanog.,Natatakot sila nang marinig nila ang kakaibang tunog.,28.77,0.666
+baseline,en-vir,S1227,Let us go to church.,Mapunta kita sa simbahan.,Pumunta tayo sa simbahan.,53.81,0.5757
+baseline,en-vir,S1228,The mass starts at six.,Ang simba ma simula sa ala sais.,Ang misa ay nagsisimula sa alas-anim.,43.84,0.5439
+baseline,en-vir,S1229,The band is playing.,Ang band ga kawat.,Tumugtog ang banda.,26.95,0.5273
+baseline,en-vir,S1236,"Merry Christmas, Lola!",Maligayang pasko lola!,"Maligayang Pasko, Lola!",50.41,0.8207
+baseline,en-vir,S1240,We will visit the cemetery.,Ma punta kita sa sementeryo.,Pupunta tayo sa libingan.,19.72,0.5396
+baseline,en-vir,S1241,The chapel is very old.,Ang chapel luma na.,Ang kapilya ay napaka lumang.,25.72,0.5323
+baseline,en-vir,S1249,The wake is tonight.,Ngonyan na banggi ang lamay.,Ang pag-aari ay ngayong gabi.,16.23,0.4359
+baseline,en-vir,S1261,Bring flowers to the cemetery.,Magdala ka nin burak sa kamposanto.,Dadalhin ang mga bulaklak sa libingan.,19.41,0.7536
+baseline,en-vir,S1264,We share food with everyone.,Nagtatao kami nin pagkaon sa gabos.,Naghahati kami ng pagkain sa lahat.,27.78,0.6295
+baseline,en-vir,S1271,We visit the graves of our relatives on All Saints' Day.,Gabisita kami sa puntod nin samong pamilya kung aldaw nin mga gadan.,Pinibisita namin ang mga libingan ng aming mga kamag-anak sa Araw ng Lahat ng Mga Santo.,22.73,0.6262
+baseline,en-vir,S1299,The young people perform a folk dance during the program.,Nag sayaw ning folk dance ang mga aki sa programa.,Ang mga kabataan ay gumagawa ng isang folk dance sa panahon ng programa.,47.2,0.6229
+baseline,en-vir,S1311,The town plaza is full of food stalls tonight.,Puno nin mga tindahan nin mga pagkaon ang plaza ngunyan na banggi.,Ang plaza ng bayan ay puno ng mga food stalls ngayong gabi.,23.91,0.6238
+baseline,en-vir,S1315,The barangay will hold an election next month.,Magkakaigwa nin eleksyon sa maabot na bullan an barangay.,Ang barangay ay maglalagay ng eleksyon sa susunod na buwan.,36.93,0.652
+baseline,en-vir,S1319,Our dialect is different from the one spoken in Naga.,Iba an samong diyalekto na tigatallam kaysa sa Naga.,Ang ating dialekto ay naiiba sa ginagamit sa Naga.,32.25,0.6154
+baseline,en-vir,S1324,He cannot come today.,Dai siya makapunta ngunyan na aldaw.,Hindi siya maaaring dumating sa araw na ito.,24.83,0.5794
+baseline,en-vir,S1327,I have two dogs.,Igwa ako nin duwang ayam.,Mayroon akong dalawang aso.,22.22,0.7951
+baseline,en-vir,S1341,It is mine.,Sakuya ini.,Ito'y akin.,15.83,0.4466
+baseline,en-vir,S1342,That is theirs.,Sainda an.,Ito'y kanilang.,13.16,0.4418
+baseline,en-vir,S1349,I almost fell.,Mayabos akong mahullog.,Halos nahulog ako.,21.31,0.5791
+baseline,en-vir,S1375,I have been waiting here for one hour.,Nagparahalat ako uya ning sarong oras.,Ako ay naghihintay dito para sa isang oras.,28.1,0.6428
+baseline,en-vir,S1378,I will call you as soon as I get home.,I apudan taka pag naka abot ako ning halong.,Tatawagin kita sa sandaling umabot ako sa bahay.,22.42,0.5087
+baseline,en-vir,S1385,"The more you practice, the better you become.","Kung mas pirmi ka ga ensayo, mas lalo ka nagiging marhay.","Mas marami kang pag-ehersisyo, mas magiging mabuti ka.",32.33,0.4322
+baseline,en-vir,S1390,She told me that she would come tomorrow.,Pigtalman niya ako na mapunta siya saaga.,Sinabi niya sa akin na darating siya bukas.,25.9,0.8236
+baseline,en-vir,S1399,I did not go because I was sick.,Dai ako nagpunta ta may hilang ako.,Hindi ako pumunta dahil masakit ako.,26.81,0.6201
+baseline,en-vir,S1401,"Although it was raining, they still played outside.","Maski gaulan, nagkawat pa rin sila sa luwas.","Bagaman umuulan, naglalaro pa rin sila sa labas.",47.62,0.7526
+baseline,en-vir,S1403,Carlo is as tall as his father.,Kasing halangkaw ni carlo ang ama niya.,Si Carlo ay kasing taas ng kanyang ama.,30.85,0.4644
+baseline,en-vir,S1410,I am used to waking up early.,Sayang akong agap mag mata.,Nagagamit ako na magising nang maaga.,25.5,0.4505
+baseline,en-vir,S1412,"Because the road was flooded, we walked the long way.",Sa halabang dalan kami nag agi ta binaha yu kalsada.,"Dahil ang daan ay nasasakupan, lumakad kami ng mahabang daan.",25.69,0.4644
+baseline,en-vir,S1419,"My brother wants to study in Manila, but our parents disagree.","Gusto ning tugang ko na mag adal sa manila, pero dai nagtugot ang magulang mi.","Nais ng aking kapatid na lalaki na mag-aral sa Manila, ngunit hindi sumasang-ayon ang aming mga magulang.",29.79,0.7371
+baseline,en-vir,S1421,The doctor said my grandfather needs to rest and avoid salt.,"Sabi ning doctor, kaipuhan ni Lolo ning pahingalo tas iwasan ang asin.",Sinabi ng doktor na kailangang magpahinga ang aking lolo at maiwasan ang asin.,38.69,0.6574
+baseline,en-vir,S1425,The children were so excited that they woke up early.,"Sa sobrang excited ning mga bata, nagmata pati silang agap.",Ang mga bata ay napakaliit na nagising nang maaga.,28.02,0.4862
+baseline,en-vir,S1435,"If you see Juan, tell him that I am looking for him.","Pag nahiling mo si Juan, italam mo na yahanap ko siya.","Kung makita mo si Juan, sabihin mo sa kanya na hinahanap ko siya.",52.39,0.7559
+baseline,en-vir,S1439,The new bridge helps farmers bring their vegetables to town.,Nakatabang an bagong tulay sa mga parauma tanganing madara an saindang mga gulay sa banwaan.,Tinutulungan ng bagong tulay ang mga magsasaka na dalhin ang kanilang mga gulay sa bayan.,40.66,0.8054
+baseline,en-vir,S1440,"Because he had no umbrella, he got wet on his way home.",Nalabo siya pagparibod tah dai siya dara na payong.,"Dahil wala siyang umbrella, nabusog siya habang umuwi.",16.4,0.485
+baseline,en-vir,S1444,We planted coconut trees along the road for more shade.,Nagtanom kami nin mga niyog sa gilid kan tinampo tanganing magkaigwa nin mas dakol na lindong.,Nagtanim kami ng mga puno ng coconut sa gilid ng daan para magkaroon ng mas maraming anino.,31.64,0.6035
+baseline,en-vir,S1451,"The firefighters came quickly, so nobody was hurt in the fire.",Kapinaspas mag abot ning bumbero kaya dai man ning nakulgan kang igwang sulo.,"Mabilis na dumating ang mga bombero, kaya walang nasugatan sa sunog.",22.1,0.6924
+baseline,en-vir,S1461,The fiesta was lively because many people came home from abroad.,Ang fiesta ay buhay na buhay ta dakol na tawo ang nagparibod haring ibang bansa.,Ang fiesta ay buhay dahil maraming tao ang nag-uwi mula sa ibang bansa.,47.02,0.5593
+baseline,en-vir,S1465,The farmers are worried because it has not rained for months.,Ang mga gaani ay nagamo ta dai pa nag ulan ulan ngonyan na bulan.,Nag-aalala ang mga magsasaka dahil ilang buwan na walang ulan.,24.8,0.6372
+baseline,en-vir,S1482,"The new teacher is patient, so all the students like her.","Ang maestra ay mapasensiya, kaya gusto siya ning gabos na estudyante.","Ang bagong guro ay matiis, kaya gusto siya ng lahat ng mga mag-aaral.",36.37,0.6401
+baseline,en-vir,S1494,"After many years abroad, my uncle finally came home for good.","Pagkatapos nin dakol na taon sa abroad, nagparibod na man sa wakas an sakuyang tiyo para mag istar na digdi.","Pagkatapos ng maraming taon sa ibang bansa, sa wakas ay umuwi na sa bahay ang aking amang.",32.23,0.571
+baseline,vir-en,S0006,Mayad na banggi saindo gabos.,"Good evening, everyone.",There's a promise against you below.,11.09,0.3538
+baseline,vir-en,S0010,Maugma akong mamidbidan taka.,Nice to meet you.,I'll meet you tomorrow.,41.73,0.6523
+baseline,vir-en,S0017,Mabalos ning grabi.,Thank you very much.,It's going to be tough.,8.24,0.3699
+baseline,vir-en,S0026,Taga Pandan ako.,I am from Pandan.,I'm from Pandan.,77.06,0.638
+baseline,vir-en,S0037,Estudyante ako ning kolehiyo sa Virac.,I am a college student in Virac.,I am a student at this college in Virac.,66.6,0.764
+baseline,vir-en,S0059,"Namidbidan mo na su agom ko, juan?","Have you already met my husband, Juan?","Have you seen my grandfather, John?",29.29,0.5553
+baseline,vir-en,S0061,Pila ang tugang mo?,How many brothers and sisters do you have?,How much do you owe?,20.17,0.6448
+baseline,vir-en,S0063,Maligayang pasko saimo buda saindong pamilya!,Merry Christmas to you and your whole family!,Merry Christmas to you young family!,63.66,0.5699
+baseline,vir-en,S0066,"Marhay na aldaw sa saindong gabos, Ako si Ana, bag'o nindo na guro.","Good morning, everyone, I am Ana, your new teacher.","There was a day in the poison ivy, I'm Ana, a new teacher.",34.42,0.478
+baseline,vir-en,S0071,Paki surat na sana su number mo para maapudan taka.,Please write down your number so I can call you.,I wish I had written your number to apologize.,31.17,0.4263
+baseline,vir-en,S0078,Bagi ka nang nakababatang tugang ko.,You are like a younger brother to me.,You were my childhood sweetheart.,16.64,0.5249
+baseline,vir-en,S0079,"Mayad na hapon, yahanap ko tabi si Kapitan.","Good afternoon, I am looking for the barangay captain.","One afternoon, I'll find the Captain next door.",32.32,0.5218
+baseline,vir-en,S0090,"Aw ta mag dai, iyo makatuwang ako.","Of course, I can help.","Come on, you can make me laugh.",15.6,0.616
+baseline,vir-en,S0096,Nanlalaba baga ako ning mga bado.,I am washing the clothes.,I felt like I was wearing these clothes.,46.88,0.467
+baseline,vir-en,S0108,"Darian mo na, huri na kita.","Hurry up, we are late.","Come on, I'm going to kill you.",7.89,0.4497
+baseline,vir-en,S0116,Apudon mo si Anna ta makaon na.,Call Ana for dinner.,Why don't you take Anna and let's get something to eat?,8.4,0.4959
+baseline,vir-en,S0137,"Dai na nin load an phone ko, pwede makisubri nin saimo?","My phone has no more load, can I borrow yours?","If my phone is loaded, can we cover it for you?",26.85,0.4975
+baseline,vir-en,S0148,Nagparatahol su ayam kang kataning mi bilog na banggi.,Our neighbor's dog kept barking the whole night.,You're playing chicken as if we're a circle.,11.09,0.3883
+baseline,vir-en,S0149,Mahallat ako saimo sa inutan nin simbahan.,I will wait for you in front of the church.,I'll meet you at this church.,23.38,0.4912
+baseline,vir-en,S0151,Ngata ta dai mo sinimbag su text message ko?,Why did you not answer my text message?,Why didn't you answer my text message?,72.62,0.5088
+baseline,vir-en,S0156,Mara sabay ta magsiba abab-aban sa kantin.,Let us eat together at the canteen later.,It's like we're having fun together in the cafeteria.,28.87,0.4213
+baseline,vir-en,S0166,Pwedeng pakibantayan muna ang tindahan mi saglit?,Can you watch our store for a while?,Can we watch our store for a moment?,61.24,0.4753
+baseline,vir-en,S0167,Ma text na sana ako saimo pag nakasampot na ako sa hallong.,I will text you when I get home.,I wish I could text you when I'm done in the hallway.,45.44,0.6214
+baseline,vir-en,S0172,Balita ko igwang pa bayle aban aban na banggi.,I heard that there will be a dance tonight.,I've been told that I'm going to have to pay a fine.,17.96,0.2297
+baseline,vir-en,S0174,Amayan mo dapat ang katulog mo ta baging pagall ka.,You should sleep early because you look tired.,You should get some sleep or you'll grow old.,31.58,0.4267
+baseline,vir-en,S0175,Mapunta ako sa paguntingan ta mapagunting lamang.,I am going to the barber to get a haircut.,I'm going to go to the shelter just a little bit.,34.72,0.4103
+baseline,vir-en,S0185,Kaso bagong aga pa akong hanap kaso tsinelas ko.,I have been looking for my slippers all morning.,I've been looking for a case I've been picking up all morning.,55.72,0.3388
+baseline,vir-en,S0187,"Kusog kusog kang ulan, kaya uya sana kami sa halong.","It is raining hard, so let us just stay home.","It's raining hard, so let's be salty in the mud.",47.75,0.4658
+baseline,vir-en,S0195,Namidbidan mo pa su tawong nagbuhat kaso mga bag tah sa port?,Do you remember the man who carried our bags at the port?,Have you ever seen a man who handled bags at the port?,43.65,0.4413
+baseline,vir-en,S0199,Magtipid na kita ning imo tah su fiesta sa masunod na semana na.,Let us save money because the fiesta is next week.,I'll save you a party next week.,26.77,0.6033
+baseline,vir-en,S0213,Gaprito ako ning sira.,I am frying fish.,I'm sick of this crap.,11.76,0.3815
+baseline,vir-en,S0214,Nagluto siya ning sira.,He fried fish.,He's cooking this dish.,17.69,0.589
+baseline,vir-en,S0215,Siya maluto ning sira.,She will fry fish.,He cooks this dish.,13.82,0.4355
+baseline,vir-en,S0249,Gainom ako nin kape.,I am drinking coffee.,I'm still having coffee.,45.33,0.6991
+baseline,vir-en,S0250,Nag-inom siya nin kape.,He drank coffee.,He was still drinking coffee.,44.01,0.6915
+baseline,vir-en,S0251,Mainom siya nin kape.,She will drink coffee.,She's still drinking coffee.,53.45,0.6312
+baseline,vir-en,S0264,Gatanom siya ning paloy.,He is planting rice.,He's being planted in this village.,23.78,0.3911
+baseline,vir-en,S0265,Nagtanom siya ning paroy.,She planted rice.,He planted this parrot.,38.92,0.4969
+baseline,vir-en,S0266,Matanom sinda ning paroy.,They will plant rice.,This parish grows wild.,12.93,0.4157
+baseline,vir-en,S0291,Gahiling siya ning tv.,She is watching television.,He's wanted on TV.,11.16,0.4569
+baseline,vir-en,S0292,Naghiling sinda ning tv.,They watched television.,This TV asked for it.,11.41,0.3812
+baseline,vir-en,S0293,Mahiling ako ning tv.,I will watch television.,I want this TV.,13.7,0.5838
+baseline,vir-en,S0300,Gatabo siya ning tubig.,He is fetching water.,This water is rising.,27.4,0.3866
+baseline,vir-en,S0301,Gatabo siya ning tubig.,She fetched water.,This water is rising.,20.02,0.3866
+baseline,vir-en,S0302,Matabo sinda ning tubig.,They will fetch water.,This water will flourish.,31.38,0.3796
+baseline,vir-en,S0315,Nagibo siya nin listahan.,She is making a list.,He made a list.,33.43,0.4938
+baseline,vir-en,S0316,Naggibo sinda nin listahan.,They made a list.,The list is still going on.,19.09,0.3039
+baseline,vir-en,S0317,Magibo ako nin listahan.,I will make a list.,I'm still making a list.,49.27,0.5323
+baseline,vir-en,S0318,Gatimpla sinda nin tsaa.,They are making tea.,We brew tea.,20.43,0.3851
+baseline,vir-en,S0319,Nagtimpla ako nin tsaa.,I made tea.,I'm still drinking tea.,26.11,0.6029
+baseline,vir-en,S0320,Matimpla siya nin tsaa.,He will make tea.,She's still drinking tea.,23.6,0.4108
+baseline,vir-en,S0351,Ini si mama ko.,This is my mother.,This is my mother.,100.0,0.6912
+baseline,vir-en,S0355,Nguhod ko syang lalaking tugang.,He is my younger brother.,I bowed down to the man standing there.,15.8,0.5131
+baseline,vir-en,S0357,Asain si papa mo?,Where is your father?,Where's your dad?,30.14,0.7451
+baseline,vir-en,S0360,Strikto ang magulang ko.,My parents are strict.,My parents were strict.,73.66,0.8085
+baseline,vir-en,S0364,Nag agom ka na?,Are you married?,Have you been to bed yet?,18.48,0.3009
+baseline,vir-en,S0369,Ninong ko si Juan.,Juan is my godfather.,I called John.,8.56,0.5457
+baseline,vir-en,S0400,Ang barkada ko bisto ko na an puon araki pa kami.,My best friend and I have known each other since childhood.,My roommate was my best friend when we were growing up.,25.69,0.4683
+baseline,vir-en,S0405,Su mama ko ang nagtutulo sako mag tahi.,My mother taught me how to sew.,My mother was the one who threw the bags.,31.5,0.4378
+baseline,vir-en,S0407,Su tugang kong babayi an pinaka matua samuya.,My sister is the eldest among us.,As long as I'm a woman the most honest samuya.,17.4,0.424
+baseline,vir-en,S0417,Kapandok ning ama mo su tugang mo na lalaki.,Your brother looks just like your father.,Your father is very close to your husband.,32.22,0.3994
+baseline,vir-en,S0422,"Su ama ko nagtrabaho sa abroad, kaya su ina ko pinadakura ako ning solo sana.","My father worked abroad, so my mother raised us alone.","My father worked abroad, so my mother encouraged me to go solo.",69.19,0.708
+baseline,vir-en,S0437,Nagparibod su ama ninda hari ning manila na may regalo para sa gabos.,Their father came home from Manila with gifts for everyone.,The king of Manila's grandfather brought a gift for the goose.,23.29,0.4146
+baseline,vir-en,S0439,Su agom ko ang gabantay sa mga aki habang gatinda ako ning sila sa saod.,My husband watches the children while I sell fish at the market.,I'm going to have to go to my grandmother's house while she sells them in the yard.,21.54,0.2867
+baseline,vir-en,S0442,"Ga gurang na ang mga magurang ko, kaya i alagaan ko sinda.","My parents are getting old, so I will take care of them.","My older ones are old, so I'll take care of the breasts.",47.88,0.5362
+baseline,vir-en,S0458,Kusugan mo pagbasahi.,Read the book aloud.,Try to read.,10.93,0.5251
+baseline,vir-en,S0461,Ang paborito ko na Asignatura ay Ingles.,English is my favorite subject.,My favorite Asignatura is English.,43.86,0.7373
+baseline,vir-en,S0474,Sarado su library.,The library is closed.,The library is closed.,100.0,0.8462
+baseline,vir-en,S0480,Kaginabat ning bag ko.,My bag is too heavy.,This bag is familiar to me.,25.51,0.5291
+baseline,vir-en,S0481,Naka perfect score si Ana.,Ana got perfect scores.,Ana scored perfectly.,38.95,0.6526
+baseline,vir-en,S0482,Malibok su mga studyante.,The students are noisy.,The students are confused.,66.14,0.6321
+baseline,vir-en,S0483,Linya kamo sa luwas mga aki.,"Line up outside, children.",You're on the safe lines.,12.75,0.3987
+baseline,vir-en,S0485,Late permi si Juan.,Juan is always late.,John was late.,31.01,0.5309
+baseline,vir-en,S0499,Nag praktis kami ning sayaw para sa programa sa eskwelahan.,We practiced our dance for the school program.,We practiced this dance for the school program.,83.65,0.7942
+baseline,vir-en,S0502,Gusto ko maging maestra pag abot ning panahon.,I want to become a teacher someday.,I want to be a teacher by this time.,52.9,0.7642
+baseline,vir-en,S0507,Dae tabi mag dalagan sa laog kan klase.,Please do not run inside the classroom.,Let's run to the bottom of the classroom.,40.42,0.4132
+baseline,vir-en,S0523,Sa canteen gatinda ning maluto buda ulam.,The school canteen sells rice and viand.,In the canteen they buy this cooked breakfast dish.,21.36,0.4785
+baseline,vir-en,S0527,Matula si Pedro sa programa.,Pedro will recite a poem during the program.,Peter will attend the program.,36.59,0.6073
+baseline,vir-en,S0530,Ga adal kami painano igamit ang kompyuter.,We are learning how to use the computer.,Let's learn how to use the computer.,66.76,0.6479
+baseline,vir-en,S0549,Dai ka magsayang ning pagkaon.,Do not waste food.,Don't waste this food.,47.56,0.5371
+baseline,vir-en,S0554,Maghugas ka muna nin kamot.,Wash your hands first.,Wash your hands first.,100.0,0.729
+baseline,vir-en,S0563,Naubos na so asukar.,We ran out of sugar.,The sugar ran out.,44.69,0.6085
+baseline,vir-en,S0566,Ga kalat so mga dokumento.,The flies are everywhere.,Documents are not targets.,13.16,0.5575
+baseline,vir-en,S0573,Limpyahan mo na so salog.,"Mop the floor, please.",Clean the floor.,40.47,0.4727
+baseline,vir-en,S0578,Bakal ka ning sugok.,Buy some eggs.,You're going to get hit.,10.27,0.4078
+baseline,vir-en,S0579,Dai na kami nin sobrang maluto.,We have no more rice.,We're already too cooked.,12.02,0.4569
+baseline,vir-en,S0590,Luto na su maluto?,Is the rice cooked?,Are you ready to cook?,15.13,0.4694
+baseline,vir-en,S0593,Magbakal ka ning duwang kilo na bagas sa tindahan.,Please buy two kilos of rice at the store.,Get two kilos of oats at the store.,56.44,0.4487
+baseline,vir-en,S0609,Gagamit kami ning kahoy pag nauubusan kmi ning gasul.,We use firewood when we run out of gas.,We use this wood to cut the gaskets.,23.36,0.4012
+baseline,vir-en,S0618,Ang mga kino tiga kalaon ang paloy sa sako.,The rats are eating the rice in the sack.,The knuckles are then wrapped in a bag.,20.64,0.454
+baseline,vir-en,S0620,Paki palitan ang tubig sa pitsel.,Please change the water in the drinking jar.,Replace the water in the pitcher.,42.37,0.5447
+baseline,vir-en,S0635,Nag bakal ako ning mga sariwa na an-it sa maninila.,I bought fresh crabs from the fisherman.,I ironed these fresh skins on the hunter.,21.14,0.3511
+baseline,vir-en,S0640,Kasinaday ning kahangan para sa bagas na uni.,The pot is too small for all this rice.,This is typical for the wild boar.,20.69,0.3259
+baseline,vir-en,S0641,Gapatubo kami nin kamatis buda talong sa rikod namo.,We grow tomatoes and eggplants in our backyard.,We still grow tomatoes on our backs.,42.79,0.5016
+baseline,vir-en,S0646,Nakalaog nanaman ang mga tanga sa asukar.,The ants got into the sugar again.,The beetles are sown in sugar.,19.88,0.3684
+baseline,vir-en,S0654,Diretso sana tabi.,Go straight ahead.,It's right next to me.,15.6,0.4365
+baseline,vir-en,S0655,"Uya na ako, tunong na tabi.","Stop here, please.","I'm salty, on the right side.",15.34,0.439
+baseline,vir-en,S0673,Nalaog kita.,We are lost.,We won.,13.56,0.4158
+baseline,vir-en,S0687,Igwa na tabi nin gatukaw uya?,Is this seat taken?,Do you want to stir salt next to it?,11.0,0.268
+baseline,vir-en,S0691,Halawig an biyahe.,The trip was long.,It's been a long journey.,17.72,0.6432
+baseline,vir-en,S0693,Patanogon an sungay.,Honk the horn.,The horn will be blown.,32.3,0.5305
+baseline,vir-en,S0706,Kaso hapon nagguho so lupa sa tinampo kaso hapon.,There was a landslide on the road yesterday.,In the afternoon the ground collapsed in the afternoon.,17.4,0.3603
+baseline,vir-en,S0707,Su halong na kolor blue na halani sa tulay ang samong halong.,Our house is the blue one near the bridge.,It's a blue-colored bowl that comes close to the bridge.,30.77,0.3629
+baseline,vir-en,S0711,Nalibong ako pag gasakay nin barko.,I get seasick whenever I ride a boat.,I was intrigued when she sailed.,15.48,0.4722
+baseline,vir-en,S0730,Apat sanang pasahero ang kayang isakay ning tricycle.,The tricycle can carry only four passengers.,Four passengers could ride this tricycle.,41.39,0.651
+baseline,vir-en,S0734,Dapat maghari kitang amay nganing dae kita mamurhi.,We should leave early to avoid the traffic.,You must be a father to me and I must be a father to you.,13.91,0.4118
+baseline,vir-en,S0739,Nauyag su tulay ning bagyo.,The bridge was damaged by the typhoon.,The bridge was blown up by the storm.,47.7,0.5428
+baseline,vir-en,S0741,Kaipo nita i turak su motor sa tukadon.,We had to push the motorcycle up the hill.,I wanted to hit the motor at the end.,25.65,0.3709
+baseline,vir-en,S0743,Ma text ako saimo pag abot ko ning terminal.,I will text you when I arrive at the terminal.,I'll text you when I get to this terminal.,54.71,0.8182
+baseline,vir-en,S0748,Ma ulan yan.,It is going to rain.,It was raining.,22.42,0.6932
+baseline,vir-en,S0756,Kalmado ang dagat.,The sea is calm.,The sea is calm.,100.0,0.8272
+baseline,vir-en,S0758,Ang sapa gaapaw.,The river is overflowing.,The stream is flooded.,19.46,0.6041
+baseline,vir-en,S0762,Napaka maaringahot.,It is very humid.,It's very hurtful.,36.22,0.4202
+baseline,vir-en,S0764,Nahiling mo su kidlat?,Did you see the lightning?,Did you ask for the lightning?,69.37,0.6224
+baseline,vir-en,S0779,Abot tuhod mi su baha.,The flood reached our knees.,We didn't get down on our knees in the flood.,42.94,0.5593
+baseline,vir-en,S0796,Su barangay mi ga limpya sa baybayon kada bulan.,Our barangay cleans the beach every month.,Our boat washes up on the beach every month.,57.94,0.6012
+baseline,vir-en,S0797,Ang mga palayan baha ta sa makusog na ulan.,The rice fields were flooded after the heavy rain.,Let's leave the floods in heavy rain.,34.41,0.5026
+baseline,vir-en,S0802,And dagat ngunyan makusog.,The sea is too rough for swimming today.,And the sea is so strong.,23.29,0.5211
+baseline,vir-en,S0809,Dakol nin lamok pag ga ulanon.,There are many mosquitoes during the rainy season.,There are still mosquitoes in the rain.,44.29,0.5698
+baseline,vir-en,S0811,Yung mga aki nagkalawat sa uran ngunyan na hapon.,The children played in the rain this afternoon.,Those chickens are spending the afternoon in the rain.,44.96,0.3275
+baseline,vir-en,S0818,Ang makusog na hangin tinumba so poste.,Strong winds knocked down the electric posts.,The strong wind knocked down the pole.,51.42,0.6234
+baseline,vir-en,S0828,Piggakod ni Pedro ang sainyang bangka tanganing dai madala ning alon.,Pedro tied the boat so the waves would not take it.,Peter grabbed his own boat so that the waves could carry him.,35.88,0.4667
+baseline,vir-en,S0834,Kalinturado ako.,I have a fever.,I'm out of line.,6.6,0.4475
+baseline,vir-en,S0837,Mag apod ka nin doktor!,Call a doctor!,Get away from the doctor!,40.08,0.501
+baseline,vir-en,S0841,Saen an ospital?,Where is the hospital?,Where's the hospital?,72.61,0.7703
+baseline,vir-en,S0847,Marinas na ba an pagmati mo?,Are you feeling better?,Are you feeling marinas?,61.7,0.3614
+baseline,vir-en,S0848,Marinas rinas naman an pagmati ko.,I feel much better now.,I could not help but wonder.,15.5,0.3165
+baseline,vir-en,S0859,Di ako naka hangos.,I cannot breathe well.,I'm not in a hurry.,10.86,0.5995
+baseline,vir-en,S0866,Nakagat siya ning ayam.,He was bitten by a dog.,He was bitten by this chicken.,62.44,0.595
+baseline,vir-en,S0872,Na tusok ako ning bubuyog.,I was stung by a bee.,That I'd get into this mess.,9.77,0.3224
+baseline,vir-en,S0897,Naghali gabos ning gusali kang nag tanog ang fire alarm.,Everyone left the building when the fire alarm rang.,In the middle of this building you sounded the fire alarm.,42.78,0.4868
+baseline,vir-en,S0900,Ang papa ko nag tungka na magsigarilyo tah dahil sainya baga.,My father stopped smoking because of his lungs.,My father was forced to smoke because of his fever.,47.59,0.4679
+baseline,vir-en,S0910,Nabakunahan ako sa health center kagahapon.,I was vaccinated at the health center yesterday.,I was vaccinated at the health center yesterday.,100.0,0.7331
+baseline,vir-en,S0912,Kanghan mo ning labong bimpo ang sainyang payo para mabawasan kalintura nya.,Put a wet towel on his forehead for the fever.,Try to use her advice to ease her anxiety.,13.27,0.3035
+baseline,vir-en,S0920,Pig-kagat ning halas su barkada ko sa bukid.,My friend was bitten by a snake in the field.,This snake bit my companion in the field.,38.67,0.7239
+baseline,vir-en,S0921,Barato ang bulong sa halani sa saod.,The pharmacy near the market sells cheap medicine.,The leaves are rough near the edge.,24.0,0.3302
+baseline,vir-en,S0930,Maayad ka na sa sunod na aldaw.,Your wound will heal in a few days.,You'll be fine the next day.,13.23,0.5974
+baseline,vir-en,S0933,Karpentero sya.,He is a carpenter.,He was a carpenter.,74.54,0.8176
+baseline,vir-en,S0943,Ung sakit kaso trabaho.,The work is hard.,It's a sick case of work.,17.59,0.4606
+baseline,vir-en,S0944,Ga-tinda syang sila.,She sells fish.,They're a market.,7.87,0.3669
+baseline,vir-en,S0945,Tricycle driver sya.,He is a tricycle driver.,It was a tricycle driver.,77.15,0.6439
+baseline,vir-en,S0948,Tapos na ako ning gibuhon ko.,I finished my work.,I'm done with this.,12.71,0.4761
+baseline,vir-en,S0958,Ga raket ako.,I work part-time.,I'm not a rocket.,12.36,0.6412
+baseline,vir-en,S0960,Gagunting siya ning buhok.,She cuts hair.,He's got a haircut.,22.79,0.5076
+baseline,vir-en,S0962,Mananahi si Rosa.,Rosa is a dressmaker.,Rosa is going to die.,28.79,0.3784
+baseline,vir-en,S0966,Tapos na trabaho ko ngunyan na aldaw.,Work is finished for today.,I'm done with my work that day.,14.6,0.5703
+baseline,vir-en,S1004,Siya ang gaalaga ning mga aki kang ibang tawo bilang hanapbuhay.,She takes care of other people's children for a living.,He takes care of these other people's children for a living.,87.41,0.5828
+baseline,vir-en,S1006,Puno ning mga tawo ang opisina kang gobyerno ngunyan na aydaw.,The government office is full of people today.,Your government office is full of these people.,68.77,0.4538
+baseline,vir-en,S1017,Tinapos kaso mga mason Yung pader bago pa mag-ulan.,The masons finished the wall before it rained.,The mason case is over before it rains.,41.94,0.4749
+baseline,vir-en,S1020,Tiga ipon niya Yung diit na parte ning sahod niya bulan bulan.,She saves part of her salary every month.,He collects the smallest portion of his monthly salary.,25.26,0.5077
+baseline,vir-en,S1026,Pedeng tuwangan mo ako pagbitbit kaini?,Can you help me carry this?,Can you help me hang this?,65.44,0.4358
+baseline,vir-en,S1031,Atig pila ini?,How much is this?,How much is this?,100.0,0.5606
+baseline,vir-en,S1035,Pedeng utrohon mo ito?,Can you repeat that?,What sword would you replace it with?,26.83,0.4613
+baseline,vir-en,S1040,Paabot daw ning asin.,Please pass the salt.,It looks like it's coming with salt.,21.39,0.4552
+baseline,vir-en,S1041,Sain ang cr?,Where is the comfort room?,Where's the cr?,25.69,0.7648
+baseline,vir-en,S1050,Ipalsok mo po ang electric fan.,Please turn on the fan.,Put the electric fan in.,21.59,0.5775
+baseline,vir-en,S1054,Pwede mag hapot?,May I ask a question?,Can I have a drink?,13.03,0.3745
+baseline,vir-en,S1059,Pwede mag subri ning imo?,Can you lend me money?,Can you repeat this?,27.61,0.6934
+baseline,vir-en,S1060,Mag halat ka sa luwas sako.,Please wait for me outside.,Spread out into the safe bag.,12.92,0.4594
+baseline,vir-en,S1077,Pakitalam sa ama mo na yahanap ko siya.,Please tell your father that I am looking for him.,Tell your father I'll find him.,35.38,0.6907
+baseline,vir-en,S1078,Ano oras mahari su huling bangka pa Tabaco?,What time does the last boat leave for Tabaco?,When will the last Tabaco ship sail?,27.12,0.5053
+baseline,vir-en,S1081,Pwede ko masubri su bike mo pilang oras sana?,May I borrow your bicycle for a few hours?,Can I cover your bike for a few hours?,52.51,0.6098
+baseline,vir-en,S1085,Pwede dai mo muna ini italam sa iba?,Please do not tell anyone about this yet.,Can you tell others about this first?,31.44,0.4846
+baseline,vir-en,S1105,Sa hiling mo maulan ngunyan na udto?,Do you think it will rain this afternoon?,To ask for rain at noon?,16.67,0.511
+baseline,vir-en,S1113,"Ana, pwde mo tabi akong tuwangan pag tupi kang mga bado?","Ana, can you help me fold these clothes?","Ana, can you help me with your clothes?",66.57,0.4469
+baseline,vir-en,S1118,Pano mo naisihan na uya ako?,How did you know that I was here?,How did you think I was salty?,43.16,0.6472
+baseline,vir-en,S1154,Yapatawad taka na.,I forgive you.,I'm sorry about that.,11.67,0.588
+baseline,vir-en,S1155,Mabalos sa tuwang mo.,Thank you for your help.,Reward on your right hand.,17.5,0.3445
+baseline,vir-en,S1156,Excited ako para sa aga.,I am excited for tomorrow.,I'm excited for the morning.,48.84,0.7896
+baseline,vir-en,S1157,Dai mo ako alalahanon.,Do not worry about me.,Please sing me a song.,9.8,0.4396
+baseline,vir-en,S1161,Kaniribok ninda.,They are very noisy.,They were confused.,19.79,0.5866
+baseline,vir-en,S1162,Kaginayon kaito!,That is beautiful!,This is consistent!,14.84,0.4415
+baseline,vir-en,S1172,Mapasalamat ako marhay.,I am so grateful.,I would be grateful.,52.0,0.4798
+baseline,vir-en,S1176,Katinakot ko kasu nakaaging bagyo.,I was so scared during the typhoon last year.,I was terrified of a storm.,16.33,0.532
+baseline,vir-en,S1181,Proud kami ning grabi kang nakapasa siya sa board exam.,We were very proud when she passed the board exam.,We're very proud of you for passing the board exam.,52.75,0.5778
+baseline,vir-en,S1184,Nanubod ako na an paghihigos pirming may bunga.,I believe that hard work always pays off.,I've found that spraying always bears fruit.,24.25,0.5273
+baseline,vir-en,S1195,Nauugma ako ta nahiling ko na gailibahan ang salong pamilya.,It makes me happy to see my family together.,"The day before, I asked for family room care.",16.65,0.4087
+baseline,vir-en,S1210,Nauugma so mga aki kang nagpoon mag-ulan.,The children were happy when it started to rain.,Yesterday your grandchildren started raining.,29.4,0.5083
+baseline,vir-en,S1216,"Ngalo ako, pero maugma ako sa satuyang trabaho.","I am tired, but I am happy with our work.","I'm sorry, but I'm going to be at work early.",20.55,0.4327
+baseline,vir-en,S1221,Nakatakot pag na ka tangog ako ning ibang tanog.,They were scared when they heard the strange noise.,I'm scared when I'm hit by another snake.,26.71,0.3473
+baseline,vir-en,S1227,Mapunta kita sa simbahan.,Let us go to church.,I'll take you to church.,47.82,0.7231
+baseline,vir-en,S1228,Ang simba ma simula sa ala sais.,The mass starts at six.,The week will begin in the grass.,13.87,0.4309
+baseline,vir-en,S1229,Ang band ga kawat.,The band is playing.,The band isn't going anywhere.,45.87,0.4007
+baseline,vir-en,S1236,Maligayang pasko lola!,"Merry Christmas, Lola!",Merry Christmas to you Grandma!,57.98,0.6351
+baseline,vir-en,S1240,Ma punta kita sa sementeryo.,We will visit the cemetery.,I'll lead you to the cemetery.,47.37,0.7354
+baseline,vir-en,S1241,Ang chapel luma na.,The chapel is very old.,The chapel is old.,66.09,0.7671
+baseline,vir-en,S1249,Ngonyan na banggi ang lamay.,The wake is tonight.,So the old man refused.,9.63,0.5625
+baseline,vir-en,S1261,Magdala ka nin burak sa kamposanto.,Bring flowers to the cemetery.,You're going to have to bring some more toast to the campsite.,26.7,0.2798
+baseline,vir-en,S1264,Nagtatao kami nin pagkaon sa gabos.,We share food with everyone.,We still believe in grapefruit food.,22.71,0.5147
+baseline,vir-en,S1271,Gabisita kami sa puntod nin samong pamilya kung aldaw nin mga gadan.,We visit the graves of our relatives on All Saints' Day.,We visited our family's home on the day of the wedding.,23.46,0.3999
+baseline,vir-en,S1299,Nag sayaw ning folk dance ang mga aki sa programa.,The young people perform a folk dance during the program.,The grandchildren of the program were dancing this folk dance.,40.55,0.5602
+baseline,vir-en,S1311,Puno nin mga tindahan nin mga pagkaon ang plaza ngunyan na banggi.,The town plaza is full of food stalls tonight.,The plaza is now full of grocery stores.,34.4,0.5594
+baseline,vir-en,S1315,Magkakaigwa nin eleksyon sa maabot na bullan an barangay.,The barangay will hold an election next month.,Elections will be held on the boat reaching the summit.,24.95,0.4355
+baseline,vir-en,S1319,Iba an samong diyalekto na tigatallam kaysa sa Naga.,Our dialect is different from the one spoken in Naga.,A different dialect is spoken than a Dragon.,41.54,0.3711
+baseline,vir-en,S1324,Dai siya makapunta ngunyan na aldaw.,He cannot come today.,He can't go that day.,26.62,0.4806
+baseline,vir-en,S1327,Igwa ako nin duwang ayam.,I have two dogs.,Give me two chickens.,20.26,0.5874
+baseline,vir-en,S1341,Sakuya ini.,It is mine.,It's a long shot.,10.64,0.4245
+baseline,vir-en,S1342,Sainda an.,That is theirs.,They are.,11.83,0.452
+baseline,vir-en,S1349,Mayabos akong mahullog.,I almost fell.,I'm too busy.,9.48,0.3513
+baseline,vir-en,S1375,Nagparahalat ako uya ning sarong oras.,I have been waiting here for one hour.,I'm spreading salt at this hour.,17.35,0.4915
+baseline,vir-en,S1378,I apudan taka pag naka abot ako ning halong.,I will call you as soon as I get home.,I'll burn you when I get to this hole.,20.32,0.4665
+baseline,vir-en,S1385,"Kung mas pirmi ka ga ensayo, mas lalo ka nagiging marhay.","The more you practice, the better you become.","The more frequent you rehearse, the more likely you are to become lazy.",37.63,0.495
+baseline,vir-en,S1390,Pigtalman niya ako na mapunta siya saaga.,She told me that she would come tomorrow.,He told me that he would leave early.,42.61,0.5938
+baseline,vir-en,S1399,Dai ako nagpunta ta may hilang ako.,I did not go because I was sick.,I'm on my way. I'm missing something.,11.04,0.5678
+baseline,vir-en,S1401,"Maski gaulan, nagkawat pa rin sila sa luwas.","Although it was raining, they still played outside.","Heavy rain, they still stole from the safe.",29.55,0.6105
+baseline,vir-en,S1403,Kasing halangkaw ni carlo ang ama niya.,Carlo is as tall as his father.,Carlo had always ignored his father.,44.66,0.4273
+baseline,vir-en,S1410,Sayang akong agap mag mata.,I am used to waking up early.,I'm sorry to see you.,10.8,0.4651
+baseline,vir-en,S1412,Sa halabang dalan kami nag agi ta binaha yu kalsada.,"Because the road was flooded, we walked the long way.","In the middle of the road, our brothers and sisters took the road.",21.61,0.431
+baseline,vir-en,S1419,"Gusto ning tugang ko na mag adal sa manila, pero dai nagtugot ang magulang mi.","My brother wants to study in Manila, but our parents disagree.","I wanted to go to school in Manila, but my parents did not let me.",40.99,0.5916
+baseline,vir-en,S1421,"Sabi ning doctor, kaipuhan ni Lolo ning pahingalo tas iwasan ang asin.",The doctor said my grandfather needs to rest and avoid salt.,"According to the doctor, Grandfather suggested that this be done to avoid salt.",43.24,0.4288
+baseline,vir-en,S1425,"Sa sobrang excited ning mga bata, nagmata pati silang agap.",The children were so excited that they woke up early.,"Overwhelmed with excitement, the children woke up early in the morning.",46.68,0.5754
+baseline,vir-en,S1435,"Pag nahiling mo si Juan, italam mo na yahanap ko siya.","If you see Juan, tell him that I am looking for him.","When you ask John, you know I'll be looking for him.",37.6,0.6806
+baseline,vir-en,S1439,Nakatabang an bagong tulay sa mga parauma tanganing madara an saindang mga gulay sa banwaan.,The new bridge helps farmers bring their vegetables to town.,The new bridge enables farmers to bring poisonous vegetables to the grassland.,56.22,0.5864
+baseline,vir-en,S1440,Nalabo siya pagparibod tah dai siya dara na payong.,"Because he had no umbrella, he got wet on his way home.",He was tired of shooting when he brought an umbrella.,22.36,0.3929
+baseline,vir-en,S1444,Nagtanom kami nin mga niyog sa gilid kan tinampo tanganing magkaigwa nin mas dakol na lindong.,We planted coconut trees along the road for more shade.,We planted chickens on the edge of the pond hoping they would grow larger shrimp.,29.6,0.3994
+baseline,vir-en,S1451,Kapinaspas mag abot ning bumbero kaya dai man ning nakulgan kang igwang sulo.,"The firefighters came quickly, so nobody was hurt in the fire.","It's as fast as a bumber, so you can't put a candle in it.",13.66,0.3652
+baseline,vir-en,S1461,Ang fiesta ay buhay na buhay ta dakol na tawo ang nagparibod haring ibang bansa.,The fiesta was lively because many people came home from abroad.,The feast is a lifetime in which a great man travels around a foreign country.,15.44,0.4219
+baseline,vir-en,S1465,Ang mga gaani ay nagamo ta dai pa nag ulan ulan ngonyan na bulan.,The farmers are worried because it has not rained for months.,"The harvests have made it rain, rain, and even moonshine.",17.89,0.3466
+baseline,vir-en,S1482,"Ang maestra ay mapasensiya, kaya gusto siya ning gabos na estudyante.","The new teacher is patient, so all the students like her.","The teacher felt sorry, so she wanted this poor student.",31.39,0.5388
+baseline,vir-en,S1494,"Pagkatapos nin dakol na taon sa abroad, nagparibod na man sa wakas an sakuyang tiyo para mag istar na digdi.","After many years abroad, my uncle finally came home for good.","After many years abroad, my uncle finally made his way around the country to write poetry.",63.62,0.4673
+baseline,en-pan,S0006,"Good evening, everyone.","Madyag na gabi, sa gabos.","Maupay nga gab-i, ngatanan.",19.17,0.76
+baseline,en-pan,S0010,Nice to meet you.,Madyag ta nabisto taka.,Nalipay ako ha pagkilala ha imo.,11.16,0.5916
+baseline,en-pan,S0017,Thank you very much.,Salamat ning grabi.,Damo nga salamat.,24.72,0.4885
+baseline,en-pan,S0026,I am from Pandan.,Taga pandan ako.,Tikang ako ha Pandan.,30.46,0.7086
+baseline,en-pan,S0037,I am a college student in Virac.,Estudyante ako sa Virac.,Usa ako nga estudyante ha kolehiyo ha Virac.,50.65,0.7791
+baseline,en-pan,S0059,"Have you already met my husband, Juan?",Nabisto mo na ba yung akong asawa na si juan?,"Nahibaroan mo na ba an akon bana, Juan?",27.72,0.6517
+baseline,en-pan,S0061,How many brothers and sisters do you have?,Pila kamong magpurugto?,Pira an imo kabugtoan nga kalalaken-an?,19.62,0.6757
+baseline,en-pan,S0063,Merry Christmas to you and your whole family!,Maugmang Pasko sa imo buda sa bilog mong pamilya!,Malipayon nga Pasko ha imo ngan ha imo bug-os nga pamilya!,35.74,0.8437
+baseline,en-pan,S0066,"Good morning, everyone, I am Ana, your new teacher.","Madyag na aga sa inyo gabos, Ako si Ana ang bago ninyong maestra.","Maupay nga aga, hi Ana ako, an iyo bag-o nga magturutdo.",20.33,0.7285
+baseline,en-pan,S0071,Please write down your number so I can call you.,Pakisurat yung numero mo tanganing maburaan taka.,Palihog isurat an imo numero basi makatawag ako ha imo.,25.62,0.6894
+baseline,en-pan,S0078,You are like a younger brother to me.,Ikaw yung pinakabunsong pugtong laraki sa ako.,Para ha akon sugad ka hin batan-on nga bugto.,18.62,0.7017
+baseline,en-pan,S0079,"Good afternoon, I am looking for the barangay captain.","Madyag na hapon, Igahanap ko yung kapitan ning barangay.","Maupay nga gab-i, ginbibiling ko an barangay captain.",24.53,0.6555
+baseline,en-pan,S0090,"Of course, I can help.","Siyempre, pwede akong magtabang.","Syempre, makakatulong ako.",25.9,0.5871
+baseline,en-pan,S0096,I am washing the clothes.,Naglalaba ako nin mga bado.,Ginhuhugas ko an mga bado.,39.89,0.6036
+baseline,en-pan,S0108,"Hurry up, we are late.","Darian mo, tarde na kita.","Pagdagmit, late na kami.",19.56,0.4655
+baseline,en-pan,S0116,Call Ana for dinner.,Buraan mo si Ana para sa pagkaon nin gabi.,Tawga hi Ana ha panihapon.,15.23,0.6438
+baseline,en-pan,S0137,"My phone has no more load, can I borrow yours?","Nahuman na nin load akong cellphone, Pwede ko daw subrion yung sa imong cellphone?","An akon telepono waray na karga, ¿makakahimo ba ako hin pagpautang ha imo?",14.47,0.508
+baseline,en-pan,S0148,Our neighbor's dog kept barking the whole night.,Sigeng layat nin ayam ning kataning namong baray bilog na gabi.,An iro han aton amyaw nagpadayon ha pagbangga ha bug-os nga gab-i.,15.68,0.575
+baseline,en-pan,S0149,I will wait for you in front of the church.,Huraton taka sa inotan ning simbahan.,Maghuhulat ako ha imo ha atubangan han singbahan.,21.37,0.738
+baseline,en-pan,S0151,Why did you not answer my text message?,Tayun ta mai mo sinimbag yung text message ko?,Kay ano nga waray ka bumaton ha akon text message?,30.06,0.6551
+baseline,en-pan,S0156,Let us eat together at the canteen later.,Sarabay kita magkaon sa kantina aban aban.,Magkaon kita ha kantina ha urhi.,30.61,0.4722
+baseline,en-pan,S0166,Can you watch our store for a while?,Pwede mo bang bantayan yung tinadahan namo nin madari?,Makakagbantay ka ba han amon tindahan ha gutiay nga panahon?,23.9,0.5588
+baseline,en-pan,S0167,I will text you when I get home.,Ite-text taka pag-abot ko sa baray.,Susumatan ko ikaw kon umabot ako ha balay.,17.83,0.6163
+baseline,en-pan,S0172,I heard that there will be a dance tonight.,Nadungog ko na magkaikan nin sayawan aban aban na gabi.,Hinbatian ko nga may-ada usa nga sayaw ha gab-i.,19.91,0.6418
+baseline,en-pan,S0174,You should sleep early because you look tired.,Dapat magkaturog ka nin maaga ta halata kang pagar.,Sadang ka mag- matulog sayo kay sugad ka hin kapoy.,16.9,0.4314
+baseline,en-pan,S0175,I am going to the barber to get a haircut.,Mapunta ako sa barbero para magpagunting nin buhok.,Makadto ako ha barber ngan mag-aaghat hin buhok.,32.27,0.4894
+baseline,en-pan,S0185,I have been looking for my slippers all morning.,Igahanap ko yung akong tsinelas bilog nin aga pa.,Nagbibiling ako han akon mga sandalyas bug-os nga aga.,23.14,0.6362
+baseline,en-pan,S0187,"It is raining hard, so let us just stay home.","Makusog ang uran, kaya dito kana muna sa baray.","Makusog an uran, salit pabilin kita la ha balay.",31.32,0.5873
+baseline,en-pan,S0195,Do you remember the man who carried our bags at the port?,Naalala mo pa ba yung laraki na nagdara nin mga bag nato sa pantalan?,Nahinunumdoman mo ba an tawo nga nagdadara han amon mga supot ha port?,22.99,0.6995
+baseline,en-pan,S0199,Let us save money because the fiesta is next week.,Magtipid kita nin imo ta sa sunod nin semana na ang pista.,Magtipig kita hin kwarta kay an fiesta amo an sunod nga semana.,33.07,0.5996
+baseline,en-pan,S0213,I am frying fish.,Ga prito akong isda.,Nagluluto ako hin isda.,34.2,0.593
+baseline,en-pan,S0214,He fried fish.,Nag prito syang isda.,Nag-aaghat hiya hin isda.,27.8,0.4134
+baseline,en-pan,S0215,She will fry fish.,Ma prito syang isda.,Magluluto hiya hin isda.,28.18,0.5258
+baseline,en-pan,S0249,I am drinking coffee.,Ga inom akong kape.,Nag-inom ako hin kape.,45.97,0.6279
+baseline,en-pan,S0250,He drank coffee.,Nag inom syang kape.,Nag-inom hiya hin kape.,34.64,0.7085
+baseline,en-pan,S0251,She will drink coffee.,Mainom siya ning kape.,Makakainom hiya hin kape.,36.01,0.6322
+baseline,en-pan,S0264,He is planting rice.,Gatinaman siya ning paray.,Nagtanom hiya hin irisa.,14.85,0.6708
+baseline,en-pan,S0265,She planted rice.,Nagtinaman siya ning paray.,Nagtanom hiya hin irisa.,18.42,0.6581
+baseline,en-pan,S0266,They will plant rice.,Matinaman sila ning paray.,Magtanom hira hin irisa.,14.25,0.6008
+baseline,en-pan,S0291,She is watching television.,Nanood siya sa tv.,Nakikita hiya ha telebisyon.,14.66,0.5548
+baseline,en-pan,S0292,They watched television.,Nanood sila ning tv.,Nagtan-aw hira ha telebisyon.,13.32,0.6487
+baseline,en-pan,S0293,I will watch television.,Manood akong tv.,Makikita ko an telebisyon.,16.06,0.6188
+baseline,en-pan,S0300,He is fetching water.,Nagtabo siya ning tubig.,Nagdadara hiya hin tubig.,31.35,0.7015
+baseline,en-pan,S0301,She fetched water.,Nag-ugob siya.,Nagdara hiya hin tubig.,18.11,0.6595
+baseline,en-pan,S0302,They will fetch water.,Maugob sila.,Magdadara hira hin tubig.,12.3,0.6292
+baseline,en-pan,S0315,She is making a list.,Gagibo siya ning listahan.,Naghihimo hiya hin lista.,20.76,0.7328
+baseline,en-pan,S0316,They made a list.,Nag-gibo sila ning listahan.,Naghimo hira hin lista.,19.29,0.7545
+baseline,en-pan,S0317,I will make a list.,Magibo ako ning listahan.,Maghihimo ako hin lista.,27.24,0.6957
+baseline,en-pan,S0318,They are making tea.,Gagibo sila ning tsaa.,Nagbubuhat hira hin tsa.,14.35,0.6892
+baseline,en-pan,S0319,I made tea.,Nag-gibo ako ning tsaa.,Naghimo ako hin tsa.,23.79,0.7019
+baseline,en-pan,S0320,He will make tea.,Magibo siya ning tsaa.,Maghihimo hiya hin tsa.,19.29,0.6095
+baseline,en-pan,S0351,This is my mother.,Hanto ang akong ina.,Hiya an akon iroy.,17.43,0.5688
+baseline,en-pan,S0355,He is my younger brother.,Siya ang pinakabunsong kung pugtong laraki.,Hiya an akon manghod nga bugto.,18.77,0.8061
+baseline,en-pan,S0357,Where is your father?,Asiin si papa mo?,Hain an imo amay?,12.53,0.5922
+baseline,en-pan,S0360,My parents are strict.,Strikto ang magurang ko.,Makuri an akon mga kag-anak.,14.73,0.6963
+baseline,en-pan,S0364,Are you married?,Kasar ka na?,Nag-asawa ka ba?,20.98,0.646
+baseline,en-pan,S0369,Juan is my godfather.,Si Juan ang ninong ko.,Hi Juan an akon pader.,29.53,0.6008
+baseline,en-pan,S0400,My best friend and I have known each other since childhood.,Magkakikala na kami ning akong barkada simula pa nong kabataan.,Nahibaro kami han akon mag-opay nga sangkay tikang pa han bata pa kami.,25.64,0.519
+baseline,en-pan,S0405,My mother taught me how to sew.,Yu ina ko yu naghuno sa ako kung painano magtahi.,Nagtutdo ha akon hi nanay kon paonan-o ako mag-uokoy.,22.2,0.5329
+baseline,en-pan,S0407,My sister is the eldest among us.,Babaye ang kagurangi namo.,An akon bugto nga babaye an gidadakoi ha aton.,27.68,0.6697
+baseline,en-pan,S0417,Your brother looks just like your father.,Magkahawong yu pugto mo buda ama mo.,An imo bugto pariho gud han imo amay.,19.01,0.6921
+baseline,en-pan,S0422,"My father worked abroad, so my mother raised us alone.",Nagtrabaho sa abroad yu ama ko kaya yu ina ko yu solo na nagpadakuro sa amo.,"Nagtrabaho an akon tatay ha iba nga nasud, salit nag-inusara kami ni nanay.",23.55,0.6304
+baseline,en-pan,S0437,Their father came home from Manila with gifts for everyone.,Ikan darang regalo para sa gabos yu kilang ama na hari sa manila.,An ira tatay binmalik tikang ha Manila nga may-ada regalo para ha ngatanan.,34.3,0.6484
+baseline,en-pan,S0439,My husband watches the children while I sell fish at the market.,Pigabantayan nin akong asawa yu mga bata namo habang gatinda ako nin isda sa saod.,An akon bana nagmamangno han mga anak samtang nagbebenta ako hin isda ha merkado.,23.47,0.6126
+baseline,en-pan,S0442,"My parents are getting old, so I will take care of them.",Gagurang na yu akong mga magurang kaya aalagaan ko sila.,"Nag-aedad na an akon mga kag-anak, salit tatabangan ko hira.",21.43,0.617
+baseline,en-pan,S0458,Read the book aloud.,Basahon nin makusog ang libro.,Basaha an libro ha dako nga tingog.,27.86,0.7349
+baseline,en-pan,S0461,English is my favorite subject.,English ang paborito kong subject.,An Iningles amo an akon paborito nga asignatura.,27.72,0.6767
+baseline,en-pan,S0474,The library is closed.,Sarado ang library.,Nasirado an librarya.,43.36,0.4193
+baseline,en-pan,S0480,My bag is too heavy.,Kaginubat nin akong bag.,Daku hinduro an akon supot.,16.49,0.5842
+baseline,en-pan,S0481,Ana got perfect scores.,Nakakuha nin perpek na score si Ana.,An mga resulta ni Ana hingpit.,16.44,0.4902
+baseline,en-pan,S0482,The students are noisy.,Malibok ang mga estudyante.,An mga estudyante mapulsanon.,49.96,0.4487
+baseline,en-pan,S0483,"Line up outside, children.",Maglinya sa luwas mga bata.,"Pag-inline ha gawas, mga anak.",18.12,0.56
+baseline,en-pan,S0485,Juan is always late.,Pirming murhi si Juan.,An Juan pirme naabot hin ulahi.,19.86,0.3829
+baseline,en-pan,S0499,We practiced our dance for the school program.,Nag praktis kami nin sayaw para sa programa nin eskwelahan.,Nagpraktis kami ha aton sayaw para ha programa ha eskuylahan.,53.52,0.6458
+baseline,en-pan,S0502,I want to become a teacher someday.,Gusto kong maging maestra sa maabot na panahon.,Karuyag ko magin magturutdo ha usa ka adlaw.,14.61,0.7204
+baseline,en-pan,S0507,Please do not run inside the classroom.,Mai lamang kamo mag paradaragan sa loog nin klasrum.,Palihog ayaw pagdalagan ha sulod han klase.,16.84,0.5979
+baseline,en-pan,S0523,The school canteen sells rice and viand.,Gapabakar nin humay buda isisida sa skul kantin.,An kantina ha eskuylahan nagbebenta hin irisa ngan viand.,17.52,0.5304
+baseline,en-pan,S0527,Pedro will recite a poem during the program.,Matula si Pedro pag program.,"Ha panahon han programa, mag-aawit hi Pedro hin usa nga poema.",29.69,0.5218
+baseline,en-pan,S0530,We are learning how to use the computer.,Gasusod ako painano paggamit nin computer.,Nagtututdo kami kon paonan-o gamiton an kompyuter.,21.73,0.6258
+baseline,en-pan,S0549,Do not waste food.,Mai magsayang nin pagkaon.,Ayaw paglabay hin pagkaon.,40.2,0.5503
+baseline,en-pan,S0554,Wash your hands first.,Maghugas ka muna ning kamot.,"Una, hugasi an imo mga kamot.",32.77,0.5764
+baseline,en-pan,S0563,We ran out of sugar.,Mai na ning asukar.,Naubos na kami hin asukal.,24.18,0.3931
+baseline,en-pan,S0566,The flies are everywhere.,Maski ahin yung mga langaw.,An mga luha aada ha ngatanan nga dapit.,19.9,0.578
+baseline,en-pan,S0573,"Mop the floor, please.",Maglampaso ka ning sarog.,"Palita an salog, nanginginyupo ako ha imo.",14.91,0.5065
+baseline,en-pan,S0578,Buy some eggs.,Magbakar kang sugok.,Pagpalit hin mga itlog.,9.81,0.5767
+baseline,en-pan,S0579,We have no more rice.,Mai na kitang bagas.,Waray na kami arroz.,14.01,0.4736
+baseline,en-pan,S0590,Is the rice cooked?,Luto na yung tinugon?,Nagluto na ba an irisa?,18.75,0.521
+baseline,en-pan,S0593,Please buy two kilos of rice at the store.,Magbakar ka tabi ning dawhang kilong bagas sa tindahan.,Palihog pagpalit hin duha ka kilo nga irisa ha tindahan.,30.35,0.6341
+baseline,en-pan,S0609,We use firewood when we run out of gas.,Gagamit kami kahoy pag mai na ning gas.,Ginagamit naton an kahoy kon kulang na an gasolina.,27.55,0.554
+baseline,en-pan,S0618,The rats are eating the rice in the sack.,Tiga kaon ning ilaga yung bagas sa sako.,An mga rat nakakaon han irisa ha sako.,24.26,0.4768
+baseline,en-pan,S0620,Please change the water in the drinking jar.,Banlihan mo na yung tubig sa container.,Palihug balhin an tubig ha botelya.,19.39,0.4924
+baseline,en-pan,S0635,I bought fresh crabs from the fisherman.,Nagbakar akong sariwang mga kinis sa parpangisda.,Nagpalit ako hin bag-o nga mga kalapati tikang ha mangingisda.,27.13,0.5639
+baseline,en-pan,S0640,The pot is too small for all this rice.,Kadigi ang kardero para sa bagas.,Gutiay gud an pot para hini ngatanan nga irisa.,16.75,0.4271
+baseline,en-pan,S0641,We grow tomatoes and eggplants in our backyard.,Nagtinaman kami kamatis buda tarong sa tinahang baray.,Nagtatanom kami hin mga tomato ngan mga eggplant ha amon bungsaran.,22.28,0.5222
+baseline,en-pan,S0646,The ants got into the sugar again.,Ikan na naman mga habon sa asukar.,Naagi na liwat an mga luong ha suga.,20.57,0.3197
+baseline,en-pan,S0654,Go straight ahead.,Magderetso sana sa inutan.,Padayon nga padayon.,10.02,0.3111
+baseline,en-pan,S0655,"Stop here, please.",Pakitunong dito.,"Pumahuway dinhi, palihog.",12.01,0.3961
+baseline,en-pan,S0673,We are lost.,Nawara kami.,Nawara na kita.,41.12,0.5904
+baseline,en-pan,S0687,Is this seat taken?,Ikan na dito gauntad?,Nakakarawat ba ini nga lingkoran?,12.44,0.5476
+baseline,en-pan,S0691,The trip was long.,Harawig yu biyahe.,Daku an pagbiyahe.,30.43,0.4969
+baseline,en-pan,S0693,Honk the horn.,Patunuga yu busina.,I-awhag an trompeta.,9.76,0.3308
+baseline,en-pan,S0706,There was a landslide on the road yesterday.,Ikan tilis kahapon sa kalsada.,May-ada usa nga landslide ha dalan kagahapon.,21.5,0.4373
+baseline,en-pan,S0707,Our house is the blue one near the bridge.,Kulay blue yu among baray harani sa tulay.,An aton balay amo an asul nga hirani han tulay.,25.85,0.6902
+baseline,en-pan,S0711,I get seasick whenever I ride a boat.,Nalaya ako pagasakay sa lantsa.,Nakakaada ako sakit ha dagat kon nagsasakay ako hin sakayan.,25.96,0.5043
+baseline,en-pan,S0730,The tricycle can carry only four passengers.,Apat sanang pasahero ang kaya nin tricycle.,An tricycle makakahimo la hin upat nga pasahero.,36.78,0.6214
+baseline,en-pan,S0734,We should leave early to avoid the traffic.,Agap dapat kita maghari nganing makaiwas sa traffic.,Sadang kita bumaya sayo basi malikyan an trapiko.,16.44,0.5356
+baseline,en-pan,S0739,The bridge was damaged by the typhoon.,Nauyag yu tulay nin bagyo.,Nabag-o an tipon tungod han bagyo.,28.69,0.5067
+baseline,en-pan,S0741,We had to push the motorcycle up the hill.,Kaipuhan na itulak nato yu motor sa taas nin burod.,Karuyag namon i-push an motorsiklo ha bawbaw han bungtod.,20.83,0.4861
+baseline,en-pan,S0743,I will text you when I arrive at the terminal.,I text taka pag abot ko sa terminal.,Susumatan ko ikaw kon umabot ako ha terminal.,35.03,0.6364
+baseline,en-pan,S0748,It is going to rain.,Mauran.,Mag-uuran an uran.,35.9,0.4179
+baseline,en-pan,S0756,The sea is calm.,Kalmado ang dagat.,An dagat kalmado.,39.7,0.6159
+baseline,en-pan,S0758,The river is overflowing.,Ga apaw yu sarog.,Naagaw an salog.,16.51,0.4864
+baseline,en-pan,S0762,It is very humid.,Pagkaarinangahot.,Mabug-at gud ito.,11.58,0.3867
+baseline,en-pan,S0764,Did you see the lightning?,Nakita mo yu kilat?,Nakita mo ba an kikidlat?,48.1,0.5902
+baseline,en-pan,S0779,The flood reached our knees.,Abot sa among tuhod yu baha.,An baha inmabot ha amon mga tuhod.,32.03,0.5459
+baseline,en-pan,S0796,Our barangay cleans the beach every month.,Galinig yu among barangay sa beach kada semana.,An aton barangay naglinis han baybayon kada bulan.,27.37,0.6548
+baseline,en-pan,S0797,The rice fields were flooded after the heavy rain.,Binaha yu mga uma pakatapos nin makusog na uranon.,An mga uma han irisa nagbaha katapos han makusog nga uran.,43.23,0.4603
+baseline,en-pan,S0802,The sea is too rough for swimming today.,Kakinusog nin dagat para sa paglangoy nintong ardaw.,Hito nga adlaw sobra ka makusog an dagat para ha paglangoy.,42.52,0.4555
+baseline,en-pan,S0809,There are many mosquitoes during the rainy season.,Dakor nin lamok pag mauranon.,Damu an mga mosquito ha panahon han uran.,18.09,0.5965
+baseline,en-pan,S0811,The children played in the rain this afternoon.,Nagpaninyaw sa uranon yu mga bata nintong hapon.,Naglaro an kabataan ha uran yana nga hapon.,27.89,0.5475
+baseline,en-pan,S0818,Strong winds knocked down the electric posts.,Natumba yu poste nin mga kuryente dahil sa makusog na hangin.,Napukan han makusog nga hangin an mga poste han kuryente.,39.46,0.5498
+baseline,en-pan,S0828,Pedro tied the boat so the waves would not take it.,Pig gakod ni Pedro ang bangka nganing mai tangayon nin lungso.,Ginkakaptan ni Pedro an sakayan basi diri ito pagdakop han mga balud.,24.87,0.4502
+baseline,en-pan,S0834,I have a fever.,Ikan ako kalintura.,May-ada ako kainit.,23.49,0.4063
+baseline,en-pan,S0837,Call a doctor!,Magbura ka nin doktor!,Tawga an doktor!,38.04,0.5791
+baseline,en-pan,S0841,Where is the hospital?,Ahin ang hospital?,Hain an ospital?,42.47,0.6809
+baseline,en-pan,S0847,Are you feeling better?,Madyag na pagmati mo?,Naghuhunahuna ka ba nga mas maopay an imo kahimtang?,15.26,0.486
+baseline,en-pan,S0848,I feel much better now.,Madyag na pagbati ko ninto.,Nakapalipay na gud ako yana.,16.22,0.4729
+baseline,en-pan,S0859,I cannot breathe well.,Mai ako nakaginhawa nin turtor.,Diri ako makakahimo hin maopay nga pagginhawa.,26.92,0.5788
+baseline,en-pan,S0866,He was bitten by a dog.,Nakagat siya nin ayam.,Gin-gugut hiya hin iroy.,12.38,0.4034
+baseline,en-pan,S0872,I was stung by a bee.,Nasugod ako.,Gintampit ako hin usa nga abel.,16.69,0.4199
+baseline,en-pan,S0897,Everyone left the building when the fire alarm rang.,Naghari yu gabos sa building pagtunong nin alarm sa sunog.,An ngatanan binmaya han binabati an alarma.,14.61,0.4485
+baseline,en-pan,S0900,My father stopped smoking because of his lungs.,Pig tunong nin akong ama yu pagsigarilyo dahil sa baga.,Ginpaundang han akon tatay an pansigaro tungod han iya baga.,26.12,0.548
+baseline,en-pan,S0910,I was vaccinated at the health center yesterday.,Ig bakunahan ako sa clinic kahapon.,Ginbakunahan ako ha health center kagahapon.,42.63,0.6348
+baseline,en-pan,S0912,Put a wet towel on his forehead for the fever.,Butangan ning towel yu angog para sa kalintura.,Ibutang an limpyo nga towel ha iya agtang para ha demensia.,28.88,0.3935
+baseline,en-pan,S0920,My friend was bitten by a snake in the field.,Si tropa ko nakagat haras sa uma.,An akon sangkay ginbitay hin halas ha uma.,24.66,0.5957
+baseline,en-pan,S0921,The pharmacy near the market sells cheap medicine.,Ang botika harani sa saod gapabakar ning baratong burong.,An apotek hirani ha merkado nagbebenta hin barato nga tambal.,22.61,0.6349
+baseline,en-pan,S0930,Your wound will heal in a few days.,Yu imong nina mapila sana yan ning pilang ardaw.,An imo samad mag-uupay ha pipira ka adlaw.,15.56,0.5092
+baseline,en-pan,S0933,He is a carpenter.,Karpintero yan siya.,Usa hiya nga karpintero.,41.09,0.7279
+baseline,en-pan,S0943,The work is hard.,Masakit yu trabaho.,Makuri an buruhaton.,14.12,0.6199
+baseline,en-pan,S0944,She sells fish.,Gatinda siya nin isda.,Nagbaligya hiya hin isda.,33.21,0.8254
+baseline,en-pan,S0945,He is a tricycle driver.,Drayber siya nin tricycle.,Hiya usa nga tricycle driver.,32.87,0.6543
+baseline,en-pan,S0948,I finished my work.,Tapos na ang trabaho ko.,Nahuman ko an akon trabaho.,32.42,0.6458
+baseline,en-pan,S0958,I work part-time.,Ga trabaho ako part time.,Nagbubuhat ako hin part-time.,26.45,0.6252
+baseline,en-pan,S0960,She cuts hair.,Ga gunting siya nin buhok.,Nag-ihap hiya han iya buhok.,28.01,0.4174
+baseline,en-pan,S0962,Rosa is a dressmaker.,Partahi si Rosa.,Hi Rosa usa nga magbarugto.,24.36,0.3975
+baseline,en-pan,S0966,Work is finished for today.,Tapos na ang trabaho nintong ardaw.,Natapos na an trabaho para yana.,36.18,0.6017
+baseline,en-pan,S1004,She takes care of other people's children for a living.,Igaalagaan niya ang mga bata nin ibang taho bilang trabaho niya.,Nag-aasikaso hiya han mga anak han iba basi mabuhi.,16.58,0.5768
+baseline,en-pan,S1006,The government office is full of people today.,Puno nin taho sa opisina nin gobyerno ninto.,An opisina han gobyerno puno hin mga tawo yana.,34.17,0.7034
+baseline,en-pan,S1017,The masons finished the wall before it rained.,Natapos man ning mga mason ang pader bago nag uran.,Gintuman han mga magtirindog an pader antes pa mag-uran.,25.1,0.4657
+baseline,en-pan,S1020,She saves part of her salary every month.,Nagipon siya ning kiyang sahod kada buran.,Nagtitirok hiya hin bahin han iya suweldo kada bulan.,24.34,0.6605
+baseline,en-pan,S1026,Can you help me carry this?,Pa tabang akong i alsa to?,Makakabulig ka ba ha akon nga dad-on ini?,17.51,0.6978
+baseline,en-pan,S1031,How much is this?,Apila to?,Pira ini?,8.85,0.5544
+baseline,en-pan,S1035,Can you repeat that?,Pa utro daw?,Puydi mo ba ig-uli ito?,10.28,0.3918
+baseline,en-pan,S1040,Please pass the salt.,Paki abot ning asin.,"Palita an asin, nanginginyupo ako ha imo.",21.23,0.5307
+baseline,en-pan,S1041,Where is the comfort room?,Ahin yu banyo?,Hain an komportable nga kwarto?,11.44,0.7233
+baseline,en-pan,S1050,Please turn on the fan.,Paki abrihan yu electric fan.,Palihog ipadara an fan.,19.2,0.4202
+baseline,en-pan,S1054,May I ask a question?,Pwede mag hingunay?,Mahimo ba ako magpakiana ha imo?,11.5,0.5691
+baseline,en-pan,S1059,Can you lend me money?,Ma utang daw ako kwarta?,Makakahimo ka ba hin pagpautang ha akon hin kwarta?,37.56,0.6166
+baseline,en-pan,S1060,Please wait for me outside.,Ihurat mo nalang ako sa luwas.,Palihog paghulat ha akon ha gawas.,18.67,0.5611
+baseline,en-pan,S1077,Please tell your father that I am looking for him.,Paki taram ki papa mo na tiga hanap ko sya.,Palihog pagsumati an imo amay nga ginbibiling ko hiya.,15.91,0.6776
+baseline,en-pan,S1078,What time does the last boat leave for Tabaco?,Anong oras ga larga yung barko papuntang Tabaco?,Ano nga oras an kataposan nga sakayan nga nag-uupod ngadto ha Tabaco?,28.65,0.4847
+baseline,en-pan,S1081,May I borrow your bicycle for a few hours?,Maki subri ako ning bike mo ning pilang oras?,Mahimo ba ako magpahimulos han imo bisikleta hin pipira ka oras?,22.57,0.6343
+baseline,en-pan,S1085,Please do not tell anyone about this yet.,Nakimaherak ako na mai nguna ninyo itaram maski kino yung tungkol dito.,Palihog ayaw pa pagsumat ha bisan hin-o mahitungod hini.,12.37,0.6545
+baseline,en-pan,S1105,Do you think it will rain this afternoon?,Sa tingin mo ma uran nintong hapon?,Naghuhunahuna ka ba nga mag-auran yana nga hapon?,25.03,0.65
+baseline,en-pan,S1113,"Ana, can you help me fold these clothes?","Ana, mapatabang daw ako mag tipig nintong mga bado?","Ana, makakabulig ka ba ha akon ha pagdobles hini nga mga panapton?",27.11,0.523
+baseline,en-pan,S1118,How did you know that I was here?,Painano mo naaraman na uya ako?,Paonan-o ka maaram nga aanhi ako?,29.7,0.5926
+baseline,en-pan,S1154,I forgive you.,Pinapatawad takana.,Pasayloon ko ikaw.,11.87,0.6515
+baseline,en-pan,S1155,Thank you for your help.,Salamat sa pagtabang.,Salamat ha iyo bulig.,29.47,0.6598
+baseline,en-pan,S1156,I am excited for tomorrow.,Excited ako para sa aga.,Nalilipay ako para ha buwas.,30.97,0.5806
+baseline,en-pan,S1157,Do not worry about me.,Mai ka magalala sa ako.,Ayaw kabaraka mahitungod ha akon.,18.85,0.7766
+baseline,en-pan,S1161,They are very noisy.,Pagkanilibok nila.,Makusog gud hira.,10.05,0.3374
+baseline,en-pan,S1162,That is beautiful!,Kaginayon niya!,Maopay gud ito!,11.28,0.4675
+baseline,en-pan,S1172,I am so grateful.,Grabi kung pasasalamat.,Mapasalamaton gud ako ha imo.,31.47,0.7502
+baseline,en-pan,S1176,I was so scared during the typhoon last year.,Grabi kung takot ninyong bagyo na nakaaging taon.,Nahadlok gud ako ha panahon han bagyo han naglabay nga tuig.,18.32,0.7446
+baseline,en-pan,S1181,We were very proud when she passed the board exam.,Proud na proud kami na nakapasa siya sa board exam.,Malipayon gud kami han nakaagi hiya ha board exam.,37.59,0.4018
+baseline,en-pan,S1184,I believe that hard work always pays off.,Naniwara ako na perming magayon ang resulta sa pagtrabaho.,Natoo ako nga an makuri nga pagtrabaho nagpapahimulos pirme.,30.52,0.505
+baseline,en-pan,S1195,It makes me happy to see my family together.,Maugma ako kapag nakikita ko na magkairibahan ang pamilya ko.,Nalilipay ako nga makita an akon pamilya nga nagkakaurosa.,29.46,0.639
+baseline,en-pan,S1210,The children were happy when it started to rain.,Maugma ang mga bata ta nagpuno na maguran.,Nalipay an kabataan han nagtikang an uran.,21.53,0.6073
+baseline,en-pan,S1216,"I am tired, but I am happy with our work.",Pagar ako pero maugma ako sa ginibo natong trabaho.,"Makapoy ako, kondi malipayon ako ha amon trabaho.",26.84,0.6285
+baseline,en-pan,S1221,They were scared when they heard the strange noise.,Natakot sila nang madungog nila ang kakaibang tunog.,Nahadlok hira han ira hinbatian an urusahon nga tingog.,17.52,0.6073
+baseline,en-pan,S1227,Let us go to church.,Mapunta kita sa simbahan.,Kadto kita ha singbahan.,29.41,0.6872
+baseline,en-pan,S1228,The mass starts at six.,Gapuno ning misa mga alas-sais.,Nagtitikang an misa ha alas seis.,23.54,0.6675
+baseline,en-pan,S1229,The band is playing.,Gatugtog na ang banda.,Nag-aawit an grupo.,12.88,0.5164
+baseline,en-pan,S1236,"Merry Christmas, Lola!",Maugmang pasko lola!,"Malipayon nga Pasko, Lola!",23.47,0.854
+baseline,en-pan,S1240,We will visit the cemetery.,Mabisita kami sa sementeryo.,Bisitahon naton an lubnganan.,14.35,0.6558
+baseline,en-pan,S1241,The chapel is very old.,Napakaluma na ning kapilya.,An kapilya tigurang gud.,25.62,0.4295
+baseline,en-pan,S1249,The wake is tonight.,Gaganapon sa gabi ang lamay.,Hini nga gab-i an pagmata.,18.41,0.5061
+baseline,en-pan,S1261,Bring flowers to the cemetery.,Magdara ning mga burak sa sementeryo.,Dad-a an mga bulak ngadto ha lubnganan.,16.59,0.7699
+baseline,en-pan,S1264,We share food with everyone.,Igatawan kami ning pagkaon sa gabos.,Nakikigbahin kami hin pagkaon ha ngatanan.,31.73,0.5664
+baseline,en-pan,S1271,We visit the graves of our relatives on All Saints' Day.,Binibisita namo ang mga puntod ang among kamag anak pag All Saints' Day.,Ginbibisita naton an mga lubnganan han aton mga paryente ha Adlaw han ngatanan nga Santos.,23.2,0.6789
+baseline,en-pan,S1299,The young people perform a folk dance during the program.,Nagsayaw ning folk dance ang mga kabataan habang igaganap ang programa.,An mga batan-on nagbubuhat hin folk dance durante han programa.,33.49,0.6311
+baseline,en-pan,S1311,The town plaza is full of food stalls tonight.,Puno ning mga pwesto ning pagkaon sa plaza ning banwa nintong gabi.,An plaza han bungto puno hin mga tindahan hin pagkaon yana nga gab-i.,25.08,0.5462
+baseline,en-pan,S1315,The barangay will hold an election next month.,Magkakaikan ning eleksyon ang barangay sa sunod na buran.,An barangay maghihimo hin eleksyon ha sunod nga bulan.,35.79,0.6662
+baseline,en-pan,S1319,Our dialect is different from the one spoken in Naga.,Iba ang among tataramon sa tataramon na igagamit ning Naga.,An aton dialekto naiiba ha yinaknan ha Naga.,15.97,0.5513
+baseline,en-pan,S1324,He cannot come today.,Mai siya makakapunta ninto.,Diri hiya makakanhi yana nga adlaw.,27.97,0.6774
+baseline,en-pan,S1327,I have two dogs.,Ikan akong dawhang ayam.,May-ada ako duha nga iroy.,20.32,0.7049
+baseline,en-pan,S1341,It is mine.,Ako yan.,An akon.,19.05,0.3908
+baseline,en-pan,S1342,That is theirs.,Sakila yan.,Ito an ira.,11.77,0.4229
+baseline,en-pan,S1349,I almost fell.,Muntik na akong matumba.,Halos nahulog ako.,10.9,0.5514
+baseline,en-pan,S1375,I have been waiting here for one hour.,Sadong oras na akong gaparhurat uya.,Naghuhulat ako dinhi hin usa ka oras.,16.2,0.593
+baseline,en-pan,S1378,I will call you as soon as I get home.,Tatawagan taka pagabot ko sa baray.,Tatawagon ko ikaw kon umabot na ako ha balay.,27.78,0.5901
+baseline,en-pan,S1385,"The more you practice, the better you become.",Habang nagsasanay ka mas lalo kang maurag.,"Kon mag-ehersisyo ka pa, magigin mas maopay ka.",17.92,0.6108
+baseline,en-pan,S1390,She told me that she would come tomorrow.,Tinaram niya sa ako na mapunta siya sa aga.,Nagsiring hiya ha akon nga makanhi hiya buwas.,19.47,0.6414
+baseline,en-pan,S1399,I did not go because I was sick.,Mai ako nakapunta ta ikan akong sakit.,Waray ako kumadto kay nasakit ako.,19.95,0.6599
+baseline,en-pan,S1401,"Although it was raining, they still played outside.",Maski nag uran nagkawat pa man syempre sila sa luwas.,"Bisan kon nauran, naglalaro gihapon hira ha gawas.",17.1,0.5911
+baseline,en-pan,S1403,Carlo is as tall as his father.,Parehas silang harangkaw ni Carlo buda yung kiyang ama.,Hi Carlo hitaas sugad han iya amay.,19.12,0.5948
+baseline,en-pan,S1410,I am used to waking up early.,Sanay akong magmata ning maaga.,Gin-gamit ko an pagmata sayo.,20.73,0.4727
+baseline,en-pan,S1412,"Because the road was flooded, we walked the long way.",Dahil baha yung daran nagpanaw kami sa mas harayong daran.,"Tungod kay napuno an dalan, naglakat kami hin maiha.",16.48,0.5517
+baseline,en-pan,S1419,"My brother wants to study in Manila, but our parents disagree.",Gusto ning pugto kung laraki na mag-adar sa Manila mai gusto ning among magurang.,"Karuyag mag-aram ha Manila an akon bugto, kondi diri nasugot an amon mga kag-anak.",23.04,0.7027
+baseline,en-pan,S1421,The doctor said my grandfather needs to rest and avoid salt.,Sabi ning doktor kaipuhan magpahingaro ang lolo ko buda iwasan magkaon ning ma asgad.,Ginsiring han doktor nga kinahanglan pahuway an akon apo ngan likyan an asin.,19.4,0.6378
+baseline,en-pan,S1425,The children were so excited that they woke up early.,Sobrang excited ang mga bata kaya maaga sila nagmata.,Nalipay gud an mga bata salit nagmata hira sayo.,29.59,0.5193
+baseline,en-pan,S1435,"If you see Juan, tell him that I am looking for him.",Kung makita mo si Juan taraman mo sakiya na igahanap ko siya.,"Kon makita mo hi Juan, sumati hiya nga ginbibiling ko hiya.",29.03,0.7356
+baseline,en-pan,S1439,The new bridge helps farmers bring their vegetables to town.,Nakatabang ang bagong tulay para sa parauma ta mas madari nang madara ang mga gulay sa kilang lugar.,An bag-o nga tulay nabulig ha mga mag-uuma nga magdara han ira mga utanon ngadto ha bungto.,19.65,0.7194
+baseline,en-pan,S1440,"Because he had no umbrella, he got wet on his way home.",Dahil mai siyang payong nalabo siya habang gaparibod siya sakila.,"Tungod kay waray hiya umbrella, nahubo hiya ha dalan ngadto ha balay.",17.91,0.5766
+baseline,en-pan,S1444,We planted coconut trees along the road for more shade.,Nagtinaman kami ning mga puno ning lubi sa kataning ning tinampo para magkadakor ning lilom.,Nagtanom kami hin mga kahoy nga coconut ha ligid han dalan basi magkaada mas damo nga ilarom.,19.8,0.5544
+baseline,en-pan,S1451,"The firefighters came quickly, so nobody was hurt in the fire.",Madaring nakaabot ang mga bumbero kaya maing nahapdosan sa sunog.,"Nag-abot dayon an mga bombero, salit waray nasasakit ha kalayo.",20.23,0.5499
+baseline,en-pan,S1461,The fiesta was lively because many people came home from abroad.,Makusog ang selebrasyon ning pista ta kadakor taho ang maparibod hari sa ibang bansa.,Malipayon an fiesta tungod kay damu nga tawo an nag-uli tikang ha iba nga nasud.,18.49,0.5508
+baseline,en-pan,S1465,The farmers are worried because it has not rained for months.,Gaalala ang mga parauma ta pilang buran nang mai gauran.,An mga mag-uuma nababaraka tungod kay naglabay na hin mga bulan nga waray uran.,21.07,0.6024
+baseline,en-pan,S1482,"The new teacher is patient, so all the students like her.",Matiyaga ang bagong maestro kaya gusto siya ning gabos na mga estudyante.,"An bag-o nga magturutdo mapailubon, salit nalilipay ha iya an ngatanan nga estudyante.",27.67,0.6968
+baseline,en-pan,S1494,"After many years abroad, my uncle finally came home for good.",Pagkatapos ning dakor na taon sa ibang bansa sa wakas nakaparibod na ang tiyo ko nang tuluyan.,"Katapos hin damu ka tuig ha gawas han nasud, inmabot na dayon ha balay an akon amoy.",18.49,0.5567
+baseline,pan-en,S0006,"Madyag na gabi, sa gabos.","Good evening, everyone.",It was dark in the evening.,25.2,0.3936
+baseline,pan-en,S0010,Madyag ta nabisto taka.,Nice to meet you.,It is clear that we are in the wrong.,8.7,0.2864
+baseline,pan-en,S0017,Salamat ning grabi.,Thank you very much.,Thank you so much.,57.22,0.7706
+baseline,pan-en,S0026,Taga pandan ako.,I am from Pandan.,I am from Pandan.,100.0,0.5506
+baseline,pan-en,S0037,Estudyante ako sa Virac.,I am a college student in Virac.,I was a student at Virac.,37.56,0.8573
+baseline,pan-en,S0059,Nabisto mo na ba yung akong asawa na si juan?,"Have you already met my husband, Juan?","Have you heard of my wife, Joan?",28.05,0.6109
+baseline,pan-en,S0061,Pila kamong magpurugto?,How many brothers and sisters do you have?,How many brothers and sisters do you have?,100.0,0.7108
+baseline,pan-en,S0063,Maugmang Pasko sa imo buda sa bilog mong pamilya!,Merry Christmas to you and your whole family!,Merry Christmas to your bride and groom!,52.77,0.6567
+baseline,pan-en,S0066,"Madyag na aga sa inyo gabos, Ako si Ana ang bago ninyong maestra.","Good morning, everyone, I am Ana, your new teacher.","In the morning, you will see that I am Anna, your new teacher.",57.69,0.4237
+baseline,pan-en,S0071,Pakisurat yung numero mo tanganing maburaan taka.,Please write down your number so I can call you.,Write your number in red ink.,27.35,0.6358
+baseline,pan-en,S0078,Ikaw yung pinakabunsong pugtong laraki sa ako.,You are like a younger brother to me.,You are the strongest man in my life.,25.6,0.4846
+baseline,pan-en,S0079,"Madyag na hapon, Igahanap ko yung kapitan ning barangay.","Good afternoon, I am looking for the barangay captain.","It was late afternoon, and I was looking for the captain of this village.",50.78,0.5838
+baseline,pan-en,S0090,"Siyempre, pwede akong magtabang.","Of course, I can help.","Of course, I can help.",100.0,0.8008
+baseline,pan-en,S0096,Naglalaba ako nin mga bado.,I am washing the clothes.,I was still making clothes.,39.73,0.4851
+baseline,pan-en,S0108,"Darian mo, tarde na kita.","Hurry up, we are late.","Come on, it's late in the afternoon.",15.9,0.5342
+baseline,pan-en,S0116,Buraan mo si Ana para sa pagkaon nin gabi.,Call Ana for dinner.,Congratulate Anna on her dinner.,38.05,0.4285
+baseline,pan-en,S0137,"Nahuman na nin load akong cellphone, Pwede ko daw subrion yung sa imong cellphone?","My phone has no more load, can I borrow yours?","I've already loaded my cell phone, can I put it back on your cell phone?",26.5,0.5987
+baseline,pan-en,S0148,Sigeng layat nin ayam ning kataning namong baray bilog na gabi.,Our neighbor's dog kept barking the whole night.,It was like a chicken's nest on our new round-the-clock night.,21.8,0.3184
+baseline,pan-en,S0149,Huraton taka sa inotan ning simbahan.,I will wait for you in front of the church.,The church's teachings are not uncommon.,19.24,0.2627
+baseline,pan-en,S0151,Tayun ta mai mo sinimbag yung text message ko?,Why did you not answer my text message?,Could you please answer my text message?,63.16,0.5073
+baseline,pan-en,S0156,Sarabay kita magkaon sa kantina aban aban.,Let us eat together at the canteen later.,Let's have a meal together at the cafeteria.,45.45,0.4373
+baseline,pan-en,S0166,Pwede mo bang bantayan yung tinadahan namo nin madari?,Can you watch our store for a while?,Can you keep an eye on what we are going through?,23.26,0.523
+baseline,pan-en,S0167,Ite-text taka pag-abot ko sa baray.,I will text you when I get home.,Text me when I get to the bar.,34.26,0.6685
+baseline,pan-en,S0172,Nadungog ko na magkaikan nin sayawan aban aban na gabi.,I heard that there will be a dance tonight.,I heard that the dance was still going on at night.,49.11,0.4378
+baseline,pan-en,S0174,Dapat magkaturog ka nin maaga ta halata kang pagar.,You should sleep early because you look tired.,You need to go to bed early so that you can get a good night's sleep.,25.12,0.4816
+baseline,pan-en,S0175,Mapunta ako sa barbero para magpagunting nin buhok.,I am going to the barber to get a haircut.,I went to the barber to cut my hair.,46.09,0.6752
+baseline,pan-en,S0185,Igahanap ko yung akong tsinelas bilog nin aga pa.,I have been looking for my slippers all morning.,I look for my snail in the morning.,35.3,0.4226
+baseline,pan-en,S0187,"Makusog ang uran, kaya dito kana muna sa baray.","It is raining hard, so let us just stay home.","The rain was heavy, so it was here first.",16.15,0.4883
+baseline,pan-en,S0195,Naalala mo pa ba yung laraki na nagdara nin mga bag nato sa pantalan?,Do you remember the man who carried our bags at the port?,Do you remember the man who carried our bags to the harbor?,79.38,0.6276
+baseline,pan-en,S0199,Magtipid kita nin imo ta sa sunod nin semana na ang pista.,Let us save money because the fiesta is next week.,Let's save for next week's feast.,25.35,0.5369
+baseline,pan-en,S0213,Ga prito akong isda.,I am frying fish.,I don't fish.,28.69,0.4646
+baseline,pan-en,S0214,Nag prito syang isda.,He fried fish.,The fish caught fire.,23.02,0.3061
+baseline,pan-en,S0215,Ma prito syang isda.,She will fry fish.,It's going to be a fish fry.,21.92,0.3526
+baseline,pan-en,S0249,Ga inom akong kape.,I am drinking coffee.,I don't drink coffee.,44.44,0.7486
+baseline,pan-en,S0250,Nag inom syang kape.,He drank coffee.,I had a cup of coffee.,37.75,0.5429
+baseline,pan-en,S0251,Mainom siya ning kape.,She will drink coffee.,He drank this coffee.,34.29,0.5775
+baseline,pan-en,S0264,Gatinaman siya ning paray.,He is planting rice.,She was cared for by the ship.,9.03,0.4781
+baseline,pan-en,S0265,Nagtinaman siya ning paray.,She planted rice.,He took care of the boat.,10.61,0.6027
+baseline,pan-en,S0266,Matinaman sila ning paray.,They will plant rice.,They will be cared for on this boat.,37.52,0.5016
+baseline,pan-en,S0291,Nanood siya sa tv.,She is watching television.,He was watching television.,75.23,0.6103
+baseline,pan-en,S0292,Nanood sila ning tv.,They watched television.,They watched this TV.,53.34,0.6
+baseline,pan-en,S0293,Manood akong tv.,I will watch television.,I was watching TV.,19.72,0.6938
+baseline,pan-en,S0300,Nagtabo siya ning tubig.,He is fetching water.,This water flowed.,22.58,0.3398
+baseline,pan-en,S0301,Nag-ugob siya.,She fetched water.,He nodded.,7.65,0.4087
+baseline,pan-en,S0302,Maugob sila.,They will fetch water.,They will be overwhelmed.,38.77,0.5082
+baseline,pan-en,S0315,Gagibo siya ning listahan.,She is making a list.,This list is incomplete.,21.16,0.4877
+baseline,pan-en,S0316,Nag-gibo sila ning listahan.,They made a list.,They made this list.,63.88,0.4352
+baseline,pan-en,S0317,Magibo ako ning listahan.,I will make a list.,I will be short on this list.,37.98,0.5129
+baseline,pan-en,S0318,Gagibo sila ning tsaa.,They are making tea.,They are made in this tea.,55.91,0.5237
+baseline,pan-en,S0319,Nag-gibo ako ning tsaa.,I made tea.,I was pouring this tea.,27.34,0.6235
+baseline,pan-en,S0320,Magibo siya ning tsaa.,He will make tea.,The tea is delicious.,17.53,0.3434
+baseline,pan-en,S0351,Hanto ang akong ina.,This is my mother.,My mother was there.,32.73,0.745
+baseline,pan-en,S0355,Siya ang pinakabunsong kung pugtong laraki.,He is my younger brother.,He is the one who is most vulnerable when he struggles to cope.,21.05,0.3112
+baseline,pan-en,S0357,Asiin si papa mo?,Where is your father?,Where is your father?,100.0,0.7729
+baseline,pan-en,S0360,Strikto ang magurang ko.,My parents are strict.,I grew up strict.,32.16,0.5318
+baseline,pan-en,S0364,Kasar ka na?,Are you married?,Are you married?,100.0,0.7576
+baseline,pan-en,S0369,Si Juan ang ninong ko.,Juan is my godfather.,John was my grandfather.,40.6,0.6447
+baseline,pan-en,S0400,Magkakikala na kami ning akong barkada simula pa nong kabataan.,My best friend and I have known each other since childhood.,My friend and I have been fighting since we were children.,42.64,0.6606
+baseline,pan-en,S0405,Yu ina ko yu naghuno sa ako kung painano magtahi.,My mother taught me how to sew.,My mother taught me how to cook.,81.41,0.4834
+baseline,pan-en,S0407,Babaye ang kagurangi namo.,My sister is the eldest among us.,Our older sister was a woman.,20.09,0.6222
+baseline,pan-en,S0417,Magkahawong yu pugto mo buda ama mo.,Your brother looks just like your father.,You're going to kill your father.,34.84,0.3748
+baseline,pan-en,S0422,Nagtrabaho sa abroad yu ama ko kaya yu ina ko yu solo na nagpadakuro sa amo.,"My father worked abroad, so my mother raised us alone.",My father worked abroad so my mother raised the employer alone.,76.87,0.6173
+baseline,pan-en,S0437,Ikan darang regalo para sa gabos yu kilang ama na hari sa manila.,Their father came home from Manila with gifts for everyone.,Bring a present for the king of Manila.,16.76,0.3721
+baseline,pan-en,S0439,Pigabantayan nin akong asawa yu mga bata namo habang gatinda ako nin isda sa saod.,My husband watches the children while I sell fish at the market.,My wife and I watch our children while they fish for me in the saod.,36.77,0.5299
+baseline,pan-en,S0442,Gagurang na yu akong mga magurang kaya aalagaan ko sila.,"My parents are getting old, so I will take care of them.","My parents are older, so I can take care of them.",62.78,0.5352
+baseline,pan-en,S0458,Basahon nin makusog ang libro.,Read the book aloud.,The book should be read aloud.,45.25,0.5377
+baseline,pan-en,S0461,English ang paborito kong subject.,English is my favorite subject.,English is my favorite subject.,100.0,0.7532
+baseline,pan-en,S0474,Sarado ang library.,The library is closed.,The library is closed.,100.0,0.7856
+baseline,pan-en,S0480,Kaginubat nin akong bag.,My bag is too heavy.,My purse was still empty.,13.17,0.4004
+baseline,pan-en,S0481,Nakakuha nin perpek na score si Ana.,Ana got perfect scores.,Ana still got a perfect score.,56.05,0.5042
+baseline,pan-en,S0482,Malibok ang mga estudyante.,The students are noisy.,The students were confused.,49.41,0.7311
+baseline,pan-en,S0483,Maglinya sa luwas mga bata.,"Line up outside, children.",Keep children safe.,28.28,0.562
+baseline,pan-en,S0485,Pirming murhi si Juan.,Juan is always late.,John was always a man of sorrows.,28.32,0.3616
+baseline,pan-en,S0499,Nag praktis kami nin sayaw para sa programa nin eskwelahan.,We practiced our dance for the school program.,We practiced dancing for the school program.,74.79,0.6656
+baseline,pan-en,S0502,Gusto kong maging maestra sa maabot na panahon.,I want to become a teacher someday.,I wanted to be a teacher in the future.,39.87,0.7189
+baseline,pan-en,S0507,Mai lamang kamo mag paradaragan sa loog nin klasrum.,Please do not run inside the classroom.,You can only run through the craziness of this classroom.,34.69,0.4956
+baseline,pan-en,S0523,Gapabakar nin humay buda isisida sa skul kantin.,The school canteen sells rice and viand.,A young girl is sent to sing at the school.,21.78,0.3433
+baseline,pan-en,S0527,Matula si Pedro pag program.,Pedro will recite a poem during the program.,Peter attended the program.,33.02,0.625
+baseline,pan-en,S0530,Gasusod ako painano paggamit nin computer.,We are learning how to use the computer.,I was still learning how to use a computer.,63.62,0.553
+baseline,pan-en,S0549,Mai magsayang nin pagkaon.,Do not waste food.,Food may be wasted.,23.02,0.6569
+baseline,pan-en,S0554,Maghugas ka muna ning kamot.,Wash your hands first.,Wash your hands first.,100.0,0.7595
+baseline,pan-en,S0563,Mai na ning asukar.,We ran out of sugar.,The sugar is gone.,20.55,0.4658
+baseline,pan-en,S0566,Maski ahin yung mga langaw.,The flies are everywhere.,The flies are still flying.,48.77,0.3611
+baseline,pan-en,S0573,Maglampaso ka ning sarog.,"Mop the floor, please.",You're going to have a hot summer.,9.8,0.3123
+baseline,pan-en,S0578,Magbakar kang sugok.,Buy some eggs.,Keep the fire burning.,8.67,0.4096
+baseline,pan-en,S0579,Mai na kitang bagas.,We have no more rice.,We may be in a bad mood.,12.74,0.2795
+baseline,pan-en,S0590,Luto na yung tinugon?,Is the rice cooked?,Is the answer ready?,28.02,0.4862
+baseline,pan-en,S0593,Magbakar ka tabi ning dawhang kilong bagas sa tindahan.,Please buy two kilos of rice at the store.,Pick up a few pounds of barley at the store.,38.27,0.3823
+baseline,pan-en,S0609,Gagamit kami kahoy pag mai na ning gas.,We use firewood when we run out of gas.,We used wood when the gas was available.,30.26,0.4956
+baseline,pan-en,S0618,Tiga kaon ning ilaga yung bagas sa sako.,The rats are eating the rice in the sack.,Three meals of this soup are left in the bag.,23.39,0.3954
+baseline,pan-en,S0620,Banlihan mo na yung tubig sa container.,Please change the water in the drinking jar.,Put the water in the container.,40.8,0.5921
+baseline,pan-en,S0635,Nagbakar akong sariwang mga kinis sa parpangisda.,I bought fresh crabs from the fisherman.,I kept fresh coins for the fisherman.,50.09,0.6334
+baseline,pan-en,S0640,Kadigi ang kardero para sa bagas.,The pot is too small for all this rice.,Use the cardboard for the bag.,11.56,0.3683
+baseline,pan-en,S0641,Nagtinaman kami kamatis buda tarong sa tinahang baray.,We grow tomatoes and eggplants in our backyard.,We grew raw tomatoes right in front of the barn.,27.84,0.4304
+baseline,pan-en,S0646,Ikan na naman mga habon sa asukar.,The ants got into the sugar again.,Fishing for sugar beets again.,29.2,0.4214
+baseline,pan-en,S0654,Magderetso sana sa inutan.,Go straight ahead.,Let's get straight to the point.,34.61,0.4259
+baseline,pan-en,S0655,Pakitunong dito.,"Stop here, please.",Focus on this.,6.72,0.5117
+baseline,pan-en,S0673,Nawara kami.,We are lost.,We were lost.,59.54,0.7312
+baseline,pan-en,S0687,Ikan na dito gauntad?,Is this seat taken?,Is there a fish out here?,19.37,0.3756
+baseline,pan-en,S0691,Harawig yu biyahe.,The trip was long.,It's been a long journey.,17.72,0.6316
+baseline,pan-en,S0693,Patunuga yu busina.,Honk the horn.,It's a bit of a shock.,9.55,0.2157
+baseline,pan-en,S0706,Ikan tilis kahapon sa kalsada.,There was a landslide on the road yesterday.,I caught a fish last night on the street.,19.7,0.462
+baseline,pan-en,S0707,Kulay blue yu among baray harani sa tulay.,Our house is the blue one near the bridge.,Our neighborhood near the bridge is blue.,49.15,0.5747
+baseline,pan-en,S0711,Nalaya ako pagasakay sa lantsa.,I get seasick whenever I ride a boat.,I was free to ride a spear.,21.94,0.6392
+baseline,pan-en,S0730,Apat sanang pasahero ang kaya nin tricycle.,The tricycle can carry only four passengers.,The tricycle was carrying four passengers.,63.73,0.652
+baseline,pan-en,S0734,Agap dapat kita maghari nganing makaiwas sa traffic.,We should leave early to avoid the traffic.,We need to be careful and avoid traffic.,35.09,0.4815
+baseline,pan-en,S0739,Nauyag yu tulay nin bagyo.,The bridge was damaged by the typhoon.,A storm is blowing the bridge.,24.63,0.4404
+baseline,pan-en,S0741,Kaipuhan na itulak nato yu motor sa taas nin burod.,We had to push the motorcycle up the hill.,It is important to push the motor up the hill.,59.83,0.5327
+baseline,pan-en,S0743,I text taka pag abot ko sa terminal.,I will text you when I arrive at the terminal.,I'll text you when I get to the terminal.,62.34,0.7472
+baseline,pan-en,S0748,Mauran.,It is going to rain.,It is raining.,33.13,0.718
+baseline,pan-en,S0756,Kalmado ang dagat.,The sea is calm.,The sea was calm.,62.64,0.7664
+baseline,pan-en,S0758,Ga apaw yu sarog.,The river is overflowing.,Don't worry about it.,7.23,0.3653
+baseline,pan-en,S0762,Pagkaarinangahot.,It is very humid.,Violence.,5.76,0.3256
+baseline,pan-en,S0764,Nakita mo yu kilat?,Did you see the lightning?,Have you seen the lightning?,65.39,0.7079
+baseline,pan-en,S0779,Abot sa among tuhod yu baha.,The flood reached our knees.,Our knees were flooded.,36.28,0.5251
+baseline,pan-en,S0796,Galinig yu among barangay sa beach kada semana.,Our barangay cleans the beach every month.,Our boat trip to the beach every week.,41.11,0.4917
+baseline,pan-en,S0797,Binaha yu mga uma pakatapos nin makusog na uranon.,The rice fields were flooded after the heavy rain.,Some farms are still facing heavy rains.,20.93,0.4973
+baseline,pan-en,S0802,Kakinusog nin dagat para sa paglangoy nintong ardaw.,The sea is too rough for swimming today.,The sea was still strong enough to swim under the rainbow.,27.53,0.4683
+baseline,pan-en,S0809,Dakor nin lamok pag mauranon.,There are many mosquitoes during the rainy season.,Mosquitoes can still grow when it rains.,21.58,0.4494
+baseline,pan-en,S0811,Nagpaninyaw sa uranon yu mga bata nintong hapon.,The children played in the rain this afternoon.,The children were swimming in the rain in the afternoon.,61.38,0.337
+baseline,pan-en,S0818,Natumba yu poste nin mga kuryente dahil sa makusog na hangin.,Strong winds knocked down the electric posts.,Power poles collapsed due to strong winds.,27.88,0.5765
+baseline,pan-en,S0828,Pig gakod ni Pedro ang bangka nganing mai tangayon nin lungso.,Pedro tied the boat so the waves would not take it.,Peter was about to sail out of the boat.,21.8,0.2948
+baseline,pan-en,S0834,Ikan ako kalintura.,I have a fever.,Give me peace of mind.,11.1,0.4907
+baseline,pan-en,S0837,Magbura ka nin doktor!,Call a doctor!,You're going to be a doctor!,49.61,0.4386
+baseline,pan-en,S0841,Ahin ang hospital?,Where is the hospital?,Where is the hospital?,100.0,0.8298
+baseline,pan-en,S0847,Madyag na pagmati mo?,Are you feeling better?,Can you hear clearly?,13.44,0.4466
+baseline,pan-en,S0848,Madyag na pagbati ko ninto.,I feel much better now.,I felt the same way.,15.97,0.447
+baseline,pan-en,S0859,Mai ako nakaginhawa nin turtor.,I cannot breathe well.,I could still breathe turtles.,31.77,0.6483
+baseline,pan-en,S0866,Nakagat siya nin ayam.,He was bitten by a dog.,He caught a dog.,27.82,0.4024
+baseline,pan-en,S0872,Nasugod ako.,I was stung by a bee.,I started.,10.11,0.5554
+baseline,pan-en,S0897,Naghari yu gabos sa building pagtunong nin alarm sa sunog.,Everyone left the building when the fire alarm rang.,King Yu spent time in the building setting off a fire alarm.,40.43,0.4722
+baseline,pan-en,S0900,Pig tunong nin akong ama yu pagsigarilyo dahil sa baga.,My father stopped smoking because of his lungs.,My father was still smoking because of his lung.,69.0,0.4927
+baseline,pan-en,S0910,Ig bakunahan ako sa clinic kahapon.,I was vaccinated at the health center yesterday.,I was vaccinated at the clinic yesterday.,66.95,0.782
+baseline,pan-en,S0912,Butangan ning towel yu angog para sa kalintura.,Put a wet towel on his forehead for the fever.,This towel is a dry towel for the landscape.,26.36,0.4268
+baseline,pan-en,S0920,Si tropa ko nakagat haras sa uma.,My friend was bitten by a snake in the field.,My troops were barely out in the field.,34.14,0.4569
+baseline,pan-en,S0921,Ang botika harani sa saod gapabakar ning baratong burong.,The pharmacy near the market sells cheap medicine.,The apothecary near Saod burns on this western ridge.,19.62,0.4234
+baseline,pan-en,S0930,Yu imong nina mapila sana yan ning pilang ardaw.,Your wound will heal in a few days.,If only you could count on it.,9.32,0.288
+baseline,pan-en,S0933,Karpintero yan siya.,He is a carpenter.,He was a carpenter.,74.54,0.8378
+baseline,pan-en,S0943,Masakit yu trabaho.,The work is hard.,It's a painful job.,6.85,0.5683
+baseline,pan-en,S0944,Gatinda siya nin isda.,She sells fish.,He was a fisherman.,17.63,0.3482
+baseline,pan-en,S0945,Drayber siya nin tricycle.,He is a tricycle driver.,He still drives a tricycle.,54.39,0.6787
+baseline,pan-en,S0948,Tapos na ang trabaho ko.,I finished my work.,My work was done.,22.27,0.5828
+baseline,pan-en,S0958,Ga trabaho ako part time.,I work part-time.,I have a part-time job.,46.93,0.6822
+baseline,pan-en,S0960,Ga gunting siya nin buhok.,She cuts hair.,She had not shaved her hair.,38.78,0.5663
+baseline,pan-en,S0962,Partahi si Rosa.,Rosa is a dressmaker.,Be respectful of Rosa.,18.68,0.5561
+baseline,pan-en,S0966,Tapos na ang trabaho nintong ardaw.,Work is finished for today.,The work was done.,11.08,0.3876
+baseline,pan-en,S1004,Igaalagaan niya ang mga bata nin ibang taho bilang trabaho niya.,She takes care of other people's children for a living.,She takes care of other children as her job.,54.52,0.5898
+baseline,pan-en,S1006,Puno nin taho sa opisina nin gobyerno ninto.,The government office is full of people today.,He is also a full-time government official.,39.13,0.4485
+baseline,pan-en,S1017,Natapos man ning mga mason ang pader bago nag uran.,The masons finished the wall before it rained.,The Masons finished the wall before it rained.,89.21,0.5797
+baseline,pan-en,S1020,Nagipon siya ning kiyang sahod kada buran.,She saves part of her salary every month.,He collects this money every year.,19.33,0.3865
+baseline,pan-en,S1026,Pa tabang akong i alsa to?,Can you help me carry this?,Will he help me?,24.07,0.4991
+baseline,pan-en,S1031,Apila to?,How much is this?,How much is it?,62.23,0.5774
+baseline,pan-en,S1035,Pa utro daw?,Can you repeat that?,Did it happen again?,12.29,0.4197
+baseline,pan-en,S1040,Paki abot ning asin.,Please pass the salt.,Harvest this salt.,27.38,0.4523
+baseline,pan-en,S1041,Ahin yu banyo?,Where is the comfort room?,Where is the bathroom?,53.19,0.674
+baseline,pan-en,S1050,Paki abrihan yu electric fan.,Please turn on the fan.,Please open the yu electric fan.,39.71,0.5866
+baseline,pan-en,S1054,Pwede mag hingunay?,May I ask a question?,Is it possible to get baptized?,8.72,0.5007
+baseline,pan-en,S1059,Ma utang daw ako kwarta?,Can you lend me money?,Do I owe money?,30.57,0.5604
+baseline,pan-en,S1060,Ihurat mo nalang ako sa luwas.,Please wait for me outside.,Put me out of harm's way.,19.76,0.4409
+baseline,pan-en,S1077,Paki taram ki papa mo na tiga hanap ko sya.,Please tell your father that I am looking for him.,Tell your father I'm looking for him.,59.89,0.5527
+baseline,pan-en,S1078,Anong oras ga larga yung barko papuntang Tabaco?,What time does the last boat leave for Tabaco?,What time does the ship leave for Tabaco?,72.86,0.7355
+baseline,pan-en,S1081,Maki subri ako ning bike mo ning pilang oras?,May I borrow your bicycle for a few hours?,How many hours do you want me to ride your bike again?,21.95,0.5676
+baseline,pan-en,S1085,Nakimaherak ako na mai nguna ninyo itaram maski kino yung tungkol dito.,Please do not tell anyone about this yet.,I'm amazed that you're able to get ahead of the curve even if you don't know anything about it.,19.26,0.4333
+baseline,pan-en,S1105,Sa tingin mo ma uran nintong hapon?,Do you think it will rain this afternoon?,Do you think it will rain that afternoon?,84.52,0.6871
+baseline,pan-en,S1113,"Ana, mapatabang daw ako mag tipig nintong mga bado?","Ana, can you help me fold these clothes?","Anna, can I help you keep those clothes?",46.22,0.5128
+baseline,pan-en,S1118,Painano mo naaraman na uya ako?,How did you know that I was here?,How do you know I'm salty?,29.83,0.5513
+baseline,pan-en,S1154,Pinapatawad takana.,I forgive you.,Forgiveness is to be remembered.,24.37,0.6115
+baseline,pan-en,S1155,Salamat sa pagtabang.,Thank you for your help.,Thank you for your help.,100.0,0.8128
+baseline,pan-en,S1156,Excited ako para sa aga.,I am excited for tomorrow.,I was excited for the morning.,47.51,0.7568
+baseline,pan-en,S1157,Mai ka magalala sa ako.,Do not worry about me.,You may know me.,18.24,0.4814
+baseline,pan-en,S1161,Pagkanilibok nila.,They are very noisy.,They were confused.,19.79,0.5476
+baseline,pan-en,S1162,Kaginayon niya!,That is beautiful!,He did!,6.04,0.5951
+baseline,pan-en,S1172,Grabi kung pasasalamat.,I am so grateful.,It is important to be thankful.,17.37,0.5172
+baseline,pan-en,S1176,Grabi kung takot ninyong bagyo na nakaaging taon.,I was so scared during the typhoon last year.,Especially if you are afraid of a storm last year.,27.38,0.6263
+baseline,pan-en,S1181,Proud na proud kami na nakapasa siya sa board exam.,We were very proud when she passed the board exam.,We were very proud that he passed the board exam.,79.81,0.6949
+baseline,pan-en,S1184,Naniwara ako na perming magayon ang resulta sa pagtrabaho.,I believe that hard work always pays off.,I lost my job as a result.,9.71,0.3529
+baseline,pan-en,S1195,Maugma ako kapag nakikita ko na magkairibahan ang pamilya ko.,It makes me happy to see my family together.,"The next day, I was surprised to see that my family had changed.",32.28,0.4221
+baseline,pan-en,S1210,Maugma ang mga bata ta nagpuno na maguran.,The children were happy when it started to rain.,The next day the children were filled with rain.,43.41,0.5127
+baseline,pan-en,S1216,Pagar ako pero maugma ako sa ginibo natong trabaho.,"I am tired, but I am happy with our work.",I was busy but happy with the work we were doing.,34.09,0.4026
+baseline,pan-en,S1221,Natakot sila nang madungog nila ang kakaibang tunog.,They were scared when they heard the strange noise.,"When they heard the strange sound, they were terrified.",57.98,0.6813
+baseline,pan-en,S1227,Mapunta kita sa simbahan.,Let us go to church.,We are going to church.,48.34,0.6657
+baseline,pan-en,S1228,Gapuno ning misa mga alas-sais.,The mass starts at six.,Mass is celebrated at six o'clock.,25.38,0.5801
+baseline,pan-en,S1229,Gatugtog na ang banda.,The band is playing.,The band is playing.,100.0,0.5932
+baseline,pan-en,S1236,Maugmang pasko lola!,"Merry Christmas, Lola!",Merry Christmas to you Grandma!,57.98,0.6
+baseline,pan-en,S1240,Mabisita kami sa sementeryo.,We will visit the cemetery.,We were to visit the cemetery.,72.49,0.6604
+baseline,pan-en,S1241,Napakaluma na ning kapilya.,The chapel is very old.,The chapel has fallen into disrepair.,39.05,0.6247
+baseline,pan-en,S1249,Gaganapon sa gabi ang lamay.,The wake is tonight.,The caterpillars are harvested at night.,26.2,0.4599
+baseline,pan-en,S1261,Magdara ning mga burak sa sementeryo.,Bring flowers to the cemetery.,Take these remains to the cemetery.,56.51,0.6691
+baseline,pan-en,S1264,Igatawan kami ning pagkaon sa gabos.,We share food with everyone.,We were given this food with a grain of mustard seed.,34.56,0.258
+baseline,pan-en,S1271,Binibisita namo ang mga puntod ang among kamag anak pag All Saints' Day.,We visit the graves of our relatives on All Saints' Day.,We visited our nephew's All Saints' Day points.,41.81,0.7261
+baseline,pan-en,S1299,Nagsayaw ning folk dance ang mga kabataan habang igaganap ang programa.,The young people perform a folk dance during the program.,The children danced this folk dance as the program progressed.,38.73,0.6386
+baseline,pan-en,S1311,Puno ning mga pwesto ning pagkaon sa plaza ning banwa nintong gabi.,The town plaza is full of food stalls tonight.,These places were full of food on the plaza that night.,41.12,0.4244
+baseline,pan-en,S1315,Magkakaikan ning eleksyon ang barangay sa sunod na buran.,The barangay will hold an election next month.,This election will take place in the village next spring.,28.43,0.5255
+baseline,pan-en,S1319,Iba ang among tataramon sa tataramon na igagamit ning Naga.,Our dialect is different from the one spoken in Naga.,We learn something different from the tactics used by the Dragon.,38.19,0.5291
+baseline,pan-en,S1324,Mai siya makakapunta ninto.,He cannot come today.,He might be able to go.,14.62,0.4295
+baseline,pan-en,S1327,Ikan akong dawhang ayam.,I have two dogs.,I had a chicken coop.,15.07,0.4636
+baseline,pan-en,S1341,Ako yan.,It is mine.,That was me.,12.97,0.6196
+baseline,pan-en,S1342,Sakila yan.,That is theirs.,That is wise.,42.08,0.3585
+baseline,pan-en,S1349,Muntik na akong matumba.,I almost fell.,I was about to fall.,18.82,0.6359
+baseline,pan-en,S1375,Sadong oras na akong gaparhurat uya.,I have been waiting here for one hour.,It was about time for me to take a sip of salt.,13.28,0.3965
+baseline,pan-en,S1378,Tatawagan taka pagabot ko sa baray.,I will call you as soon as I get home.,I'll call you when I get to the bar.,35.06,0.6468
+baseline,pan-en,S1385,Habang nagsasanay ka mas lalo kang maurag.,"The more you practice, the better you become.","The more you practice, the more calm you become.",77.39,0.5867
+baseline,pan-en,S1390,Tinaram niya sa ako na mapunta siya sa aga.,She told me that she would come tomorrow.,He told me that he would leave in the morning.,43.71,0.6622
+baseline,pan-en,S1399,Mai ako nakapunta ta ikan akong sakit.,I did not go because I was sick.,I might go fishing because I'm sick.,38.58,0.5597
+baseline,pan-en,S1401,Maski nag uran nagkawat pa man syempre sila sa luwas.,"Although it was raining, they still played outside.","Despite the rain, of course, they escaped safely.",19.34,0.5758
+baseline,pan-en,S1403,Parehas silang harangkaw ni Carlo buda yung kiyang ama.,Carlo is as tall as his father.,They were the same size as Carlo's grandfather.,28.52,0.4696
+baseline,pan-en,S1410,Sanay akong magmata ning maaga.,I am used to waking up early.,I used to get up early this morning.,44.27,0.6096
+baseline,pan-en,S1412,Dahil baha yung daran nagpanaw kami sa mas harayong daran.,"Because the road was flooded, we walked the long way.","Because of the flood, we sailed to a shallower place.",30.56,0.4518
+baseline,pan-en,S1419,Gusto ning pugto kung laraki na mag-adar sa Manila mai gusto ning among magurang.,"My brother wants to study in Manila, but our parents disagree.",This brother wanted us to grow up to be elders in Manila.,34.37,0.4602
+baseline,pan-en,S1421,Sabi ning doktor kaipuhan magpahingaro ang lolo ko buda iwasan magkaon ning ma asgad.,The doctor said my grandfather needs to rest and avoid salt.,The doctor said that he wanted to ask my grandfather not to eat this dish.,48.53,0.57
+baseline,pan-en,S1425,Sobrang excited ang mga bata kaya maaga sila nagmata.,The children were so excited that they woke up early.,The children were so excited that they woke up early.,100.0,0.7184
+baseline,pan-en,S1435,Kung makita mo si Juan taraman mo sakiya na igahanap ko siya.,"If you see Juan, tell him that I am looking for him.","When you meet John, know that I am looking for him.",55.21,0.6795
+baseline,pan-en,S1439,Nakatabang ang bagong tulay para sa parauma ta mas madari nang madara ang mga gulay sa kilang lugar.,The new bridge helps farmers bring their vegetables to town.,The new bridge enables farmers to bring more crops to the farmland.,46.15,0.4567
+baseline,pan-en,S1440,Dahil mai siyang payong nalabo siya habang gaparibod siya sakila.,"Because he had no umbrella, he got wet on his way home.",Because he was wearing an umbrella when he was surrounded by a mirror.,32.6,0.4017
+baseline,pan-en,S1444,Nagtinaman kami ning mga puno ning lubi sa kataning ning tinampo para magkadakor ning lilom.,We planted coconut trees along the road for more shade.,We cultivated these trees in the caves of this cluster to dig this deep.,19.62,0.3201
+baseline,pan-en,S1451,Madaring nakaabot ang mga bumbero kaya maing nahapdosan sa sunog.,"The firefighters came quickly, so nobody was hurt in the fire.",Firefighters could have arrived so quickly that we could have been swept away by the fire.,38.2,0.4943
+baseline,pan-en,S1461,Makusog ang selebrasyon ning pista ta kadakor taho ang maparibod hari sa ibang bansa.,The fiesta was lively because many people came home from abroad.,The celebration of this festival is strong because it is often reported that a foreign king will be crowned.,19.54,0.3948
+baseline,pan-en,S1465,Gaalala ang mga parauma ta pilang buran nang mai gauran.,The farmers are worried because it has not rained for months.,The farmers are concerned about the amount of rain that will fall.,33.94,0.45
+baseline,pan-en,S1482,Matiyaga ang bagong maestro kaya gusto siya ning gabos na mga estudyante.,"The new teacher is patient, so all the students like her.",The new teacher was so patient that he wanted these impoverished students.,48.01,0.531
+baseline,pan-en,S1494,Pagkatapos ning dakor na taon sa ibang bansa sa wakas nakaparibod na ang tiyo ko nang tuluyan.,"After many years abroad, my uncle finally came home for good.","After many years abroad, my uncle finally found his way around.",68.21,0.5586
+baseline,vir-pan,S0006,Mayad na banggi saindo gabos.,"Madyag na gabi, sa gabos.",Nagsaad hira nga diri hira matugot ha imo.,11.78,0.4186
+baseline,vir-pan,S0010,Maugma akong mamidbidan taka.,Madyag ta nabisto taka.,Maabot ako ha imo pagkabuwas.,17.72,0.3604
+baseline,vir-pan,S0017,Mabalos ning grabi.,Salamat ning grabi.,Maopay gud ini nga pag-antos.,15.34,0.2882
+baseline,vir-pan,S0026,Taga Pandan ako.,Taga pandan ako.,Tikang ako ha Banda.,27.57,0.6394
+baseline,vir-pan,S0037,Estudyante ako ning kolehiyo sa Virac.,Estudyante ako sa Virac.,Usa ako nga estudyante ha kolehiyo ha Virac.,50.65,0.7004
+baseline,vir-pan,S0059,"Namidbidan mo na su agom ko, juan?",Nabisto mo na ba yung akong asawa na si juan?,"Nakikita mo na ba an akon ugangan, Juan?",30.12,0.4737
+baseline,vir-pan,S0061,Pila ang tugang mo?,Pila kamong magpurugto?,Pira an imo bayad?,10.72,0.556
+baseline,vir-pan,S0063,Maligayang pasko saimo buda saindong pamilya!,Maugmang Pasko sa imo buda sa bilog mong pamilya!,Malipayon nga Pasko ha iyo bag-o nga pamilya!,28.6,0.6587
+baseline,vir-pan,S0066,"Marhay na aldaw sa saindong gabos, Ako si Ana, bag'o nindo na guro.","Madyag na aga sa inyo gabos, Ako si Ana ang bago ninyong maestra.","Usa ka gab-i nga nag-aantos han sakit, hi Ana ako, bag-o nga magturutdo.",20.37,0.3827
+baseline,vir-pan,S0071,Paki surat na sana su number mo para maapudan taka.,Pakisurat yung numero mo tanganing maburaan taka.,Pangitaa kon ano an imo numero basi pasayloon ka.,21.88,0.3543
+baseline,vir-pan,S0078,Bagi ka nang nakababatang tugang ko.,Ikaw yung pinakabunsong pugtong laraki sa ako.,Ikaw an akon lawas han bata pa ako.,21.42,0.4805
+baseline,vir-pan,S0079,"Mayad na hapon, yahanap ko tabi si Kapitan.","Madyag na hapon, Igahanap ko yung kapitan ning barangay.","Usa ka gab-i, ginbibiling ko an Kapitan.",17.13,0.5954
+baseline,vir-pan,S0090,"Aw ta mag dai, iyo makatuwang ako.","Siyempre, pwede akong magtabang.","Karuyag sidngon, makakatawa ako.",15.94,0.3812
+baseline,vir-pan,S0096,Nanlalaba baga ako ning mga bado.,Naglalaba ako nin mga bado.,An akon mga panapton sugad hin nag-aawas.,21.15,0.2849
+baseline,vir-pan,S0108,"Darian mo na, huri na kita.","Darian mo, tarde na kita.","Karuyag mo pa, pag-antoson ko ikaw.",15.18,0.2385
+baseline,vir-pan,S0116,Apudon mo si Anna ta makaon na.,Buraan mo si Ana para sa pagkaon nin gabi.,Dad-a hi Anna basi makaon na kita.,16.51,0.5249
+baseline,vir-pan,S0137,"Dai na nin load an phone ko, pwede makisubri nin saimo?","Nahuman na nin load akong cellphone, Pwede ko daw subrion yung sa imong cellphone?","An akon cellphone gin-load na, makakahimo ba kami hin pagtalwas ha imo?",21.58,0.3516
+baseline,vir-pan,S0148,Nagparatahol su ayam kang kataning mi bilog na banggi.,Sigeng layat nin ayam ning kataning namong baray bilog na gabi.,Nag-aaghat ka hin manok sugad nga nag-aaghat kami nga mag-aaghat.,12.1,0.2932
+baseline,vir-pan,S0149,Mahallat ako saimo sa inutan nin simbahan.,Huraton taka sa inotan ning simbahan.,Mahibaro ako ha imo han akon gin-unabi nga singbahan.,21.32,0.3628
+baseline,vir-pan,S0151,Ngata ta dai mo sinimbag su text message ko?,Tayun ta mai mo sinimbag yung text message ko?,Kay ano nga ginbabag-o mo an akon text message?,32.71,0.4987
+baseline,vir-pan,S0156,Mara sabay ta magsiba abab-aban sa kantin.,Sarabay kita magkaon sa kantina aban aban.,Bangin nag-aagom kita ha kantina.,26.8,0.3203
+baseline,vir-pan,S0166,Pwedeng pakibantayan muna ang tindahan mi saglit?,Pwede mo bang bantayan yung tinadahan namo nin madari?,Mahimo ba kita mag-obserba han amon tindahan ha halipot la nga panahon?,20.75,0.4113
+baseline,vir-pan,S0167,Ma text na sana ako saimo pag nakasampot na ako sa hallong.,Ite-text taka pag-abot ko sa baray.,Sana nga mag-text ako ha imo kon tapos na ako ha kwarto.,18.22,0.4075
+baseline,vir-pan,S0172,Balita ko igwang pa bayle aban aban na banggi.,Nadungog ko na magkaikan nin sayawan aban aban na gabi.,Nagsusumat ako nga may-ada pa gudla nga balud nga diri matugot ha akon.,15.35,0.2221
+baseline,vir-pan,S0174,Amayan mo dapat ang katulog mo ta baging pagall ka.,Dapat magkaturog ka nin maaga ta halata kang pagar.,Kinahanglan maghigda ka basi diri ka madagmit.,16.65,0.3307
+baseline,vir-pan,S0175,Mapunta ako sa paguntingan ta mapagunting lamang.,Mapunta ako sa barbero para magpagunting nin buhok.,Makadto ako ha lugar nga pag-ihawon naton hin gutiay la nga panahon.,16.08,0.386
+baseline,vir-pan,S0185,Kaso bagong aga pa akong hanap kaso tsinelas ko.,Igahanap ko yung akong tsinelas bilog nin aga pa.,Ha aga pa ako nagbibiling hin kaso nga akon gin-aaghat.,25.39,0.3814
+baseline,vir-pan,S0187,"Kusog kusog kang ulan, kaya uya sana kami sa halong.","Makusog ang uran, kaya dito kana muna sa baray.","May-ada duro nga uran, sanglit nag-aawas kami.",23.02,0.2916
+baseline,vir-pan,S0195,Namidbidan mo pa su tawong nagbuhat kaso mga bag tah sa port?,Naalala mo pa ba yung laraki na nagdara nin mga bag nato sa pantalan?,Nakikit-an ka na ba hin tawo nga nagbubuhat hin bag-o nga mga kaso ha port?,19.24,0.4702
+baseline,vir-pan,S0199,Magtipid na kita ning imo tah su fiesta sa masunod na semana na.,Magtipid kita nin imo ta sa sunod nin semana na ang pista.,Ihahatag ko ini ha imo para han sunod nga semana nga party.,26.43,0.4284
+baseline,vir-pan,S0213,Gaprito ako ning sira.,Ga prito akong isda.,Nahadlok ako hini nga sakit.,15.56,0.3028
+baseline,vir-pan,S0214,Nagluto siya ning sira.,Nag prito syang isda.,Nagluluto hiya hini nga tinapay.,15.17,0.5978
+baseline,vir-pan,S0215,Siya maluto ning sira.,Ma prito syang isda.,Nakakahimo hiya hin pagluto hini nga tinapay.,11.75,0.394
+baseline,vir-pan,S0249,Gainom ako nin kape.,Ga inom akong kape.,Nakakainom pa ako hin kape.,36.53,0.5349
+baseline,vir-pan,S0250,Nag-inom siya nin kape.,Nag inom syang kape.,Nag-inom pa hiya hin kape.,33.64,0.6483
+baseline,vir-pan,S0251,Mainom siya nin kape.,Mainom siya ning kape.,Nag-inom pa hiya hin kape.,32.03,0.6135
+baseline,vir-pan,S0264,Gatanom siya ning paloy.,Gatinaman siya ning paray.,Nag-uokoy hiya hini nga balay.,17.17,0.3879
+baseline,vir-pan,S0265,Nagtanom siya ning paroy.,Nagtinaman siya ning paray.,Nagtanom hiya hini nga kahoy.,22.15,0.4758
+baseline,vir-pan,S0266,Matanom sinda ning paroy.,Matinaman sila ning paray.,Nag-uokoy ini nga parokya.,15.39,0.2829
+baseline,vir-pan,S0291,Gahiling siya ning tv.,Nanood siya sa tv.,Ginbibiling hiya han TV.,10.52,0.4592
+baseline,vir-pan,S0292,Naghiling sinda ning tv.,Nanood sila ning tv.,Nakimalooy ini nga TV.,17.43,0.3973
+baseline,vir-pan,S0293,Mahiling ako ning tv.,Manood akong tv.,Karuyag ko an TV.,11.17,0.553
+baseline,vir-pan,S0300,Gatabo siya ning tubig.,Nagtabo siya ning tubig.,Ini nga tubig nag-aawas ha iya.,26.67,0.3515
+baseline,vir-pan,S0301,Gatabo siya ning tubig.,Nag-ugob siya.,Ini nga tubig nag-aawas ha iya.,20.15,0.3515
+baseline,vir-pan,S0302,Matabo sinda ning tubig.,Maugob sila.,Ini nga tubig nag-aawas hin duro.,11.11,0.2834
+baseline,vir-pan,S0315,Nagibo siya nin listahan.,Gagibo siya ning listahan.,Naghimo hiya hin lista.,21.11,0.547
+baseline,vir-pan,S0316,Naggibo sinda nin listahan.,Nag-gibo sila ning listahan.,Nagdadagmit kami hin lista.,18.69,0.364
+baseline,vir-pan,S0317,Magibo ako nin listahan.,Magibo ako ning listahan.,Nag-uupod pa ako hin lista.,23.01,0.3497
+baseline,vir-pan,S0318,Gatimpla sinda nin tsaa.,Gagibo sila ning tsaa.,Nag-iinom kami hin tsa.,15.13,0.2878
+baseline,vir-pan,S0319,Nagtimpla ako nin tsaa.,Nag-gibo ako ning tsaa.,Nagpainom ako hin tsa.,22.53,0.4089
+baseline,vir-pan,S0320,Matimpla siya nin tsaa.,Magibo siya ning tsaa.,Nakakainom pa hiya hin tsa.,16.64,0.3847
+baseline,vir-pan,S0351,Ini si mama ko.,Hanto ang akong ina.,Amo ini an akon nanay.,19.78,0.6075
+baseline,vir-pan,S0355,Nguhod ko syang lalaking tugang.,Siya ang pinakabunsong kung pugtong laraki.,Nagsingba ako ha lalaki nga nag-uokoy.,14.4,0.4902
+baseline,vir-pan,S0357,Asain si papa mo?,Asiin si papa mo?,Hain an imo tatay?,11.44,0.693
+baseline,vir-pan,S0360,Strikto ang magulang ko.,Strikto ang magurang ko.,Makuri an akon mga kag-anak.,14.73,0.5563
+baseline,vir-pan,S0364,Nag agom ka na?,Kasar ka na?,Nag-uokoy ka na ba?,29.9,0.3836
+baseline,vir-pan,S0369,Ninong ko si Juan.,Si Juan ang ninong ko.,Ginngaranan ko hiya Juan.,26.74,0.5575
+baseline,vir-pan,S0400,Ang barkada ko bisto ko na an puon araki pa kami.,Magkakikala na kami ning akong barkada simula pa nong kabataan.,An akon igkasi-tawo amo an nag-uokoy ha amon.,13.63,0.4256
+baseline,vir-pan,S0405,Su mama ko ang nagtutulo sako mag tahi.,Yu ina ko yu naghuno sa ako kung painano magtahi.,An akon nanay an nag-aaghat hin mga bag.,15.65,0.408
+baseline,vir-pan,S0407,Su tugang kong babayi an pinaka matua samuya.,Babaye ang kagurangi namo.,An akon anak nga babaye amo an pinaka-matinumanon nga samuya.,22.78,0.3963
+baseline,vir-pan,S0417,Kapandok ning ama mo su tugang mo na lalaki.,Magkahawong yu pugto mo buda ama mo.,An imo anak nga lalaki may-ada kalugaringon nga anak nga lalaki.,11.21,0.3059
+baseline,vir-pan,S0422,"Su ama ko nagtrabaho sa abroad, kaya su ina ko pinadakura ako ning solo sana.",Nagtrabaho sa abroad yu ama ko kaya yu ina ko yu solo na nagpadakuro sa amo.,"Nagtrabaho an akon tatay ha iba nga nasud, salit gin-aghat ako ni Nanay nga mag-inusara.",22.73,0.5424
+baseline,vir-pan,S0437,Nagparibod su ama ninda hari ning manila na may regalo para sa gabos.,Ikan darang regalo para sa gabos yu kilang ama na hari sa manila.,An amay han hadi han Manila in nag-andam hin regalo para ha iya mga anak nga kalalaken-an.,28.95,0.3597
+baseline,vir-pan,S0439,Su agom ko ang gabantay sa mga aki habang gatinda ako ning sila sa saod.,Pigabantayan nin akong asawa yu mga bata namo habang gatinda ako nin isda sa saod.,Gin-aaghat ko an akon mga anak nga kalalaken-an samtang ginbaligya ko hira ha salog.,19.99,0.4281
+baseline,vir-pan,S0442,"Ga gurang na ang mga magurang ko, kaya i alagaan ko sinda.",Gagurang na yu akong mga magurang kaya aalagaan ko sila.,"An akon mga katigurangan diri na mag-uokoy, salit mag-aasikaso ako ha ira.",24.02,0.4204
+baseline,vir-pan,S0458,Kusugan mo pagbasahi.,Basahon nin makusog ang libro.,Mag-insist ka ha pagbasa.,12.2,0.3824
+baseline,vir-pan,S0461,Ang paborito ko na Asignatura ay Ingles.,English ang paborito kong subject.,An akon paborito nga Asignatura amo an Iningles.,27.72,0.7501
+baseline,vir-pan,S0474,Sarado su library.,Sarado ang library.,Natapos an librarya.,30.5,0.3828
+baseline,vir-pan,S0480,Kaginabat ning bag ko.,Kaginubat nin akong bag.,Ini an akon bag.,28.18,0.3641
+baseline,vir-pan,S0481,Naka perfect score si Ana.,Nakakuha nin perpek na score si Ana.,Hi Ana may-ada hingpit nga marka.,13.96,0.4259
+baseline,vir-pan,S0482,Malibok su mga studyante.,Malibok ang mga estudyante.,An mga estudyante nahipausa.,49.26,0.3785
+baseline,vir-pan,S0483,Linya kamo sa luwas mga aki.,Maglinya sa luwas mga bata.,Pag-andam ha luyo nga mga lugar.,16.32,0.3014
+baseline,vir-pan,S0485,Late permi si Juan.,Pirming murhi si Juan.,Hirani na gud hi Juan.,30.05,0.3515
+baseline,vir-pan,S0499,Nag praktis kami ning sayaw para sa programa sa eskwelahan.,Nag praktis kami nin sayaw para sa programa nin eskwelahan.,Nagpraktis kami hini nga sayaw para ha programa ha eskwelahan.,63.49,0.6953
+baseline,vir-pan,S0502,Gusto ko maging maestra pag abot ning panahon.,Gusto kong maging maestra sa maabot na panahon.,Karuyag ko magin magturutdo ngada hini nga panahon.,29.13,0.6183
+baseline,vir-pan,S0507,Dae tabi mag dalagan sa laog kan klase.,Mai lamang kamo mag paradaragan sa loog nin klasrum.,Maglalakat hira ha ligid han klase.,13.68,0.3582
+baseline,vir-pan,S0523,Sa canteen gatinda ning maluto buda ulam.,Gapabakar nin humay buda isisida sa skul kantin.,Didto ha kantina nagtitirok ini nga magluto nga pagkaon.,18.53,0.3129
+baseline,vir-pan,S0527,Matula si Pedro sa programa.,Matula si Pedro pag program.,Hi Pedro makakatambong ha programa.,33.19,0.5033
+baseline,vir-pan,S0530,Ga adal kami painano igamit ang kompyuter.,Gasusod ako painano paggamit nin computer.,Nagtutdo kami kon paonan-o gagamiton an kompyuter.,21.73,0.542
+baseline,vir-pan,S0549,Dai ka magsayang ning pagkaon.,Mai magsayang nin pagkaon.,Ayaw pag-undang hini nga pagkaon.,37.0,0.4043
+baseline,vir-pan,S0554,Maghugas ka muna nin kamot.,Maghugas ka muna ning kamot.,Paghunaw anay han imo mga kamot.,31.57,0.5295
+baseline,vir-pan,S0563,Naubos na so asukar.,Mai na ning asukar.,Naubos na an asukal.,23.21,0.4868
+baseline,vir-pan,S0566,Ga kalat so mga dokumento.,Maski ahin yung mga langaw.,An mga dokumento usa nga tumong.,17.0,0.5094
+baseline,vir-pan,S0573,Limpyahan mo na so salog.,Maglampaso ka ning sarog.,Limpyoha an salog.,14.24,0.4876
+baseline,vir-pan,S0578,Bakal ka ning sugok.,Magbakar kang sugok.,Makakag-away ini ha imo.,14.67,0.3901
+baseline,vir-pan,S0579,Dai na kami nin sobrang maluto.,Mai na kitang bagas.,Diri na kami sobra magluto.,19.02,0.3482
+baseline,vir-pan,S0590,Luto na su maluto?,Luto na yung tinugon?,Nagluto na ba kamo?,18.74,0.5057
+baseline,vir-pan,S0593,Magbakal ka ning duwang kilo na bagas sa tindahan.,Magbakar ka tabi ning dawhang kilong bagas sa tindahan.,Ibutang ini nga duha ka kilo nga bagas ha tindahan.,39.24,0.4772
+baseline,vir-pan,S0609,Gagamit kami ning kahoy pag nauubusan kmi ning gasul.,Gagamit kami kahoy pag mai na ning gas.,Gin-gamit namon ini nga kahoy ha pagbubungkag hini nga kahoy.,25.89,0.4053
+baseline,vir-pan,S0618,Ang mga kino tiga kalaon ang paloy sa sako.,Tiga kaon ning ilaga yung bagas sa sako.,"Ha urhi, an mga kinos nag-uokoy ha sako.",20.67,0.2759
+baseline,vir-pan,S0620,Paki palitan ang tubig sa pitsel.,Banlihan mo na yung tubig sa container.,Palita an tubig ha pitsel.,17.04,0.3567
+baseline,vir-pan,S0635,Nag bakal ako ning mga sariwa na an-it sa maninila.,Nagbakar akong sariwang mga kinis sa parpangisda.,Ini nga bag-o nga karat-an akon gin-aaghat ha mga magmarangno.,21.92,0.3237
+baseline,vir-pan,S0640,Kasinaday ning kahangan para sa bagas na uni.,Kadigi ang kardero para sa bagas.,Ini in usa nga kahimtang para ha bag-o nga tunog.,19.63,0.2963
+baseline,vir-pan,S0641,Gapatubo kami nin kamatis buda talong sa rikod namo.,Nagtinaman kami kamatis buda tarong sa tinahang baray.,Nagtitikadamu pa kami hin bag-o nga mga patatas ha dughan.,22.76,0.4068
+baseline,vir-pan,S0646,Nakalaog nanaman ang mga tanga sa asukar.,Ikan na naman mga habon sa asukar.,Nagtanom hin asukal an mga sanga.,24.52,0.319
+baseline,vir-pan,S0654,Diretso sana tabi.,Magderetso sana sa inutan.,Makadto kita ha luyo.,10.53,0.3029
+baseline,vir-pan,S0655,"Uya na ako, tunong na tabi.",Pakitunong dito.,"Nag-aawas ako, ha tuo nga ligid.",15.69,0.2716
+baseline,vir-pan,S0673,Nalaog kita.,Nawara kami.,Nakadaog ako.,17.02,0.4489
+baseline,vir-pan,S0687,Igwa na tabi nin gatukaw uya?,Ikan na dito gauntad?,Gin-aaghat ba nira an asin?,11.03,0.2546
+baseline,vir-pan,S0691,Halawig an biyahe.,Harawig yu biyahe.,Daku an pagbiyahe.,30.43,0.4925
+baseline,vir-pan,S0693,Patanogon an sungay.,Patunuga yu busina.,Igo an sungay.,13.59,0.3859
+baseline,vir-pan,S0706,Kaso hapon nagguho so lupa sa tinampo kaso hapon.,Ikan tilis kahapon sa kalsada.,Usa nga kaso han Japan nga may-ada kasamok han tuna ha usa nga kaso han Japan nga may-ada kasamok.,14.53,0.3597
+baseline,vir-pan,S0707,Su halong na kolor blue na halani sa tulay ang samong halong.,Kulay blue yu among baray harani sa tulay.,Usa nga kolor nga asul nga harani han salog an harani nga harani han salog.,16.12,0.3294
+baseline,vir-pan,S0711,Nalibong ako pag gasakay nin barko.,Nalaya ako pagasakay sa lantsa.,Nalilipay ako ha pagsakay han barko.,24.91,0.5105
+baseline,vir-pan,S0730,Apat sanang pasahero ang kayang isakay ning tricycle.,Apat sanang pasahero ang kaya nin tricycle.,May-ada upat nga pasahero nga makakasakay hini nga tricycle.,39.4,0.6209
+baseline,vir-pan,S0734,Dapat maghari kitang amay nganing dae kita mamurhi.,Agap dapat kita maghari nganing makaiwas sa traffic.,"Kinahanglan maghadi ka sugad nga amay, ngan maghahadi ka sugad nga amay.",15.74,0.4899
+baseline,vir-pan,S0739,Nauyag su tulay ning bagyo.,Nauyag yu tulay nin bagyo.,Nawara an aragian hini nga bagyo.,25.85,0.3664
+baseline,vir-pan,S0741,Kaipo nita i turak su motor sa tukadon.,Kaipuhan na itulak nato yu motor sa taas nin burod.,Gin-aaghat ako hin pag-adopt ha motor.,15.75,0.2874
+baseline,vir-pan,S0743,Ma text ako saimo pag abot ko ning terminal.,I text taka pag abot ko sa terminal.,Susumatan ko ikaw kon umabot na ako hini nga terminal.,33.8,0.5457
+baseline,vir-pan,S0748,Ma ulan yan.,Mauran.,May uran ito.,30.75,0.3733
+baseline,vir-pan,S0756,Kalmado ang dagat.,Kalmado ang dagat.,An dagat kalmado.,39.7,0.6376
+baseline,vir-pan,S0758,Ang sapa gaapaw.,Ga apaw yu sarog.,An salog nasulob-on.,10.41,0.3557
+baseline,vir-pan,S0762,Napaka maaringahot.,Pagkaarinangahot.,Makuri gud ito.,12.69,0.3228
+baseline,vir-pan,S0764,Nahiling mo su kidlat?,Nakita mo yu kilat?,Naghangyo ka ba hin suga?,10.54,0.5216
+baseline,vir-pan,S0779,Abot tuhod mi su baha.,Abot sa among tuhod yu baha.,Diri kami nag-uokoy ha salog.,11.54,0.3613
+baseline,vir-pan,S0796,Su barangay mi ga limpya sa baybayon kada bulan.,Galinig yu among barangay sa beach kada semana.,An amon bangka naglilinis ha baybayon kada bulan.,21.05,0.5219
+baseline,vir-pan,S0797,Ang mga palayan baha ta sa makusog na ulan.,Binaha yu mga uma pakatapos nin makusog na uranon.,Ginpabay-an naton an mga salog ha makusog nga uran.,29.39,0.4632
+baseline,vir-pan,S0802,And dagat ngunyan makusog.,Kakinusog nin dagat para sa paglangoy nintong ardaw.,Ngan makusog an dagat.,16.36,0.5608
+baseline,vir-pan,S0809,Dakol nin lamok pag ga ulanon.,Dakor nin lamok pag mauranon.,May-ada pa magkalainlain nga mga tamsi ha panahon han uran.,18.01,0.3207
+baseline,vir-pan,S0811,Yung mga aki nagkalawat sa uran ngunyan na hapon.,Nagpaninyaw sa uranon yu mga bata nintong hapon.,An mga anak nga lalaki nag-aantos han uran ha gab-i.,17.97,0.3948
+baseline,vir-pan,S0818,Ang makusog na hangin tinumba so poste.,Natumba yu poste nin mga kuryente dahil sa makusog na hangin.,Napukan an poste tungod han makusog nga hangin.,32.33,0.5298
+baseline,vir-pan,S0828,Piggakod ni Pedro ang sainyang bangka tanganing dai madala ning alon.,Pig gakod ni Pedro ang bangka nganing mai tangayon nin lungso.,Gindara ni Pedro an iya sakayan basi makadto an mga balud.,23.78,0.4014
+baseline,vir-pan,S0834,Kalinturado ako.,Ikan ako kalintura.,Diri ako matadong.,16.12,0.2551
+baseline,vir-pan,S0837,Mag apod ka nin doktor!,Magbura ka nin doktor!,Magin usa ka doktor!,42.09,0.3529
+baseline,vir-pan,S0841,Saen an ospital?,Ahin ang hospital?,Diin an ospital?,42.47,0.5622
+baseline,vir-pan,S0847,Marinas na ba an pagmati mo?,Madyag na pagmati mo?,Nag-aantos ka na ba?,13.51,0.3572
+baseline,vir-pan,S0848,Marinas rinas naman an pagmati ko.,Madyag na pagbati ko ninto.,Nalipay gud ako ha pagkit-on.,16.27,0.3555
+baseline,vir-pan,S0859,Di ako naka hangos.,Mai ako nakaginhawa nin turtor.,Diri ako nag-uokoy.,19.79,0.42
+baseline,vir-pan,S0866,Nakagat siya ning ayam.,Nakagat siya nin ayam.,Gin-aaghat hiya hini nga manok.,19.21,0.3843
+baseline,vir-pan,S0872,Na tusok ako ning bubuyog.,Nasugod ako.,Nag-aantos ako hini nga pag-upod.,21.14,0.2663
+baseline,vir-pan,S0897,Naghali gabos ning gusali kang nag tanog ang fire alarm.,Naghari yu gabos sa building pagtunong nin alarm sa sunog.,Ha kulop hini nga gusali nag-aaghat ka hin alarma.,18.9,0.3299
+baseline,vir-pan,S0900,Ang papa ko nag tungka na magsigarilyo tah dahil sainya baga.,Pig tunong nin akong ama yu pagsigarilyo dahil sa baga.,An akon tatay nagtikang pagsigarilyo tungod hito.,31.25,0.3937
+baseline,vir-pan,S0910,Nabakunahan ako sa health center kagahapon.,Ig bakunahan ako sa clinic kahapon.,Ginbakunahan ako ha health center kagahapon.,42.63,0.602
+baseline,vir-pan,S0912,Kanghan mo ning labong bimpo ang sainyang payo para mabawasan kalintura nya.,Butangan ning towel yu angog para sa kalintura.,Hinumdomi an iya sagdon basi malikyan an iya pag-antos.,14.16,0.3549
+baseline,vir-pan,S0920,Pig-kagat ning halas su barkada ko sa bukid.,Si tropa ko nakagat haras sa uma.,Ini nga halas nagbitik han akon sangkay ha uma.,24.86,0.5234
+baseline,vir-pan,S0921,Barato ang bulong sa halani sa saod.,Ang botika harani sa saod gapabakar ning baratong burong.,An mga bukad ha harani han salod magigin barato.,23.46,0.2782
+baseline,vir-pan,S0930,Maayad ka na sa sunod na aldaw.,Yu imong nina mapila sana yan ning pilang ardaw.,Mag-uokoy ka ha sunod nga adlaw.,10.11,0.4362
+baseline,vir-pan,S0933,Karpentero sya.,Karpintero yan siya.,Usa hiya nga karpenter.,22.86,0.6973
+baseline,vir-pan,S0943,Ung sakit kaso trabaho.,Masakit yu trabaho.,An sakit nga kaso ha trabaho.,46.81,0.4181
+baseline,vir-pan,S0944,Ga-tinda syang sila.,Gatinda siya nin isda.,Magkakamay-ada hira.,9.44,0.2748
+baseline,vir-pan,S0945,Tricycle driver sya.,Drayber siya nin tricycle.,Usa hiya nga tricycle driver.,34.07,0.6225
+baseline,vir-pan,S0948,Tapos na ako ning gibuhon ko.,Tapos na ang trabaho ko.,Nahuman ko na ini nga pag-antos.,19.7,0.3502
+baseline,vir-pan,S0958,Ga raket ako.,Ga trabaho ako part time.,Diri ako usa nga rocket.,13.94,0.374
+baseline,vir-pan,S0960,Gagunting siya ning buhok.,Ga gunting siya nin buhok.,An buhok niya gin-aaghat.,27.16,0.267
+baseline,vir-pan,S0962,Mananahi si Rosa.,Partahi si Rosa.,Nag-aantos hi Rosa.,36.28,0.4517
+baseline,vir-pan,S0966,Tapos na trabaho ko ngunyan na aldaw.,Tapos na ang trabaho nintong ardaw.,Natapos na an akon trabaho hito nga adlaw.,41.79,0.5328
+baseline,vir-pan,S1004,Siya ang gaalaga ning mga aki kang ibang tawo bilang hanapbuhay.,Igaalagaan niya ang mga bata nin ibang taho bilang trabaho niya.,Hiya an nagmamangno hini nga mga anak nga kalalaken-an para ha ira kinabuhi.,21.48,0.5552
+baseline,vir-pan,S1006,Puno ning mga tawo ang opisina kang gobyerno ngunyan na aydaw.,Puno nin taho sa opisina nin gobyerno ninto.,Ini nga mga tawo an nag-uokoy nga opisina han gobyerno.,36.03,0.4385
+baseline,vir-pan,S1017,Tinapos kaso mga mason Yung pader bago pa mag-ulan.,Natapos man ning mga mason ang pader bago nag uran.,Katapos na an kaso han mga Mason.,18.9,0.4005
+baseline,vir-pan,S1020,Tiga ipon niya Yung diit na parte ning sahod niya bulan bulan.,Nagipon siya ning kiyang sahod kada buran.,Nagtitirok hiya hin tulo ka bug-os nga bahin han iya bulan-bulan nga suhol.,18.48,0.4757
+baseline,vir-pan,S1026,Pedeng tuwangan mo ako pagbitbit kaini?,Pa tabang akong i alsa to?,Makakahimo ka ba hin pagbitik ha akon hini?,15.07,0.4504
+baseline,vir-pan,S1031,Atig pila ini?,Apila to?,Pira ini ka bug-os?,8.9,0.5134
+baseline,vir-pan,S1035,Pedeng utrohon mo ito?,Pa utro daw?,Ano nga espada an imo isasalin?,8.55,0.316
+baseline,vir-pan,S1040,Paabot daw ning asin.,Paki abot ning asin.,Baga hin asin ini.,22.34,0.3824
+baseline,vir-pan,S1041,Sain ang cr?,Ahin yu banyo?,Hain an CR?,11.04,0.5727
+baseline,vir-pan,S1050,Ipalsok mo po ang electric fan.,Paki abrihan yu electric fan.,Ibutang an electric fan.,47.37,0.4444
+baseline,vir-pan,S1054,Pwede mag hapot?,Pwede mag hingunay?,Makakahimo ka ba hin pagluto?,11.77,0.3652
+baseline,vir-pan,S1059,Pwede mag subri ning imo?,Ma utang daw ako kwarta?,Mahimo mo ba liwat ito?,9.1,0.4402
+baseline,vir-pan,S1060,Mag halat ka sa luwas sako.,Ihurat mo nalang ako sa luwas.,Ibutang an imo luggage ha luyo.,15.99,0.3653
+baseline,vir-pan,S1077,Pakitalam sa ama mo na yahanap ko siya.,Paki taram ki papa mo na tiga hanap ko sya.,Ipahibaro ha imo amay nga hibabaroan ko hiya.,16.56,0.531
+baseline,vir-pan,S1078,Ano oras mahari su huling bangka pa Tabaco?,Anong oras ga larga yung barko papuntang Tabaco?,San-o maabot an kataposan nga barko ha Tobaco?,20.42,0.4914
+baseline,vir-pan,S1081,Pwede ko masubri su bike mo pilang oras sana?,Maki subri ako ning bike mo ning pilang oras?,Mahimo ba ako magbayad han imo bisikleta hin pipira ka oras?,22.6,0.474
+baseline,vir-pan,S1085,Pwede dai mo muna ini italam sa iba?,Nakimaherak ako na mai nguna ninyo itaram maski kino yung tungkol dito.,Kay ano nga diri mo ini igpahibaro ha iba?,9.18,0.4741
+baseline,vir-pan,S1105,Sa hiling mo maulan ngunyan na udto?,Sa tingin mo ma uran nintong hapon?,Ha imo pangaro hin uran ha katutngaan?,18.59,0.3905
+baseline,vir-pan,S1113,"Ana, pwde mo tabi akong tuwangan pag tupi kang mga bado?","Ana, mapatabang daw ako mag tipig nintong mga bado?","Ana, mahibabaroan mo ba kon ano an imo ginbubuhat ha akon?",21.59,0.4526
+baseline,vir-pan,S1118,Pano mo naisihan na uya ako?,Painano mo naaraman na uya ako?,Paonan-o mo ginhuhunahuna nga asin ako?,27.04,0.5509
+baseline,vir-pan,S1154,Yapatawad taka na.,Pinapatawad takana.,Pasayloa ako.,10.22,0.6299
+baseline,vir-pan,S1155,Mabalos sa tuwang mo.,Salamat sa pagtabang.,Mababalos ha imo ngahaw.,14.79,0.3442
+baseline,vir-pan,S1156,Excited ako para sa aga.,Excited ako para sa aga.,Nalipay ako para ha aga.,42.8,0.487
+baseline,vir-pan,S1157,Dai mo ako alalahanon.,Mai ka magalala sa ako.,Himoa ako nga magin malipayon.,21.51,0.3175
+baseline,vir-pan,S1161,Kaniribok ninda.,Pagkanilibok nila.,Nahipausa hira.,9.57,0.3992
+baseline,vir-pan,S1162,Kaginayon kaito!,Kaginayon niya!,May kalabotan ito!,12.73,0.3132
+baseline,vir-pan,S1172,Mapasalamat ako marhay.,Grabi kung pasasalamat.,Mapasalamaton gud ako ha imo.,31.47,0.6321
+baseline,vir-pan,S1176,Katinakot ko kasu nakaaging bagyo.,Grabi kung takot ninyong bagyo na nakaaging taon.,Nahadlok ako nga may-ada bagyo.,15.42,0.5222
+baseline,vir-pan,S1181,Proud kami ning grabi kang nakapasa siya sa board exam.,Proud na proud kami na nakapasa siya sa board exam.,Proud of you. Nagpasa hiya han board exam.,33.82,0.402
+baseline,vir-pan,S1184,Nanubod ako na an paghihigos pirming may bunga.,Naniwara ako na perming magayon ang resulta sa pagtrabaho.,Nahibaroan ko nga an pag-spray pirme may-ada bunga.,16.51,0.4268
+baseline,vir-pan,S1195,Nauugma ako ta nahiling ko na gailibahan ang salong pamilya.,Maugma ako kapag nakikita ko na magkairibahan ang pamilya ko.,"Ha urhi, ginpakianhan ko an akon pamilya nga mag-alagad.",25.35,0.3458
+baseline,vir-pan,S1210,Nauugma so mga aki kang nagpoon mag-ulan.,Maugma ang mga bata ta nagpuno na maguran.,An imo mga anak nga kalalaken-an nga nagtikang pag-uran hadto nga adlaw.,19.64,0.4138
+baseline,vir-pan,S1216,"Ngalo ako, pero maugma ako sa satuyang trabaho.",Pagar ako pero maugma ako sa ginibo natong trabaho.,"Nag-aantos ako, pero may-ada pa ako trabaho.",33.71,0.3104
+baseline,vir-pan,S1221,Nakatakot pag na ka tangog ako ning ibang tanog.,Natakot sila nang madungog nila ang kakaibang tunog.,Nahadlok ako ha pag-abot ko ha imo.,10.79,0.313
+baseline,vir-pan,S1227,Mapunta kita sa simbahan.,Mapunta kita sa simbahan.,Makadto kita ha singbahan.,31.25,0.6211
+baseline,vir-pan,S1228,Ang simba ma simula sa ala sais.,Gapuno ning misa mga alas-sais.,An semana magtitikang ha grisa nga kahoy.,13.43,0.4262
+baseline,vir-pan,S1229,Ang band ga kawat.,Gatugtog na ang banda.,An banda diri gud mag-uokoy.,19.28,0.2988
+baseline,vir-pan,S1236,Maligayang pasko lola!,Maugmang pasko lola!,Malipayon nga Pasko Lola!,23.83,0.7121
+baseline,vir-pan,S1240,Ma punta kita sa sementeryo.,Mabisita kami sa sementeryo.,Makakadto ako ha lubnganan.,10.17,0.4933
+baseline,vir-pan,S1241,Ang chapel luma na.,Napakaluma na ning kapilya.,An kapelyo tigulang na.,17.63,0.3788
+baseline,vir-pan,S1249,Ngonyan na banggi ang lamay.,Gaganapon sa gabi ang lamay.,Salit nagdumiri an daan.,12.47,0.3307
+baseline,vir-pan,S1261,Magdala ka nin burak sa kamposanto.,Magdara ning mga burak sa sementeryo.,Dad-a liwat an imo dughan.,9.41,0.2791
+baseline,vir-pan,S1264,Nagtatao kami nin pagkaon sa gabos.,Igatawan kami ning pagkaon sa gabos.,Nagriresulta kami hin pagkaon ha mga manok.,27.81,0.2427
+baseline,vir-pan,S1271,Gabisita kami sa puntod nin samong pamilya kung aldaw nin mga gadan.,Binibisita namo ang mga puntod ang among kamag anak pag All Saints' Day.,Ginbisita kami han amon pamilya ha adlaw han ira mga anak.,21.38,0.3647
+baseline,vir-pan,S1299,Nag sayaw ning folk dance ang mga aki sa programa.,Nagsayaw ning folk dance ang mga kabataan habang igaganap ang programa.,Ini nga folk dance an ginsasayaw han mga anak nga lalaki ha programa.,41.24,0.4655
+baseline,vir-pan,S1311,Puno nin mga tindahan nin mga pagkaon ang plaza ngunyan na banggi.,Puno ning mga pwesto ning pagkaon sa plaza ning banwa nintong gabi.,Napuno hin mga tindahan hin pagkaon an prangka nga lugar.,20.05,0.3915
+baseline,vir-pan,S1315,Magkakaigwa nin eleksyon sa maabot na bullan an barangay.,Magkakaikan ning eleksyon ang barangay sa sunod na buran.,May-ada mga eleksyon ha bug-os nga barangay.,28.25,0.3645
+baseline,vir-pan,S1319,Iba an samong diyalekto na tigatallam kaysa sa Naga.,Iba ang among tataramon sa tataramon na igagamit ning Naga.,May-ada iba nga dialekto nga gin-uupod han Dragon.,13.14,0.3451
+baseline,vir-pan,S1324,Dai siya makapunta ngunyan na aldaw.,Mai siya makakapunta ninto.,Diri hiya makakahimo hito nga adlaw.,27.75,0.6349
+baseline,vir-pan,S1327,Igwa ako nin duwang ayam.,Ikan akong dawhang ayam.,Iginhatag niya ha akon in duha nga manok.,23.64,0.4723
+baseline,vir-pan,S1341,Sakuya ini.,Ako yan.,Maupay gud ini.,10.06,0.2598
+baseline,vir-pan,S1342,Sainda an.,Sakila yan.,Hira an nag-aantos.,11.72,0.3443
+baseline,vir-pan,S1349,Mayabos akong mahullog.,Muntik na akong matumba.,Daku gud an akon pag-antos.,16.2,0.3524
+baseline,vir-pan,S1375,Nagparahalat ako uya ning sarong oras.,Sadong oras na akong gaparhurat uya.,Nag-aaghat ako hin asin ha sugad hini nga panahon.,16.96,0.4314
+baseline,vir-pan,S1378,I apudan taka pag naka abot ako ning halong.,Tatawagan taka pagabot ko sa baray.,Mag-aampo ako ha imo kon umabot na ako hini nga lugar.,14.72,0.4031
+baseline,vir-pan,S1385,"Kung mas pirmi ka ga ensayo, mas lalo ka nagiging marhay.",Habang nagsasanay ka mas lalo kang maurag.,"Kon mas madagmit ka magpraktis, mas madasigon ka.",18.1,0.4406
+baseline,vir-pan,S1390,Pigtalman niya ako na mapunta siya saaga.,Tinaram niya sa ako na mapunta siya sa aga.,Gintagan niya ako hin pag-abot ha aga.,24.99,0.46
+baseline,vir-pan,S1399,Dai ako nagpunta ta may hilang ako.,Mai ako nakapunta ta ikan akong sakit.,Didto ako. May-ada ako nawad-an.,16.79,0.3647
+baseline,vir-pan,S1401,"Maski gaulan, nagkawat pa rin sila sa luwas.",Maski nag uran nagkawat pa man syempre sila sa luwas.,"Tungod han makusog nga uran, gin-atake gihapon hira ha luyo.",14.46,0.3465
+baseline,vir-pan,S1403,Kasing halangkaw ni carlo ang ama niya.,Parehas silang harangkaw ni Carlo buda yung kiyang ama.,An tatay ni Carlo diri gud niya hinbabaroan.,21.2,0.3451
+baseline,vir-pan,S1410,Sayang akong agap mag mata.,Sanay akong magmata ning maaga.,Nag-aantos ako ha aga.,16.99,0.3092
+baseline,vir-pan,S1412,Sa halabang dalan kami nag agi ta binaha yu kalsada.,Dahil baha yung daran nagpanaw kami sa mas harayong daran.,Ha bug-os nga dalan an amon bugto nga babaye ngan ako nag-ukoy ha dalan.,15.15,0.3725
+baseline,vir-pan,S1419,"Gusto ning tugang ko na mag adal sa manila, pero dai nagtugot ang magulang mi.",Gusto ning pugto kung laraki na mag-adar sa Manila mai gusto ning among magurang.,"Karuyag ko gud mag-aral ha Manila, pero waray tumugot an akon mga kag-anak.",19.08,0.6357
+baseline,vir-pan,S1421,"Sabi ning doctor, kaipuhan ni Lolo ning pahingalo tas iwasan ang asin.",Sabi ning doktor kaipuhan magpahingaro ang lolo ko buda iwasan magkaon ning ma asgad.,An doktor nagsiring nga gin-unabi ni Lola ini nga paagi basi malikyan an asin.,20.51,0.4706
+baseline,vir-pan,S1425,"Sa sobrang excited ning mga bata, nagmata pati silang agap.",Sobrang excited ang mga bata kaya maaga sila nagmata.,"Tungod han daku nga kalipay hini nga mga bata, nagmata hira ha aga.",31.3,0.4461
+baseline,vir-pan,S1435,"Pag nahiling mo si Juan, italam mo na yahanap ko siya.",Kung makita mo si Juan taraman mo sakiya na igahanap ko siya.,"Kon pakianhan mo hi Juan, mahibabaroan mo nga ginbibiling ko hiya.",23.16,0.5742
+baseline,vir-pan,S1439,Nakatabang an bagong tulay sa mga parauma tanganing madara an saindang mga gulay sa banwaan.,Nakatabang ang bagong tulay para sa parauma ta mas madari nang madara ang mga gulay sa kilang lugar.,An bag-o nga salog nabulig ha mga mag-arani nga magdadara han magraot nga mga utanon ngadto ha kapatagan.,20.66,0.5603
+baseline,vir-pan,S1440,Nalabo siya pagparibod tah dai siya dara na payong.,Dahil mai siyang payong nalabo siya habang gaparibod siya sakila.,Nag-aantos hiya hin pag-awayan tungod kay nagdadara hiya hin umbrella.,16.62,0.3452
+baseline,vir-pan,S1444,Nagtanom kami nin mga niyog sa gilid kan tinampo tanganing magkaigwa nin mas dakol na lindong.,Nagtinaman kami ning mga puno ning lubi sa kataning ning tinampo para magkadakor ning lilom.,Nagtanom pa kami hin mga manok ha ligid han pag-abot han mas dako nga pag-abot.,18.74,0.3121
+baseline,vir-pan,S1451,Kapinaspas mag abot ning bumbero kaya dai man ning nakulgan kang igwang sulo.,Madaring nakaabot ang mga bumbero kaya maing nahapdosan sa sunog.,Diri ka gud makakahimo hin pag-aghat hin suga.,11.47,0.2454
+baseline,vir-pan,S1461,Ang fiesta ay buhay na buhay ta dakol na tawo ang nagparibod haring ibang bansa.,Makusog ang selebrasyon ning pista ta kadakor taho ang maparibod hari sa ibang bansa.,An piyesta amo an kinabuhi han aton dagku nga mga tawo nga naglilibot han mga hadi ha iba nga mga nasud.,17.73,0.4556
+baseline,vir-pan,S1465,Ang mga gaani ay nagamo ta dai pa nag ulan ulan ngonyan na bulan.,Gaalala ang mga parauma ta pilang buran nang mai gauran.,An mga abot nagdadara hin uran nga waray kataposan nga bulan.,21.36,0.3646
+baseline,vir-pan,S1482,"Ang maestra ay mapasensiya, kaya gusto siya ning gabos na estudyante.",Matiyaga ang bagong maestro kaya gusto siya ning gabos na mga estudyante.,"An magturutdo nagpapasaylo ha iya, salit karuyag niya nga magin maluya an iya estudyante.",27.45,0.4349
+baseline,vir-pan,S1494,"Pagkatapos nin dakol na taon sa abroad, nagparibod na man sa wakas an sakuyang tiyo para mag istar na digdi.",Pagkatapos ning dakor na taon sa ibang bansa sa wakas nakaparibod na ang tiyo ko nang tuluyan.,"Katapos hin maiha nga mga tuig ha gawas han nasud, an akon bugto nga lalaki nakadto na hin pagtrabaho.",20.14,0.3878
+baseline,pan-vir,S0006,"Madyag na gabi, sa gabos.",Mayad na banggi saindo gabos.,"Isang malamig na gabi, sa ilalim ng lupa.",17.0,0.3494
+baseline,pan-vir,S0010,Madyag ta nabisto taka.,Maugma akong mamidbidan taka.,Maliwanag na ang mga ito ay naka-clothed.,15.47,0.1933
+baseline,pan-vir,S0017,Salamat ning grabi.,Mabalos ning grabi.,Maraming salamat.,16.29,0.4844
+baseline,pan-vir,S0026,Taga pandan ako.,Taga Pandan ako.,Ako'y taga-Pandan.,32.91,0.5421
+baseline,pan-vir,S0037,Estudyante ako sa Virac.,Estudyante ako ning kolehiyo sa Virac.,Ako ay isang estudyante sa Virac.,43.6,0.7675
+baseline,pan-vir,S0059,Nabisto mo na ba yung akong asawa na si juan?,"Namidbidan mo na su agom ko, juan?",Nakikita mo na ba ang aking asawa na si Juan?,21.08,0.587
+baseline,pan-vir,S0061,Pila kamong magpurugto?,Pila ang tugang mo?,Magkaiba ba kayong mga kapatid?,13.65,0.5135
+baseline,pan-vir,S0063,Maugmang Pasko sa imo buda sa bilog mong pamilya!,Maligayang pasko saimo buda saindong pamilya!,Maligayang Pasko sa iyong asawa sa iyong maliliit na pamilya!,44.93,0.5271
+baseline,pan-vir,S0066,"Madyag na aga sa inyo gabos, Ako si Ana ang bago ninyong maestra.","Marhay na aldaw sa saindong gabos, Ako si Ana, bag'o nindo na guro.","Sa madaling araw, ako ang iyong bagong guro, si Ana.",23.09,0.3949
+baseline,pan-vir,S0071,Pakisurat yung numero mo tanganing maburaan taka.,Paki surat na sana su number mo para maapudan taka.,Isulat ang iyong numero sa pula na kamay.,17.11,0.5115
+baseline,pan-vir,S0078,Ikaw yung pinakabunsong pugtong laraki sa ako.,Bagi ka nang nakababatang tugang ko.,Ikaw ang pinakamataas na lalaki sa akin.,15.45,0.4523
+baseline,pan-vir,S0079,"Madyag na hapon, Igahanap ko yung kapitan ning barangay.","Mayad na hapon, yahanap ko tabi si Kapitan.","Mainit na ang gabi, naghahanap ako ng kapitan ng barangay.",26.69,0.4608
+baseline,pan-vir,S0090,"Siyempre, pwede akong magtabang.","Aw ta mag dai, iyo makatuwang ako.","Siyempre, makakatulong ako.",29.07,0.6113
+baseline,pan-vir,S0096,Naglalaba ako nin mga bado.,Nanlalaba baga ako ning mga bado.,Naglalagay pa rin ako ng mga damit.,28.18,0.431
+baseline,pan-vir,S0108,"Darian mo, tarde na kita.","Darian mo na, huri na kita.","Tumakbo ka, gabi na tayo.",16.48,0.4552
+baseline,pan-vir,S0116,Buraan mo si Ana para sa pagkaon nin gabi.,Apudon mo si Anna ta makaon na.,Pakisalamatan mo si Ana para sa hapunan sa gabi.,29.65,0.448
+baseline,pan-vir,S0137,"Nahuman na nin load akong cellphone, Pwede ko daw subrion yung sa imong cellphone?","Dai na nin load an phone ko, pwede makisubri nin saimo?","Ang aking cellphone ay tapos na, maaari ko bang ibalik ito sa iyong cellphone?",19.44,0.4664
+baseline,pan-vir,S0148,Sigeng layat nin ayam ning kataning namong baray bilog na gabi.,Nagparatahol su ayam kang kataning mi bilog na banggi.,"Para sa isang manok na ito, ang aming mga kalalakihan ay nagsisigaw sa isang malamig na gabi.",18.57,0.2389
+baseline,pan-vir,S0149,Huraton taka sa inotan ning simbahan.,Mahallat ako saimo sa inutan nin simbahan.,Mag-ingat ka sa pag-aalinlangan ng simbahan.,30.84,0.3058
+baseline,pan-vir,S0151,Tayun ta mai mo sinimbag yung text message ko?,Ngata ta dai mo sinimbag su text message ko?,Maaari mo bang ibahagi ang aking text message?,33.04,0.4468
+baseline,pan-vir,S0156,Sarabay kita magkaon sa kantina aban aban.,Mara sabay ta magsiba abab-aban sa kantin.,Makipagkain tayo sa kantina ng agawan.,23.05,0.2375
+baseline,pan-vir,S0166,Pwede mo bang bantayan yung tinadahan namo nin madari?,Pwedeng pakibantayan muna ang tindahan mi saglit?,Makikita mo ba kung ano ang nangyayari sa atin ngayon?,19.27,0.3816
+baseline,pan-vir,S0167,Ite-text taka pag-abot ko sa baray.,Ma text na sana ako saimo pag nakasampot na ako sa hallong.,I-text mo ako kapag nakarating ako sa bar.,25.33,0.461
+baseline,pan-vir,S0172,Nadungog ko na magkaikan nin sayawan aban aban na gabi.,Balita ko igwang pa bayle aban aban na banggi.,Narinig ko na ang sayaw ay tumatakbo sa gabi-gabi.,18.07,0.4207
+baseline,pan-vir,S0174,Dapat magkaturog ka nin maaga ta halata kang pagar.,Amayan mo dapat ang katulog mo ta baging pagall ka.,Kailangan mong matulog nang maaga bago ang pag-iimbak mo.,26.86,0.3485
+baseline,pan-vir,S0175,Mapunta ako sa barbero para magpagunting nin buhok.,Mapunta ako sa paguntingan ta mapagunting lamang.,Pumunta ako sa isang barber upang mag-cut ng buhok.,26.33,0.4398
+baseline,pan-vir,S0185,Igahanap ko yung akong tsinelas bilog nin aga pa.,Kaso bagong aga pa akong hanap kaso tsinelas ko.,Naghahanap ako ng aking tsinelas sa umaga.,31.75,0.4382
+baseline,pan-vir,S0187,"Makusog ang uran, kaya dito kana muna sa baray.","Kusog kusog kang ulan, kaya uya sana kami sa halong.","Ang malakas na ulan, kaya't ito ang una sa barya.",29.07,0.3343
+baseline,pan-vir,S0195,Naalala mo pa ba yung laraki na nagdara nin mga bag nato sa pantalan?,Namidbidan mo pa su tawong nagbuhat kaso mga bag tah sa port?,Naalala mo ba ang lalaki na nagdadala ng aming mga bag sa puerto?,22.58,0.5324
+baseline,pan-vir,S0199,Magtipid kita nin imo ta sa sunod nin semana na ang pista.,Magtipid na kita ning imo tah su fiesta sa masunod na semana na.,Mag-iimbita tayo para sa susunod na linggo.,20.43,0.3866
+baseline,pan-vir,S0213,Ga prito akong isda.,Gaprito ako ning sira.,Hindi ako nag-aalaga ng isda.,18.87,0.4214
+baseline,pan-vir,S0214,Nag prito syang isda.,Nagluto siya ning sira.,Nagkaroon ng mga isda.,14.07,0.2633
+baseline,pan-vir,S0215,Ma prito syang isda.,Siya maluto ning sira.,Ang mga isda ay masarap.,11.63,0.2055
+baseline,pan-vir,S0249,Ga inom akong kape.,Gainom ako nin kape.,Hindi ako umiinom ng kape.,36.05,0.7883
+baseline,pan-vir,S0250,Nag inom syang kape.,Nag-inom siya nin kape.,Uminom ng kape.,27.93,0.5182
+baseline,pan-vir,S0251,Mainom siya ning kape.,Mainom siya nin kape.,Uminom siya ng kape.,53.4,0.6349
+baseline,pan-vir,S0264,Gatinaman siya ning paray.,Gatanom siya ning paloy.,Siya'y pinag-aalaga ng barangay.,16.08,0.3586
+baseline,pan-vir,S0265,Nagtinaman siya ning paray.,Nagtanom siya ning paroy.,Siya ang nag-aalaga sa barko.,14.23,0.4443
+baseline,pan-vir,S0266,Matinaman sila ning paray.,Matanom sinda ning paroy.,Nagtataguyod sila sa barko.,13.26,0.3613
+baseline,pan-vir,S0291,Nanood siya sa tv.,Gahiling siya ning tv.,Tinitingnan niya ang telebisyon.,19.7,0.59
+baseline,pan-vir,S0292,Nanood sila ning tv.,Naghiling sinda ning tv.,Nakatingin sila sa telebisyon.,15.13,0.5457
+baseline,pan-vir,S0293,Manood akong tv.,Mahiling ako ning tv.,Tumingin ako sa TV.,17.48,0.5002
+baseline,pan-vir,S0300,Nagtabo siya ning tubig.,Gatabo siya ning tubig.,Lumaki siya sa tubig.,34.71,0.4366
+baseline,pan-vir,S0301,Nag-ugob siya.,Gatabo siya ning tubig.,Siya'y sumuko.,9.6,0.2723
+baseline,pan-vir,S0302,Maugob sila.,Matabo sinda ning tubig.,Sila'y mapupunta.,8.39,0.3229
+baseline,pan-vir,S0315,Gagibo siya ning listahan.,Nagibo siya nin listahan.,Siya ay nasa listahan na ito.,32.36,0.3309
+baseline,pan-vir,S0316,Nag-gibo sila ning listahan.,Naggibo sinda nin listahan.,Nag-uusap sila tungkol sa listahan.,35.28,0.3244
+baseline,pan-vir,S0317,Magibo ako ning listahan.,Magibo ako nin listahan.,Ako'y bababa sa listahan na ito.,30.82,0.3668
+baseline,pan-vir,S0318,Gagibo sila ning tsaa.,Gatimpla sinda nin tsaa.,Ginagawa ang mga ito sa tsaa.,24.99,0.4863
+baseline,pan-vir,S0319,Nag-gibo ako ning tsaa.,Nagtimpla ako nin tsaa.,Nagluluto ako ng tsaa.,33.35,0.4809
+baseline,pan-vir,S0320,Magibo siya ning tsaa.,Matimpla siya nin tsaa.,Siya'y nagluluto ng tsaa.,24.88,0.3016
+baseline,pan-vir,S0351,Hanto ang akong ina.,Ini si mama ko.,Doon ang aking ina.,11.4,0.5986
+baseline,pan-vir,S0355,Siya ang pinakabunsong kung pugtong laraki.,Nguhod ko syang lalaking tugang.,Siya ang pinakasikat kapag nakasakay siya.,11.35,0.2797
+baseline,pan-vir,S0357,Asiin si papa mo?,Asain si papa mo?,Saan ang iyong ama?,10.38,0.5259
+baseline,pan-vir,S0360,Strikto ang magurang ko.,Strikto ang magulang ko.,Ang edad ko ay mahigpit.,14.57,0.4659
+baseline,pan-vir,S0364,Kasar ka na?,Nag agom ka na?,Nagpakasal ka na ba?,30.37,0.6536
+baseline,pan-vir,S0369,Si Juan ang ninong ko.,Ninong ko si Juan.,Si Juan ang aking lolo.,25.9,0.5439
+baseline,pan-vir,S0400,Magkakikala na kami ning akong barkada simula pa nong kabataan.,Ang barkada ko bisto ko na an puon araki pa kami.,Ako at ang aking kaibigan ay nakipag-away mula pa noong bata pa kami.,28.5,0.515
+baseline,pan-vir,S0405,Yu ina ko yu naghuno sa ako kung painano magtahi.,Su mama ko ang nagtutulo sako mag tahi.,Sinagot ako ng nanay ko kung paano magluto.,21.08,0.3495
+baseline,pan-vir,S0407,Babaye ang kagurangi namo.,Su tugang kong babayi an pinaka matua samuya.,Ang aming matanda ay babae.,14.57,0.4873
+baseline,pan-vir,S0417,Magkahawong yu pugto mo buda ama mo.,Kapandok ning ama mo su tugang mo na lalaki.,Magpakamatay ka ng iyong kapatid na lalaki.,30.99,0.2515
+baseline,pan-vir,S0422,Nagtrabaho sa abroad yu ama ko kaya yu ina ko yu solo na nagpadakuro sa amo.,"Su ama ko nagtrabaho sa abroad, kaya su ina ko pinadakura ako ning solo sana.",Ang aking ama ay nagtatrabaho sa ibang bansa kaya ang aking ina ay nag-iisa na nag-aalaga sa aking amo.,25.28,0.5226
+baseline,pan-vir,S0437,Ikan darang regalo para sa gabos yu kilang ama na hari sa manila.,Nagparibod su ama ninda hari ning manila na may regalo para sa gabos.,Magbigay ng isang regalo para sa gabos yu kilang ama ng hari sa Manila.,41.92,0.5216
+baseline,pan-vir,S0439,Pigabantayan nin akong asawa yu mga bata namo habang gatinda ako nin isda sa saod.,Su agom ko ang gabantay sa mga aki habang gatinda ako ning sila sa saod.,Ang aking asawa ay nag-aalaga sa aming mga anak habang ako'y naghahanap ng isda sa saod.,30.96,0.5038
+baseline,pan-vir,S0442,Gagurang na yu akong mga magurang kaya aalagaan ko sila.,"Ga gurang na ang mga magurang ko, kaya i alagaan ko sinda.",Ang aking mga magulang ay may edad na kaya ako ang nag-aalaga sa kanila.,32.52,0.4868
+baseline,pan-vir,S0458,Basahon nin makusog ang libro.,Kusugan mo pagbasahi.,Magbasa pa rin ng malakas ang aklat.,22.72,0.4629
+baseline,pan-vir,S0461,English ang paborito kong subject.,Ang paborito ko na Asignatura ay Ingles.,Ang aking paboritong paksa ay Ingles.,50.43,0.6883
+baseline,pan-vir,S0474,Sarado ang library.,Sarado su library.,Nakatago ang librarya.,28.99,0.4129
+baseline,pan-vir,S0480,Kaginubat nin akong bag.,Kaginabat ning bag ko.,Ang aking bag ay hindi pa nag-iiwan.,25.15,0.2528
+baseline,pan-vir,S0481,Nakakuha nin perpek na score si Ana.,Naka perfect score si Ana.,Nakakuha pa rin si Ana ng perpektong puntos.,27.7,0.4788
+baseline,pan-vir,S0482,Malibok ang mga estudyante.,Malibok su mga studyante.,Nagulat ang mga mag-aaral.,13.61,0.5178
+baseline,pan-vir,S0483,Maglinya sa luwas mga bata.,Linya kamo sa luwas mga aki.,Maghanap ng ligtas na mga bata.,13.25,0.5052
+baseline,pan-vir,S0485,Pirming murhi si Juan.,Late permi si Juan.,Si Juan ay laging nag-aalala.,18.43,0.2792
+baseline,pan-vir,S0499,Nag praktis kami nin sayaw para sa programa nin eskwelahan.,Nag praktis kami ning sayaw para sa programa sa eskwelahan.,Nagpraktis kami ng sayaw para sa programa ng paaralan.,64.08,0.5834
+baseline,pan-vir,S0502,Gusto kong maging maestra sa maabot na panahon.,Gusto ko maging maestra pag abot ning panahon.,Gusto kong maging isang guro sa hinaharap.,30.94,0.6207
+baseline,pan-vir,S0507,Mai lamang kamo mag paradaragan sa loog nin klasrum.,Dae tabi mag dalagan sa laog kan klase.,Maaari mo lamang tumakbo sa kalokohan ng klaseng ito.,20.41,0.3854
+baseline,pan-vir,S0523,Gapabakar nin humay buda isisida sa skul kantin.,Sa canteen gatinda ning maluto buda ulam.,Nagpapatuloy pa rin ang pag-iimbita ng isang may-ari sa eskwelahan ng kantin.,15.84,0.3298
+baseline,pan-vir,S0527,Matula si Pedro pag program.,Matula si Pedro sa programa.,Si Pedro ay nakikipag-usap sa programa.,52.59,0.4852
+baseline,pan-vir,S0530,Gasusod ako painano paggamit nin computer.,Ga adal kami painano igamit ang kompyuter.,Nakatuto ako sa paggamit ng computer.,20.23,0.4886
+baseline,pan-vir,S0549,Mai magsayang nin pagkaon.,Dai ka magsayang ning pagkaon.,Maaaring mawalan ng pagkain.,26.17,0.4251
+baseline,pan-vir,S0554,Maghugas ka muna ning kamot.,Maghugas ka muna nin kamot.,"Una, hugasan mo ang iyong kamay.",21.0,0.4901
+baseline,pan-vir,S0563,Mai na ning asukar.,Naubos na so asukar.,Ang asukal na ito ay nawala.,20.7,0.3403
+baseline,pan-vir,S0566,Maski ahin yung mga langaw.,Ga kalat so mga dokumento.,Kahit saan ang mga agila.,13.51,0.3401
+baseline,pan-vir,S0573,Maglampaso ka ning sarog.,Limpyahan mo na so salog.,Maging malamig sa panahon ng taglamig.,14.5,0.3584
+baseline,pan-vir,S0578,Magbakar kang sugok.,Bakal ka ning sugok.,Magsuot ka ng usok.,21.26,0.2733
+baseline,pan-vir,S0579,Mai na kitang bagas.,Dai na kami nin sobrang maluto.,Maging magaling na tayo.,17.62,0.233
+baseline,pan-vir,S0590,Luto na yung tinugon?,Luto na su maluto?,Nagluto na ba ang sagot?,25.08,0.4406
+baseline,pan-vir,S0593,Magbakar ka tabi ning dawhang kilong bagas sa tindahan.,Magbakal ka ning duwang kilo na bagas sa tindahan.,I-pack ang isang kilo ng bagas sa tabi ng tindahan.,47.17,0.4058
+baseline,pan-vir,S0609,Gagamit kami kahoy pag mai na ning gas.,Gagamit kami ning kahoy pag nauubusan kmi ning gasul.,Gumagamit kami ng kahoy kapag may gas na ito.,34.75,0.4441
+baseline,pan-vir,S0618,Tiga kaon ning ilaga yung bagas sa sako.,Ang mga kino tiga kalaon ang paloy sa sako.,Tatlo ka beses ang pagluluto ng bag sa bag.,17.96,0.3282
+baseline,pan-vir,S0620,Banlihan mo na yung tubig sa container.,Paki palitan ang tubig sa pitsel.,Bumaba ka ng tubig sa isang container.,34.51,0.3413
+baseline,pan-vir,S0635,Nagbakar akong sariwang mga kinis sa parpangisda.,Nag bakal ako ning mga sariwa na an-it sa maninila.,Nag-iimbak ako ng mga bagong pera sa isang mangingisda.,26.01,0.4665
+baseline,pan-vir,S0640,Kadigi ang kardero para sa bagas.,Kasinaday ning kahangan para sa bagas na uni.,Ipasok ang cardboard para sa bagas.,32.98,0.392
+baseline,pan-vir,S0641,Nagtinaman kami kamatis buda tarong sa tinahang baray.,Gapatubo kami nin kamatis buda talong sa rikod namo.,Nagsasaka kami ng masarap na patatas sa ilalim ng bakuna.,21.28,0.3524
+baseline,pan-vir,S0646,Ikan na naman mga habon sa asukar.,Nakalaog nanaman ang mga tanga sa asukar.,Muli ang mga puno ng asukal.,26.35,0.3674
+baseline,pan-vir,S0654,Magderetso sana sa inutan.,Diretso sana tabi.,Sana'y tumakbo siya sa harap.,15.04,0.2493
+baseline,pan-vir,S0655,Pakitunong dito.,"Uya na ako, tunong na tabi.",Magpatunayan sa mga ito.,15.2,0.3474
+baseline,pan-vir,S0673,Nawara kami.,Nalaog kita.,Kami ay nawala.,15.43,0.4954
+baseline,pan-vir,S0687,Ikan na dito gauntad?,Igwa na tabi nin gatukaw uya?,May mga isda ba sa lugar na ito?,13.28,0.3181
+baseline,pan-vir,S0691,Harawig yu biyahe.,Halawig an biyahe.,Mahaba ang paglalakbay.,15.21,0.4716
+baseline,pan-vir,S0693,Patunuga yu busina.,Patanogon an sungay.,Magbigay ng galit.,12.58,0.309
+baseline,pan-vir,S0706,Ikan tilis kahapon sa kalsada.,Kaso hapon nagguho so lupa sa tinampo kaso hapon.,Nagtagal ng isda sa kalsada kagabi.,10.44,0.3358
+baseline,pan-vir,S0707,Kulay blue yu among baray harani sa tulay.,Su halong na kolor blue na halani sa tulay ang samong halong.,Ang kulay ng asul ay ang aming bahay malapit sa tulay.,25.77,0.4576
+baseline,pan-vir,S0711,Nalaya ako pagasakay sa lantsa.,Nalibong ako pag gasakay nin barko.,Malaya akong magsakay ng lantong.,21.0,0.386
+baseline,pan-vir,S0730,Apat sanang pasahero ang kaya nin tricycle.,Apat sanang pasahero ang kayang isakay ning tricycle.,Ang tricycle ay may apat na pasahero.,34.04,0.5912
+baseline,pan-vir,S0734,Agap dapat kita maghari nganing makaiwas sa traffic.,Dapat maghari kitang amay nganing dae kita mamurhi.,Kailangan nating mag-ingat at maiwasan ang trapiko.,18.67,0.4531
+baseline,pan-vir,S0739,Nauyag yu tulay nin bagyo.,Nauyag su tulay ning bagyo.,Nagtatakbo ang bridges ng bagyo.,31.31,0.3416
+baseline,pan-vir,S0741,Kaipuhan na itulak nato yu motor sa taas nin burod.,Kaipo nita i turak su motor sa tukadon.,Mahalaga na itaguyod natin ang motor sa taas ng bundok.,26.81,0.4241
+baseline,pan-vir,S0743,I text taka pag abot ko sa terminal.,Ma text ako saimo pag abot ko ning terminal.,I'll text you when I get to the terminal.,25.56,0.5292
+baseline,pan-vir,S0748,Mauran.,Ma ulan yan.,Uulan.,23.61,0.4138
+baseline,pan-vir,S0756,Kalmado ang dagat.,Kalmado ang dagat.,Ang dagat ay kalmado.,48.99,0.5065
+baseline,pan-vir,S0758,Ga apaw yu sarog.,Ang sapa gaapaw.,Huwag kang magpahinga.,15.75,0.2453
+baseline,pan-vir,S0762,Pagkaarinangahot.,Napaka maaringahot.,Pag-aalinlangan.,14.7,0.3722
+baseline,pan-vir,S0764,Nakita mo yu kilat?,Nahiling mo su kidlat?,Nakita mo ba ang kilat?,21.19,0.7262
+baseline,pan-vir,S0779,Abot sa among tuhod yu baha.,Abot tuhod mi su baha.,Sa aming tuhod ay may baha.,32.07,0.3906
+baseline,pan-vir,S0796,Galinig yu among barangay sa beach kada semana.,Su barangay mi ga limpya sa baybayon kada bulan.,Ang aming barangay ay lumilipad sa baybayin tuwing linggo.,31.61,0.4085
+baseline,pan-vir,S0797,Binaha yu mga uma pakatapos nin makusog na uranon.,Ang mga palayan baha ta sa makusog na ulan.,Ang iba pang mga bukid ay nakakatapos ng malakas na ulan.,36.63,0.4171
+baseline,pan-vir,S0802,Kakinusog nin dagat para sa paglangoy nintong ardaw.,And dagat ngunyan makusog.,Naging malakas ang dagat para lumangoy ang buhangin.,21.69,0.3866
+baseline,pan-vir,S0809,Dakor nin lamok pag mauranon.,Dakol nin lamok pag ga ulanon.,Ang mga lamok ay tumataas sa panahon ng ulan.,22.16,0.3084
+baseline,pan-vir,S0811,Nagpaninyaw sa uranon yu mga bata nintong hapon.,Yung mga aki nagkalawat sa uran ngunyan na hapon.,Ang mga bata ay nag-aalaga sa isang oras ng hapon.,27.55,0.2786
+baseline,pan-vir,S0818,Natumba yu poste nin mga kuryente dahil sa makusog na hangin.,Ang makusog na hangin tinumba so poste.,Ang mga poste ng kuryente ay bumaba dahil sa malakas na hangin.,36.37,0.5985
+baseline,pan-vir,S0828,Pig gakod ni Pedro ang bangka nganing mai tangayon nin lungso.,Piggakod ni Pedro ang sainyang bangka tanganing dai madala ning alon.,Si Pedro ay tumakbo sa bangka at tumakbo pa rin.,19.3,0.3344
+baseline,pan-vir,S0834,Ikan ako kalintura.,Kalinturado ako.,Nagbigay ako ng liwanag.,17.67,0.3303
+baseline,pan-vir,S0837,Magbura ka nin doktor!,Mag apod ka nin doktor!,Maging doktor ka na!,33.88,0.2915
+baseline,pan-vir,S0841,Ahin ang hospital?,Saen an ospital?,Saan ang ospital?,53.07,0.7807
+baseline,pan-vir,S0847,Madyag na pagmati mo?,Marinas na ba an pagmati mo?,Nakikinig ka na ba?,19.26,0.5483
+baseline,pan-vir,S0848,Madyag na pagbati ko ninto.,Marinas rinas naman an pagmati ko.,Naramdaman ko na rin ito.,19.16,0.2986
+baseline,pan-vir,S0859,Mai ako nakaginhawa nin turtor.,Di ako naka hangos.,Magagamit ko pa rin ang paghinga ng tortoise.,14.03,0.346
+baseline,pan-vir,S0866,Nakagat siya nin ayam.,Nakagat siya ning ayam.,Nakakuha pa rin siya ng ayam.,45.6,0.3817
+baseline,pan-vir,S0872,Nasugod ako.,Na tusok ako ning bubuyog.,Nagsimula ako.,13.47,0.586
+baseline,pan-vir,S0897,Naghari yu gabos sa building pagtunong nin alarm sa sunog.,Naghali gabos ning gusali kang nag tanog ang fire alarm.,Nagtataguyod si Yu sa loob ng gusali upang i-set ang alarm ng sunog.,29.54,0.3737
+baseline,pan-vir,S0900,Pig tunong nin akong ama yu pagsigarilyo dahil sa baga.,Ang papa ko nag tungka na magsigarilyo tah dahil sainya baga.,Ang aking ama ay nagpapahintulot sa akin na maninigarilyo dahil sa sakit ng dibdib.,33.2,0.4235
+baseline,pan-vir,S0910,Ig bakunahan ako sa clinic kahapon.,Nabakunahan ako sa health center kagahapon.,Bumabakunahan ako sa klinika kagabi.,39.74,0.5708
+baseline,pan-vir,S0912,Butangan ning towel yu angog para sa kalintura.,Kanghan mo ning labong bimpo ang sainyang payo para mabawasan kalintura nya.,Ang mga towel na ito ay masigasig para sa kagandahan.,14.43,0.3415
+baseline,pan-vir,S0920,Si tropa ko nakagat haras sa uma.,Pig-kagat ning halas su barkada ko sa bukid.,Ang aking tropa ay halos nakasakay sa uma.,16.59,0.3902
+baseline,pan-vir,S0921,Ang botika harani sa saod gapabakar ning baratong burong.,Barato ang bulong sa halani sa saod.,Ang apotekang malapit sa saod ay nagmumula sa kanlurang bundok.,30.18,0.3847
+baseline,pan-vir,S0930,Yu imong nina mapila sana yan ning pilang ardaw.,Maayad ka na sa sunod na aldaw.,Kung kaya mo na lang ito sa bilang ng mga araw na ito.,19.73,0.2126
+baseline,pan-vir,S0933,Karpintero yan siya.,Karpentero sya.,Siya ay isang karpintero.,26.03,0.7074
+baseline,pan-vir,S0943,Masakit yu trabaho.,Ung sakit kaso trabaho.,Masakit ang trabaho.,45.7,0.4838
+baseline,pan-vir,S0944,Gatinda siya nin isda.,Ga-tinda syang sila.,Nagbibili siya ng isda.,19.18,0.4461
+baseline,pan-vir,S0945,Drayber siya nin tricycle.,Tricycle driver sya.,Nagmamaneho pa rin siya ng tricycle.,26.39,0.7075
+baseline,pan-vir,S0948,Tapos na ang trabaho ko.,Tapos na ako ning gibuhon ko.,Natapos na ang aking trabaho.,27.3,0.633
+baseline,pan-vir,S0958,Ga trabaho ako part time.,Ga raket ako.,Hindi ako nagtatrabaho ng part-time.,18.89,0.6664
+baseline,pan-vir,S0960,Ga gunting siya nin buhok.,Gagunting siya ning buhok.,Hindi pa siya nag-aayos ng buhok.,40.64,0.3946
+baseline,pan-vir,S0962,Partahi si Rosa.,Mananahi si Rosa.,Igalang mo si Rosa.,45.82,0.4949
+baseline,pan-vir,S0966,Tapos na ang trabaho nintong ardaw.,Tapos na trabaho ko ngunyan na aldaw.,Natapos na ang trabaho sa araw na iyon.,34.68,0.4251
+baseline,pan-vir,S1004,Igaalagaan niya ang mga bata nin ibang taho bilang trabaho niya.,Siya ang gaalaga ning mga aki kang ibang tawo bilang hanapbuhay.,Ang pag-aalaga sa mga anak ng iba ay kaniyang trabaho.,25.09,0.4998
+baseline,pan-vir,S1006,Puno nin taho sa opisina nin gobyerno ninto.,Puno ning mga tawo ang opisina kang gobyerno ngunyan na aydaw.,Nag-report pa rin siya sa opisina ng pamahalaan.,16.31,0.416
+baseline,pan-vir,S1017,Natapos man ning mga mason ang pader bago nag uran.,Tinapos kaso mga mason Yung pader bago pa mag-ulan.,Ang mga mason ay nakumpleto ng pader bago umuulan.,42.31,0.4787
+baseline,pan-vir,S1020,Nagipon siya ning kiyang sahod kada buran.,Tiga ipon niya Yung diit na parte ning sahod niya bulan bulan.,Nagtipon siya ng mga suweldo sa loob ng isang taon.,13.05,0.371
+baseline,pan-vir,S1026,Pa tabang akong i alsa to?,Pedeng tuwangan mo ako pagbitbit kaini?,Makakatulong ba siya sa akin?,10.85,0.4303
+baseline,pan-vir,S1031,Apila to?,Atig pila ini?,Magkano?,7.95,0.5124
+baseline,pan-vir,S1035,Pa utro daw?,Pedeng utrohon mo ito?,Muli ba?,5.0,0.4293
+baseline,pan-vir,S1040,Paki abot ning asin.,Paabot daw ning asin.,Kumuha ng asin.,31.8,0.4621
+baseline,pan-vir,S1041,Ahin yu banyo?,Sain ang cr?,Ano ang banyo?,17.64,0.4762
+baseline,pan-vir,S1050,Paki abrihan yu electric fan.,Ipalsok mo po ang electric fan.,Mangyaring buksan ang electric fan.,53.52,0.5727
+baseline,pan-vir,S1054,Pwede mag hingunay?,Pwede mag hapot?,Maaari bang magsuot?,14.64,0.3477
+baseline,pan-vir,S1059,Ma utang daw ako kwarta?,Pwede mag subri ning imo?,May utang ba ako?,7.97,0.5952
+baseline,pan-vir,S1060,Ihurat mo nalang ako sa luwas.,Mag halat ka sa luwas sako.,Hayaan mo akong ligtas.,11.31,0.3928
+baseline,pan-vir,S1077,Paki taram ki papa mo na tiga hanap ko sya.,Pakitalam sa ama mo na yahanap ko siya.,Sabihin sa iyong ama na maghanap ako sa kanya.,25.85,0.4574
+baseline,pan-vir,S1078,Anong oras ga larga yung barko papuntang Tabaco?,Ano oras mahari su huling bangka pa Tabaco?,Gaano katagal ang pag-alis ng barko patungo sa Tabaco?,27.75,0.5413
+baseline,pan-vir,S1081,Maki subri ako ning bike mo ning pilang oras?,Pwede ko masubri su bike mo pilang oras sana?,Gaano katagal ang pagbabalik ko sa iyong bisikleta?,14.77,0.5074
+baseline,pan-vir,S1085,Nakimaherak ako na mai nguna ninyo itaram maski kino yung tungkol dito.,Pwede dai mo muna ini italam sa iba?,Nagtataka ako na ang lahat ng mga tao ay nakikipag-usap sa akin kahit na hindi namin alam ang tungkol dito.,11.96,0.3288
+baseline,pan-vir,S1105,Sa tingin mo ma uran nintong hapon?,Sa hiling mo maulan ngunyan na udto?,Sa tingin mo ba't umuulan sa hapon?,20.04,0.4924
+baseline,pan-vir,S1113,"Ana, mapatabang daw ako mag tipig nintong mga bado?","Ana, pwde mo tabi akong tuwangan pag tupi kang mga bado?","Ana, makakatulong ba ako sa pagpapanatili ng mga damit?",23.48,0.515
+baseline,pan-vir,S1118,Painano mo naaraman na uya ako?,Pano mo naisihan na uya ako?,Paano mo ako ginagampanan?,26.08,0.3288
+baseline,pan-vir,S1154,Pinapatawad takana.,Yapatawad taka na.,Magpatawad na tandaan.,36.74,0.3248
+baseline,pan-vir,S1155,Salamat sa pagtabang.,Mabalos sa tuwang mo.,Salamat sa iyong tulong.,18.69,0.6707
+baseline,pan-vir,S1156,Excited ako para sa aga.,Excited ako para sa aga.,Natuwa ako para sa umaga.,48.23,0.4882
+baseline,pan-vir,S1157,Mai ka magalala sa ako.,Dai mo ako alalahanon.,Baka ako'y kilala mo.,20.88,0.4021
+baseline,pan-vir,S1161,Pagkanilibok nila.,Kaniribok ninda.,Nagtataka sila.,9.3,0.3086
+baseline,pan-vir,S1162,Kaginayon niya!,Kaginayon kaito!,Nagpatuloy siya!,12.56,0.3603
+baseline,pan-vir,S1172,Grabi kung pasasalamat.,Mapasalamat ako marhay.,Mahalaga ang pagpasalamat.,33.52,0.5152
+baseline,pan-vir,S1176,Grabi kung takot ninyong bagyo na nakaaging taon.,Katinakot ko kasu nakaaging bagyo.,Lalo na kung natatakot ka sa bagyo noong nakaraang taon.,27.52,0.6514
+baseline,pan-vir,S1181,Proud na proud kami na nakapasa siya sa board exam.,Proud kami ning grabi kang nakapasa siya sa board exam.,Ipinagmamalaki namin na siya'y tumagal ng board exam.,31.72,0.5514
+baseline,pan-vir,S1184,Naniwara ako na perming magayon ang resulta sa pagtrabaho.,Nanubod ako na an paghihigos pirming may bunga.,Nagkaroon ako ng masamang resulta sa trabaho.,16.89,0.3445
+baseline,pan-vir,S1195,Maugma ako kapag nakikita ko na magkairibahan ang pamilya ko.,Nauugma ako ta nahiling ko na gailibahan ang salong pamilya.,Ako ay nagmamalasakit kapag nakita ko ang pagkakaiba sa aking pamilya.,30.45,0.3655
+baseline,pan-vir,S1210,Maugma ang mga bata ta nagpuno na maguran.,Nauugma so mga aki kang nagpoon mag-ulan.,Kinabukasan ang mga bata ay puno ng ulan.,20.67,0.4644
+baseline,pan-vir,S1216,Pagar ako pero maugma ako sa ginibo natong trabaho.,"Ngalo ako, pero maugma ako sa satuyang trabaho.",Ako ay masigasig ngunit ako ay masigasig sa aming trabaho.,30.13,0.4034
+baseline,pan-vir,S1221,Natakot sila nang madungog nila ang kakaibang tunog.,Nakatakot pag na ka tangog ako ning ibang tanog.,Nagtatakot sila nang marinig nila ang isang hindi pangkaraniwang tunog.,24.0,0.4775
+baseline,pan-vir,S1227,Mapunta kita sa simbahan.,Mapunta kita sa simbahan.,Pupunta tayo sa simbahan.,56.95,0.5913
+baseline,pan-vir,S1228,Gapuno ning misa mga alas-sais.,Ang simba ma simula sa ala sais.,Ang misa ay isinasagawa sa alas-oras.,29.03,0.3782
+baseline,pan-vir,S1229,Gatugtog na ang banda.,Ang band ga kawat.,Ang banda ay naglalaro.,33.17,0.3764
+baseline,pan-vir,S1236,Maugmang pasko lola!,Maligayang pasko lola!,Magandang Pasko Lola!,24.24,0.6351
+baseline,pan-vir,S1240,Mabisita kami sa sementeryo.,Ma punta kita sa sementeryo.,Dumating kami sa libingan.,11.69,0.5462
+baseline,pan-vir,S1241,Napakaluma na ning kapilya.,Ang chapel luma na.,Ang kapilya ay nag-aalala.,17.62,0.2664
+baseline,pan-vir,S1249,Gaganapon sa gabi ang lamay.,Ngonyan na banggi ang lamay.,Sa gabi ay pinupuntahan ang kalalakihan.,17.63,0.247
+baseline,pan-vir,S1261,Magdara ning mga burak sa sementeryo.,Magdala ka nin burak sa kamposanto.,Dadalhin ang mga katawan sa libingan.,16.49,0.4065
+baseline,pan-vir,S1264,Igatawan kami ning pagkaon sa gabos.,Nagtatao kami nin pagkaon sa gabos.,Kami ay nagmamaneho ng pagkain sa gabos.,39.63,0.3169
+baseline,pan-vir,S1271,Binibisita namo ang mga puntod ang among kamag anak pag All Saints' Day.,Gabisita kami sa puntod nin samong pamilya kung aldaw nin mga gadan.,Pinapuntahan namin ang mga punto ng aming kapatid sa All Saints' Day.,21.67,0.5336
+baseline,pan-vir,S1299,Nagsayaw ning folk dance ang mga kabataan habang igaganap ang programa.,Nag sayaw ning folk dance ang mga aki sa programa.,Ang mga bata ay sumayaw habang naglalaro ang programa.,31.54,0.4692
+baseline,pan-vir,S1311,Puno ning mga pwesto ning pagkaon sa plaza ning banwa nintong gabi.,Puno nin mga tindahan nin mga pagkaon ang plaza ngunyan na banggi.,Ang mga lugar na ito ay puno ng pagkain sa plaza ngayong gabi.,26.01,0.498
+baseline,pan-vir,S1315,Magkakaikan ning eleksyon ang barangay sa sunod na buran.,Magkakaigwa nin eleksyon sa maabot na bullan an barangay.,Sa eleksyon na ito ang barangay ay pupunta sa susunod na taon.,29.7,0.441
+baseline,pan-vir,S1319,Iba ang among tataramon sa tataramon na igagamit ning Naga.,Iba an samong diyalekto na tigatallam kaysa sa Naga.,Iba ang makikita natin sa pananalita na ginagamit ng Dragon.,21.97,0.4099
+baseline,pan-vir,S1324,Mai siya makakapunta ninto.,Dai siya makapunta ngunyan na aldaw.,Baka makapunta din siya.,33.32,0.4115
+baseline,pan-vir,S1327,Ikan akong dawhang ayam.,Igwa ako nin duwang ayam.,Ako ay naghahanap ng manok.,13.3,0.3638
+baseline,pan-vir,S1341,Ako yan.,Sakuya ini.,Ito ako.,9.69,0.4525
+baseline,pan-vir,S1342,Sakila yan.,Sainda an.,Ito'y isang kamangha-manghang bagay.,11.38,0.3841
+baseline,pan-vir,S1349,Muntik na akong matumba.,Mayabos akong mahullog.,Ako ay bumagsak.,14.9,0.2791
+baseline,pan-vir,S1375,Sadong oras na akong gaparhurat uya.,Nagparahalat ako uya ning sarong oras.,Panahon na para ako'y magpapahiya ng asin.,19.22,0.2839
+baseline,pan-vir,S1378,Tatawagan taka pagabot ko sa baray.,I apudan taka pag naka abot ako ning halong.,Tatawagin kita kapag dumating ako sa bar.,22.46,0.4136
+baseline,pan-vir,S1385,Habang nagsasanay ka mas lalo kang maurag.,"Kung mas pirmi ka ga ensayo, mas lalo ka nagiging marhay.","Habang nag-aaralan ka, lalo kang magmamay-ari.",23.8,0.3258
+baseline,pan-vir,S1390,Tinaram niya sa ako na mapunta siya sa aga.,Pigtalman niya ako na mapunta siya saaga.,Sinabi niya sa akin na pupunta siya sa umaga.,40.15,0.6649
+baseline,pan-vir,S1399,Mai ako nakapunta ta ikan akong sakit.,Dai ako nagpunta ta may hilang ako.,Baka ako'y pumunta sa isda dahil ako'y may sakit.,22.15,0.4278
+baseline,pan-vir,S1401,Maski nag uran nagkawat pa man syempre sila sa luwas.,"Maski gaulan, nagkawat pa rin sila sa luwas.","Kahit na umuulan, siyempre, ang mga ito ay ligtas.",17.14,0.4421
+baseline,pan-vir,S1403,Parehas silang harangkaw ni Carlo buda yung kiyang ama.,Kasing halangkaw ni carlo ang ama niya.,Pareho silang mga kaibigan ni Carlo at ng kanyang ama.,30.64,0.3322
+baseline,pan-vir,S1410,Sanay akong magmata ning maaga.,Sayang akong agap mag mata.,Kada araw ako'y bumangon nang maaga.,20.25,0.4044
+baseline,pan-vir,S1412,Dahil baha yung daran nagpanaw kami sa mas harayong daran.,Sa halabang dalan kami nag agi ta binaha yu kalsada.,"Dahil sa baha, naglakbay kami sa ibang lugar.",20.46,0.4327
+baseline,pan-vir,S1419,Gusto ning pugto kung laraki na mag-adar sa Manila mai gusto ning among magurang.,"Gusto ning tugang ko na mag adal sa manila, pero dai nagtugot ang magulang mi.",Nais ng kapatid na ito na ang ating matatanda ay maging matanda sa Manila.,21.57,0.381
+baseline,pan-vir,S1421,Sabi ning doktor kaipuhan magpahingaro ang lolo ko buda iwasan magkaon ning ma asgad.,"Sabi ning doctor, kaipuhan ni Lolo ning pahingalo tas iwasan ang asin.",Sinabi ng doktor na nais niyang humingi sa aking lola na huwag kumain ng asado.,21.89,0.5278
+baseline,pan-vir,S1425,Sobrang excited ang mga bata kaya maaga sila nagmata.,"Sa sobrang excited ning mga bata, nagmata pati silang agap.",Ang mga bata ay napakaliit na gumising nang maaga.,27.76,0.4506
+baseline,pan-vir,S1435,Kung makita mo si Juan taraman mo sakiya na igahanap ko siya.,"Pag nahiling mo si Juan, italam mo na yahanap ko siya.","Kapag nakita mo si Juan, alam mo na hinahanap ko siya.",62.23,0.6238
+baseline,pan-vir,S1439,Nakatabang ang bagong tulay para sa parauma ta mas madari nang madara ang mga gulay sa kilang lugar.,Nakatabang an bagong tulay sa mga parauma tanganing madara an saindang mga gulay sa banwaan.,Ang bagong tulay ay nakatulong sa mga magsasaka na mas madaling magdala ng mga gulay sa kanilang lugar.,41.47,0.4328
+baseline,pan-vir,S1440,Dahil mai siyang payong nalabo siya habang gaparibod siya sakila.,Nalabo siya pagparibod tah dai siya dara na payong.,Dahil ang kanyang umbrella ay tumataas habang siya'y napapalibutan ng kanyang katawan.,16.06,0.2886
+baseline,pan-vir,S1444,Nagtinaman kami ning mga puno ning lubi sa kataning ning tinampo para magkadakor ning lilom.,Nagtanom kami nin mga niyog sa gilid kan tinampo tanganing magkaigwa nin mas dakol na lindong.,Kami'y nag-aalaga ng mga puno na ito sa ilalim ng lupa upang mag-aalaga sa lalim na ito.,17.68,0.2699
+baseline,pan-vir,S1451,Madaring nakaabot ang mga bumbero kaya maing nahapdosan sa sunog.,Kapinaspas mag abot ning bumbero kaya dai man ning nakulgan kang igwang sulo.,"Ang mga bumbero ay dumating nang madaling panahon, kaya't ang apoy ay nagkulot sa akin.",25.52,0.2719
+baseline,pan-vir,S1461,Makusog ang selebrasyon ning pista ta kadakor taho ang maparibod hari sa ibang bansa.,Ang fiesta ay buhay na buhay ta dakol na tawo ang nagparibod haring ibang bansa.,Ang pagdiriwang ng piesta ay malakas dahil ang mga ulat ay nagmumungkahi sa mga hari sa ibang bansa.,33.71,0.3944
+baseline,pan-vir,S1465,Gaalala ang mga parauma ta pilang buran nang mai gauran.,Ang mga gaani ay nagamo ta dai pa nag ulan ulan ngonyan na bulan.,Ang mga magsasaka ay nag-aalala kung magkano ang panahon ng pag-ulan.,27.65,0.4392
+baseline,pan-vir,S1482,Matiyaga ang bagong maestro kaya gusto siya ning gabos na mga estudyante.,"Ang maestra ay mapasensiya, kaya gusto siya ning gabos na estudyante.",Ang bagong guro ay matigas at gusto niya ang mga mag-aaral na ito.,21.77,0.4123
+baseline,pan-vir,S1494,Pagkatapos ning dakor na taon sa ibang bansa sa wakas nakaparibod na ang tiyo ko nang tuluyan.,"Pagkatapos nin dakol na taon sa abroad, nagparibod na man sa wakas an sakuyang tiyo para mag istar na digdi.","Pagkatapos ng maraming taon sa ibang bansa, ang aking ama ay nakahanap ng tunay na buhay.",26.73,0.3973

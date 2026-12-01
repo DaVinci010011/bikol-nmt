@@ -1,0 +1,15 @@
+model,direction,sentences,BLEU,chrF++,TER
+baseline,en-vir,220,4.7,28.57,97.16
+baseline,vir-en,220,14.47,35.03,83.36
+baseline,en-pan,220,0.94,24.11,103.28
+baseline,pan-en,220,18.56,40.33,78.74
+baseline,vir-pan,220,0.89,21.78,108.72
+baseline,pan-vir,220,3.28,25.73,97.5
+baseline,average,1320,7.14,29.26,94.79
+finetuned,en-vir,220,14.73,39.87,73.61
+finetuned,vir-en,220,35.83,53.93,49.09
+finetuned,en-pan,220,15.54,43.1,70.06
+finetuned,pan-en,220,40.78,58.35,46.01
+finetuned,vir-pan,220,13.91,41.17,79.2
+finetuned,pan-vir,220,13.49,38.93,75.85
+finetuned,average,1320,22.38,45.89,65.64

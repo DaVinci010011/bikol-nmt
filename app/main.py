@@ -8,7 +8,8 @@ Endpoints
   GET  /api/v1/feedback    list saved reports (for future retraining)
   GET  /api/v1/languages   supported language codes
   GET  /health             model status
-  GET  /                   web interface (app/static/index.html)
+  GET  /                   web interface (app/static/index.html, Bootstrap 5)
+  GET  /gradio             the same translator built with Gradio (extra demo, same model and database)
 
 Language codes (from the project instructions):
   eng_Latn = English, bcl_South = Viracnon (Southern Catanduanes Bikol), bcl_North = Pandan Bikol (Northern)
@@ -124,41 +125,65 @@ def check_langs(src, tgt):
     return None
 
 
-@app.post("/api/v1/translate")
-def translate(req: TranslateRequest):
-    text = req.source_text.strip()
+class NotReady(Exception):
+    pass
+
+
+def run_translation(text, src, tgt):
+    """Shared by the REST API and the Gradio page. Raises ValueError (bad input) or NotReady (model)."""
+    text = (text or "").strip()
     if not text:
-        return error(400, "source_text is empty.")
+        raise ValueError("source_text is empty.")
     if len(text) > MAX_CHARS:
-        return error(400, f"source_text is too long (max {MAX_CHARS} characters).")
-    msg = check_langs(req.source_lang, req.target_lang)
+        raise ValueError(f"source_text is too long (max {MAX_CHARS} characters).")
+    msg = check_langs(src, tgt)
     if msg:
-        return error(400, msg)
+        raise ValueError(msg)
     if state["translator"] is None:
-        return error(503, f"Model not loaded. {state['error'] or 'Still loading, try again.'}")
+        raise NotReady(f"Model not loaded. {state['error'] or 'Still loading, try again.'}")
     with lock:
         t0 = time.perf_counter()
-        out = state["translator"].translate([text], req.source_lang, req.target_lang, batch_size=1)[0]
+        out = state["translator"].translate([text], src, tgt, batch_size=1)[0]
         latency = (time.perf_counter() - t0) * 1000
     return {"status": "success", "translated_text": out["text"],
             "confidence_score": round(out["confidence"], 2), "inference_latency_ms": int(round(latency))}
 
 
-@app.post("/api/v1/feedback")
-def feedback(req: FeedbackRequest):
-    msg = check_langs(req.source_lang, req.target_lang)
+def save_feedback(d):
+    """Shared by the REST API and the Gradio page. Returns the new row id."""
+    msg = check_langs(d.get("source_lang"), d.get("target_lang"))
     if msg:
-        return error(400, msg)
-    if not req.source_text.strip():
-        return error(400, "source_text is empty.")
+        raise ValueError(msg)
+    if not (d.get("source_text") or "").strip():
+        raise ValueError("source_text is empty.")
+    conf = d.get("confidence_score")
     with sqlite3.connect(DB_PATH) as db:
         cur = db.execute(
             "INSERT INTO feedback (created_at, source_lang, target_lang, source_text, translated_text, suggested_translation, "
             "comment, confidence_score) VALUES (?,?,?,?,?,?,?,?)",
-            (datetime.now(timezone.utc).isoformat(), req.source_lang, req.target_lang, req.source_text.strip()[:MAX_CHARS],
-             req.translated_text.strip()[:MAX_CHARS], (req.suggested_translation or "").strip()[:MAX_CHARS] or None,
-             (req.comment or "").strip()[:500] or None, req.confidence_score))
-    return {"status": "success", "feedback_id": cur.lastrowid, "message": "Thank you! Your report was saved for future retraining."}
+            (datetime.now(timezone.utc).isoformat(), d["source_lang"], d["target_lang"], d["source_text"].strip()[:MAX_CHARS],
+             (d.get("translated_text") or "").strip()[:MAX_CHARS], (d.get("suggested_translation") or "").strip()[:MAX_CHARS] or None,
+             (d.get("comment") or "").strip()[:500] or None, float(conf) if conf is not None else None))
+        return cur.lastrowid
+
+
+@app.post("/api/v1/translate")
+def translate(req: TranslateRequest):
+    try:
+        return run_translation(req.source_text, req.source_lang, req.target_lang)
+    except ValueError as e:
+        return error(400, str(e))
+    except NotReady as e:
+        return error(503, str(e))
+
+
+@app.post("/api/v1/feedback")
+def feedback(req: FeedbackRequest):
+    try:
+        fid = save_feedback(req.model_dump())
+    except ValueError as e:
+        return error(400, str(e))
+    return {"status": "success", "feedback_id": fid, "message": "Thank you! Your report was saved for future retraining."}
 
 
 @app.get("/api/v1/feedback")
@@ -184,3 +209,20 @@ def health():
 @app.get("/")
 def index():
     return FileResponse(os.path.join(APP_DIR, "static", "index.html"))
+
+
+# ---- Gradio version of the interface at /gradio (extra; the Bootstrap page above is the main UI) ----
+os.environ.setdefault("GRADIO_ANALYTICS_ENABLED", "False")   # no tracking calls at startup
+try:
+    import gradio as gr
+    from app.gradio_ui import build_demo
+
+    def _gradio_translate(text, src, tgt):
+        try:
+            return run_translation(text, src, tgt)
+        except NotReady as e:
+            raise ValueError(str(e))
+
+    app = gr.mount_gradio_app(app, build_demo(_gradio_translate, save_feedback), path="/gradio")
+except ImportError:          # gradio not installed: the API and the Bootstrap page still work
+    pass

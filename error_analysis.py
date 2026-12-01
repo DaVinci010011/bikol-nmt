@@ -84,16 +84,21 @@ def classify(src, ref, hyp, tgt_vocab, tgt_is_english):
 
 
 def build(a):
+    """48 sentences = for each of the 6 directions, the 4 lowest-scoring translations (sentence chrF++)
+    + 4 random partially-correct translations (chrF++ 35-65, fixed seed), so every error type can appear."""
     p = pd.read_csv(os.path.join(a.results_dir, "predictions_finetuned.csv"), dtype=str).fillna("")
     p["sentence_chrf"] = p.sentence_chrf.astype(float)
+    p = p[p.hypothesis.str.strip() != p.reference.str.strip()]
     vocab = train_vocab(a.data_dir)
     code_of = {C.direction_name(s, t): (s, t) for s, t in C.DIRECTIONS}
-    per_dir = max(1, a.n // len(C.DIRECTIONS))
-    picked = []
-    for d, g in p.groupby("direction"):
-        g = g[g.hypothesis.str.strip() != g.reference.str.strip()].sort_values("sentence_chrf")
-        picked.append(g.head(per_dir))
-    sel = pd.concat(picked).sort_values(["direction", "sentence_chrf"]).head(a.n).reset_index(drop=True)
+    parts = []
+    for s_, t_ in C.DIRECTIONS:
+        d = C.direction_name(s_, t_)
+        g = p[p.direction == d]
+        low = g.sort_values("sentence_chrf").head(a.per_group).assign(sample="lowest chrF++")
+        mid = g[(g.sentence_chrf >= 35) & (g.sentence_chrf <= 65)].sample(9, random_state=3).head(a.per_group)
+        parts += [low, mid.assign(sample="partially correct (chrF++ 35-65, random)")]
+    sel = pd.concat(parts).reset_index(drop=True)
     cats, hints = [], []
     for r in sel.itertuples():
         src, tgt = code_of[r.direction]
@@ -101,11 +106,11 @@ def build(a):
         cats.append(c); hints.append(h)
     sel["suggested_category"], sel["evidence"] = cats, hints
     sel["final_category"], sel["note"] = sel.suggested_category, ""
-    cols = ["direction", "sentence_id", "source", "reference", "hypothesis", "sentence_chrf",
+    cols = ["sample", "direction", "sentence_id", "source", "reference", "hypothesis", "sentence_chrf",
             "suggested_category", "evidence", "final_category", "note"]
     out = os.path.join(a.results_dir, "error_analysis.csv")
     sel[cols].to_csv(out, index=False)
-    print(f"{len(sel)} sentences written to {out}")
+    print(f"{len(sel)} sentences written to {out} - native speakers now confirm final_category and add a note")
     print(sel.suggested_category.value_counts().to_string())
 
 
@@ -130,7 +135,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--results_dir", default="results")
     ap.add_argument("--data_dir", default="data")
-    ap.add_argument("--n", type=int, default=48, help="30-50 sentences (instructions); 48 = 8 per direction")
+    ap.add_argument("--per_group", type=int, default=4, help="4 lowest + 4 partially correct per direction = 48 (instructions: 30-50)")
     ap.add_argument("--summarize", action="store_true")
     a = ap.parse_args()
     summarize(a) if a.summarize else build(a)
