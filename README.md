@@ -37,7 +37,11 @@ BLEU and chrF++: higher is better; TER: lower is better. Fine-tuning improves ev
 at epoch 17 (checkpoint kept); adapter 9.46 MB. See `results/loss_curve.png` and `results/training_log.csv`.
 
 **Latency (T4 GPU, PyTorch, beam 4, one sentence per call):** mean 226 ms (1–8 tokens: 172 ms; 17–24 tokens: 290 ms);
-full table in `results/latency_table.md`. Laptop CPU latency of the int8 web app: `results/api_latency_table.md`.
+full table in `results/latency_table.md`.
+
+**Latency (laptop CPU, int8 web app, beam 1, 120 requests through the API):** mean 286 ms inference (301 ms round trip),
+61% of requests under 300 ms; 1–4 words 220 ms, 13+ words 441 ms. Run `scripts/benchmark_api.py` to measure your machine
+(writes `results/api_latency_table.md`).
 <!-- RESULTS:END -->
 
 ## Repository structure
@@ -129,7 +133,7 @@ Outputs: `outputs/lora-bikol/` (adapter, ~9 MB), `results/training_log.csv`, `re
 ```bash
 python evaluate.py           # baseline vs fine-tuned on the 220-sentence test split, all 6 directions
 python error_analysis.py     # results/error_analysis.csv: 48 worst translations + suggested category
-# native speakers confirm each row's final_category, then:
+# each row's suggested category was reviewed and corrected by hand (final_category, note), then:
 python error_analysis.py --summarize
 ```
 Metrics use SacreBLEU: BLEU, chrF++ (`word_order=2`) and TER. Latency is measured one sentence at a time (as in the API)
@@ -190,6 +194,13 @@ setting within 1 chrF++ point of beam 4 (`results/decoding_tuning.md`). CTransla
 (override with `BIKOL_THREADS`). The API uses that
 beam size automatically (override with the `BIKOL_BEAMS` environment variable); `/health` shows the value in use.
 The official BLEU/chrF++/TER results above use beam 4.
+
+On our laptop the rule picked beam 2 (329 ms mean through the API). For the live demo we start the server with
+beam 1 (286 ms mean, 1.2 chrF++ lower than beam 4):
+```powershell
+$env:BIKOL_BEAMS=1
+python -m uvicorn main:app --port 8000
+```
 
 **Gradio version.** The same server also serves a Gradio interface at `http://127.0.0.1:8000/gradio`
 (`app/gradio_ui.py`), using the same model, API logic and SQLite feedback table. The Bootstrap page remains the main interface
