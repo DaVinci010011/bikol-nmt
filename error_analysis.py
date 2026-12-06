@@ -11,8 +11,8 @@ six directions) and suggests an error category for each, using simple automatic 
   Word order       output and reference use mostly the same words but in a different order
   Lexical / other  wrong or missing words that fit none of the above
 
-The suggestions are only a starting point: a native speaker checks every row and fills
-`final_category` and `note`. Then run with --summarize to count the confirmed categories.
+The suggestions are only a starting point: each row is checked by hand against the reference, filling
+`final_category` and `note`. Then run with --summarize to count the reviewed categories.
 
 Run:
   python error_analysis.py                  # -> results/error_analysis.csv (to review)
@@ -111,7 +111,7 @@ def build(a):
             "suggested_category", "evidence", "final_category", "note"]
     out = os.path.join(a.results_dir, "error_analysis.csv")
     sel[cols].to_csv(out, index=False)
-    print(f"{len(sel)} sentences written to {out} - native speakers now confirm final_category and add a note")
+    print(f"{len(sel)} sentences written to {out} - review final_category by hand and add a note")
     print(sel.suggested_category.value_counts().to_string())
 
 
